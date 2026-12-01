@@ -119,14 +119,28 @@
    "month": 11,
    "counts": {
     "staticBranded": 137,
-    "staticNonBranded": 43,
+    "staticNonBranded": 26,
     "videoAnnual": 7,
-    "videoNonAnnual": 4,
+    "videoNonAnnual": 5,
     "videoNano": 22,
     "videoBranded": 36
    }
+  },
+  {
+   "key": "2026-12",
+   "label": "December 2026",
+   "year": 2026,
+   "month": 12,
+   "counts": {
+    "staticBranded": 0,
+    "staticNonBranded": 0,
+    "videoAnnual": 0,
+    "videoNonAnnual": 0,
+    "videoNano": 8,
+    "videoBranded": 0
+   }
   }
  ],
- "generatedAt": "2026-12-01T00:32:27.903Z",
+ "generatedAt": "2026-12-01T12:35:35.052Z",
  "syncDate": "2026-12-01"
 }

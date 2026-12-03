@@ -381,7 +381,1320 @@
       "1bmTMKe2MAiWyJ4_qW9O_cKIDrBvUCl5t"
      ]
     }
-   ]
+   ],
+   "feedback": {
+    "summary": {
+     "avg": 67,
+     "headline": "Strong, consistent proposition across all 21 — but the 9:16 versions need a layout fix, and the week is effectively one message.",
+     "issues": [
+      {
+       "t": "9:16 safe zones",
+       "d": "All 21 put the logo and trust badges in the top 14%, and 19 put the price, revision line or headline in the bottom 35%. The 9:16 versions are the other layouts stretched, not designed for Reels and Stories."
+      },
+      {
+       "t": "One angle, four looks",
+       "d": "Every static sells the same idea (premiums revise every 3 months, buy now). By visual: calendar ×7, buy-early ×10, bus ×3, page-curl ×1. Meta will likely group the 7 calendar statics as one or two ads."
+      },
+      {
+       "t": "No CTA",
+       "d": "None of the 21 has an explicit call to action. The headlines imply urgency but don't tell people what to do."
+      },
+      {
+       "t": "Trust badges unreadable",
+       "d": "The 99.8% claims paid and 3-click claim badges are too small to read at any size. Either enlarge one or drop them."
+      },
+      {
+       "t": "Persona missing on 9",
+       "d": "9 statics have no person (5 calendars, page-curl, bangle, Paithani; domino shows only a hand). Andromeda uses the creative to decide who sees it, so these give it no audience signal."
+      }
+     ],
+     "clusters": [
+      [
+       "Calendar · 'why wait for the next premium change'",
+       7
+      ],
+      [
+       "Buy early, pay less",
+       10
+      ],
+      [
+       "Bus · 'don't miss it'",
+       3
+      ],
+      [
+       "Page curl",
+       1
+      ]
+     ],
+     "next": [
+      "Brief a claim-trust angle (99.8% claims paid) as its own static",
+      "Brief a salaried / tax-saving angle",
+      "Brief a 9:16-first layout template with the proposition in the middle third"
+     ],
+     "tracks": {
+      "Vernacular-native": 7,
+      "English": 5,
+      "Vernacular-adapted": 9
+     }
+    },
+    "items": [
+     {
+      "name": "Marathi_cloth_2",
+      "lang": "Marathi",
+      "track": "Vernacular-native",
+      "total": 73,
+      "groups": {
+       "P": 80,
+       "R": 75,
+       "S": 69,
+       "A": 40,
+       "D": 75,
+       "T": 70,
+       "N": 85
+      },
+      "weights": {
+       "P": 25,
+       "R": 25,
+       "S": 15,
+       "A": 10,
+       "N": 10,
+       "D": 10,
+       "T": 5
+      },
+      "sizes": [
+       {
+        "size": "9:16",
+        "ok": false,
+        "notes": [
+         "Axis Max Life logo and the trust badges sit in the top 14%, under the Stories/Reels header",
+         "'Premiums revise every 3 months' falls in the bottom 35%"
+        ]
+       },
+       {
+        "size": "4:5",
+        "ok": true,
+        "notes": [
+         "Logo and badges sit within the top 10% that's cropped when 4:5 is shown as a square"
+        ]
+       },
+       {
+        "size": "1:1",
+        "ok": true,
+        "notes": []
+       },
+       {
+        "size": "1.91:1",
+        "ok": true,
+        "notes": [
+         "Tight layout; key text stays inside the middle 80%"
+        ]
+       }
+      ],
+      "remark": "Paithani peacock border is an unmistakably Maharashtrian cue — a model vernacular-native static. It needs a person to give Meta an audience signal.",
+      "fixes": [
+       "Add a Marathi woman or couple alongside the Paithani",
+       "Move the revision line up on 9:16",
+       "Reuse this approach (regional textile or craft) for other languages"
+      ],
+      "thumb": "1kW4WsZjyPxGXjnYmUmsY9cnf43W2eeb7"
+     },
+     {
+      "name": "English_pricing_3",
+      "lang": "English",
+      "track": "English",
+      "total": 72,
+      "groups": {
+       "P": 85,
+       "R": 85,
+       "S": 69,
+       "A": 30,
+       "D": 70,
+       "T": 60
+      },
+      "weights": {
+       "P": 25,
+       "R": 25,
+       "S": 15,
+       "A": 10,
+       "D": 15,
+       "T": 10
+      },
+      "sizes": [
+       {
+        "size": "9:16",
+        "ok": false,
+        "notes": [
+         "Axis Max Life logo and the trust badges sit in the top 14%, under the Stories/Reels header",
+         "'Premiums revise every 3 months' falls in the bottom 35%"
+        ]
+       },
+       {
+        "size": "4:5",
+        "ok": true,
+        "notes": [
+         "Logo and badges sit within the top 10% that's cropped when 4:5 is shown as a square"
+        ]
+       },
+       {
+        "size": "1:1",
+        "ok": true,
+        "notes": []
+       },
+       {
+        "size": "1.91:1",
+        "ok": true,
+        "notes": [
+         "Tight layout; key text stays inside the middle 80%"
+        ]
+       }
+      ],
+      "remark": "The cleanest typography in the set: question, ₹2 Cr and price all read in one glance. There's no person, so Andromeda gets no audience signal.",
+      "fixes": [
+       "Add a person or life-stage cue so the creative signals who it's for",
+       "Move the revision line up on 9:16",
+       "Add a CTA"
+      ],
+      "thumb": "1PwX-3MQxcsiBPYeUlMjUPyl9cJ2_fRck"
+     },
+     {
+      "name": "Malayalam_family_2",
+      "lang": "Malayalam",
+      "track": "Vernacular-native",
+      "total": 72,
+      "groups": {
+       "P": 80,
+       "R": 70,
+       "S": 59,
+       "A": 80,
+       "D": 65,
+       "T": 70,
+       "N": 80
+      },
+      "weights": {
+       "P": 25,
+       "R": 25,
+       "S": 15,
+       "A": 10,
+       "N": 10,
+       "D": 10,
+       "T": 5
+      },
+      "sizes": [
+       {
+        "size": "9:16",
+        "ok": false,
+        "notes": [
+         "Axis Max Life logo and the trust badges sit in the top 14%, under the Stories/Reels header",
+         "₹892/month falls in the bottom 35%, under the Reels caption and CTA",
+         "'Premiums revise every 3 months' falls in the bottom 35%"
+        ]
+       },
+       {
+        "size": "4:5",
+        "ok": true,
+        "notes": [
+         "Logo and badges sit within the top 10% that's cropped when 4:5 is shown as a square"
+        ]
+       },
+       {
+        "size": "1:1",
+        "ok": true,
+        "notes": []
+       },
+       {
+        "size": "1.91:1",
+        "ok": true,
+        "notes": [
+         "Tight layout; key text stays inside the middle 80%"
+        ]
+       }
+      ],
+      "remark": "Kerala family in a cane swing is warm, regional and clearly about young parents — one of the strongest statics this week. The price and revision line drop into the Reels UI zone on 9:16.",
+      "fixes": [
+       "Move ₹892 and the revision line above the 65% mark on 9:16",
+       "Keep this concept — it has both persona and regional cues"
+      ],
+      "thumb": "1qVmMyoxnR_U0ACnS15AQWiMdGhVFyXQT"
+     },
+     {
+      "name": "Kannada_2",
+      "lang": "Kannada",
+      "track": "Vernacular-native",
+      "total": 72,
+      "groups": {
+       "P": 80,
+       "R": 70,
+       "S": 59,
+       "A": 60,
+       "D": 75,
+       "T": 70,
+       "N": 85
+      },
+      "weights": {
+       "P": 25,
+       "R": 25,
+       "S": 15,
+       "A": 10,
+       "N": 10,
+       "D": 10,
+       "T": 5
+      },
+      "sizes": [
+       {
+        "size": "9:16",
+        "ok": false,
+        "notes": [
+         "Axis Max Life logo and the trust badges sit in the top 14%, under the Stories/Reels header",
+         "₹892/month falls in the bottom 35%, under the Reels caption and CTA",
+         "'Premiums revise every 3 months' falls in the bottom 35%"
+        ]
+       },
+       {
+        "size": "4:5",
+        "ok": true,
+        "notes": [
+         "Logo and badges sit within the top 10% that's cropped when 4:5 is shown as a square"
+        ]
+       },
+       {
+        "size": "1:1",
+        "ok": true,
+        "notes": []
+       },
+       {
+        "size": "1.91:1",
+        "ok": true,
+        "notes": [
+         "Tight layout; key text stays inside the middle 80%"
+        ]
+       }
+      ],
+      "remark": "Channapatna wooden-toy family is a distinctive Karnataka cue and very thumb-stopping. The price and revision line sit in the Reels UI zone on 9:16.",
+      "fixes": [
+       "Move ₹892 and the revision line up on 9:16",
+       "Keep this concept — a strong regional craft cue"
+      ],
+      "thumb": "1whWlCCWc8-N8dQ9UC5TZuZ6npnh6dUBi"
+     },
+     {
+      "name": "English_bus_4",
+      "lang": "English",
+      "track": "English",
+      "total": 71,
+      "groups": {
+       "P": 80,
+       "R": 70,
+       "S": 54,
+       "A": 75,
+       "D": 70,
+       "T": 75
+      },
+      "weights": {
+       "P": 25,
+       "R": 25,
+       "S": 15,
+       "A": 10,
+       "D": 15,
+       "T": 10
+      },
+      "sizes": [
+       {
+        "size": "9:16",
+        "ok": false,
+        "notes": [
+         "Axis Max Life logo and the trust badges sit in the top 14%, under the Stories/Reels header",
+         "₹2 Cr and ₹892 both fall in the bottom 35%"
+        ]
+       },
+       {
+        "size": "4:5",
+        "ok": true,
+        "notes": [
+         "Logo and badges sit within the top 10% that's cropped when 4:5 is shown as a square"
+        ]
+       },
+       {
+        "size": "1:1",
+        "ok": true,
+        "notes": []
+       },
+       {
+        "size": "1.91:1",
+        "ok": true,
+        "notes": [
+         "Tight layout; key text stays inside the middle 80%"
+        ]
+       }
+      ],
+      "remark": "Strongest scene in the English set: a young commuter catching the bus says 'don't miss it' without words. On 9:16 the whole proposition block sits in the Reels UI zone.",
+      "fixes": [
+       "Move the ₹2 Cr + ₹892 block into the middle third on 9:16",
+       "Keep this concept — it's distinct from the rest of the week",
+       "Add a CTA"
+      ],
+      "thumb": "1gyEkeaacSUqsxYvsdTeSzYrhE_gbnTL2"
+     },
+     {
+      "name": "Tamil_ring_1",
+      "lang": "Tamil",
+      "track": "Vernacular-native",
+      "total": 70,
+      "groups": {
+       "P": 80,
+       "R": 65,
+       "S": 79,
+       "A": 40,
+       "D": 75,
+       "T": 55,
+       "N": 75
+      },
+      "weights": {
+       "P": 25,
+       "R": 25,
+       "S": 15,
+       "A": 10,
+       "N": 10,
+       "D": 10,
+       "T": 5
+      },
+      "sizes": [
+       {
+        "size": "9:16",
+        "ok": false,
+        "notes": [
+         "Axis Max Life logo and the trust badges sit in the top 14%, under the Stories/Reels header"
+        ]
+       },
+       {
+        "size": "4:5",
+        "ok": true,
+        "notes": [
+         "Logo and badges sit within the top 10% that's cropped when 4:5 is shown as a square"
+        ]
+       },
+       {
+        "size": "1:1",
+        "ok": true,
+        "notes": []
+       },
+       {
+        "size": "1.91:1",
+        "ok": true,
+        "notes": [
+         "Tight layout; key text stays inside the middle 80%"
+        ]
+       }
+      ],
+      "remark": "Gold bangle with a bow is a strong Tamil cultural cue, and the only gold or gift visual this week. The link between the bangle and the insurance isn't obvious, and the headline is small.",
+      "fixes": [
+       "Enlarge the headline",
+       "Clarify the bangle's link to the offer (a gift of security for the family)",
+       "9:16 has empty space at the bottom — move the price block down slightly, staying above 65%"
+      ],
+      "thumb": "1OegQkX0-J4IIf8uaH1oZYehcz-yFD_Dw"
+     },
+     {
+      "name": "Kannada_bus",
+      "lang": "Kannada",
+      "track": "Vernacular-native",
+      "total": 70,
+      "groups": {
+       "P": 80,
+       "R": 65,
+       "S": 64,
+       "A": 60,
+       "D": 65,
+       "T": 75,
+       "N": 80
+      },
+      "weights": {
+       "P": 25,
+       "R": 25,
+       "S": 15,
+       "A": 10,
+       "N": 10,
+       "D": 10,
+       "T": 5
+      },
+      "sizes": [
+       {
+        "size": "9:16",
+        "ok": false,
+        "notes": [
+         "Axis Max Life logo and the trust badges sit in the top 14%, under the Stories/Reels header",
+         "Part of the headline falls in the bottom 35%",
+         "'Premiums revise every 3 months' falls in the bottom 35%"
+        ]
+       },
+       {
+        "size": "4:5",
+        "ok": true,
+        "notes": [
+         "Logo and badges sit within the top 10% that's cropped when 4:5 is shown as a square"
+        ]
+       },
+       {
+        "size": "1:1",
+        "ok": true,
+        "notes": []
+       },
+       {
+        "size": "1.91:1",
+        "ok": true,
+        "notes": [
+         "Tight layout; key text stays inside the middle 80%"
+        ]
+       }
+      ],
+      "remark": "Rainy Bengaluru avenue and bus stop is atmospheric and local. Proposition is up top, but the question headline sits low and small, inside the Reels UI zone on 9:16.",
+      "fixes": [
+       "Move the headline into the middle third on 9:16",
+       "Increase headline size",
+       "Brighten the scene slightly for contrast"
+      ],
+      "thumb": "1KIbVdPD1HosCpyFN9AtILytIrKJrlBW3"
+     },
+     {
+      "name": "Hindi_family",
+      "lang": "Hindi",
+      "track": "Vernacular-adapted",
+      "total": 70,
+      "groups": {
+       "P": 80,
+       "R": 75,
+       "S": 64,
+       "A": 75,
+       "D": 60,
+       "T": 65,
+       "N": 50
+      },
+      "weights": {
+       "P": 25,
+       "R": 25,
+       "S": 15,
+       "A": 10,
+       "N": 10,
+       "D": 10,
+       "T": 5
+      },
+      "sizes": [
+       {
+        "size": "9:16",
+        "ok": false,
+        "notes": [
+         "Axis Max Life logo and the trust badges sit in the top 14%, under the Stories/Reels header",
+         "'Premiums revise every 3 months' falls in the bottom 35%"
+        ]
+       },
+       {
+        "size": "4:5",
+        "ok": true,
+        "notes": [
+         "Logo and badges sit within the top 10% that's cropped when 4:5 is shown as a square"
+        ]
+       },
+       {
+        "size": "1:1",
+        "ok": true,
+        "notes": []
+       },
+       {
+        "size": "1.91:1",
+        "ok": true,
+        "notes": [
+         "Tight layout; key text stays inside the middle 80%"
+        ]
+       }
+      ],
+      "remark": "Real young-family photo with a torn-paper layout gives a clear persona and a warm tone. The revision line sits in the Reels UI zone on 9:16.",
+      "fixes": [
+       "Move the revision line up on 9:16",
+       "Add a North Indian cue to make it vernacular-native"
+      ],
+      "thumb": "1Z4QN-6s4Bk6J0oqpXJPCN2Hjuqw1lvgC"
+     },
+     {
+      "name": "English_stairs_2",
+      "lang": "English",
+      "track": "English",
+      "total": 69,
+      "groups": {
+       "P": 85,
+       "R": 80,
+       "S": 59,
+       "A": 50,
+       "D": 55,
+       "T": 60
+      },
+      "weights": {
+       "P": 25,
+       "R": 25,
+       "S": 15,
+       "A": 10,
+       "D": 15,
+       "T": 10
+      },
+      "sizes": [
+       {
+        "size": "9:16",
+        "ok": false,
+        "notes": [
+         "Axis Max Life logo and the trust badges sit in the top 14%, under the Stories/Reels header",
+         "₹892/month falls in the bottom 35%, under the Reels caption and CTA"
+        ]
+       },
+       {
+        "size": "4:5",
+        "ok": true,
+        "notes": [
+         "Logo and badges sit within the top 10% that's cropped when 4:5 is shown as a square"
+        ]
+       },
+       {
+        "size": "1:1",
+        "ok": true,
+        "notes": []
+       },
+       {
+        "size": "1.91:1",
+        "ok": true,
+        "notes": [
+         "Tight layout; key text stays inside the middle 80%"
+        ]
+       }
+      ],
+      "remark": "Clear 'buy earlier, pay lower' metaphor with clean hierarchy. Same message as English_domino_5, so Meta will likely treat the two as one concept.",
+      "fixes": [
+       "Lift the ₹892/month pill out of the bottom 35% on 9:16",
+       "Make the figure on the stairs larger so there's a person to target",
+       "Differentiate the message from domino_5 (for example, an age-based price comparison)"
+      ],
+      "thumb": "1mshBlmjwPivI8DL9Q_q9yBFm8C06uUbt"
+     },
+     {
+      "name": "Malayalam_calendar_2",
+      "lang": "Malayalam",
+      "track": "Vernacular-native",
+      "total": 69,
+      "groups": {
+       "P": 85,
+       "R": 80,
+       "S": 74,
+       "A": 30,
+       "D": 40,
+       "T": 60,
+       "N": 70
+      },
+      "weights": {
+       "P": 25,
+       "R": 25,
+       "S": 15,
+       "A": 10,
+       "N": 10,
+       "D": 10,
+       "T": 5
+      },
+      "sizes": [
+       {
+        "size": "9:16",
+        "ok": false,
+        "notes": [
+         "Axis Max Life logo and the trust badges sit in the top 14%, under the Stories/Reels header"
+        ]
+       },
+       {
+        "size": "4:5",
+        "ok": true,
+        "notes": [
+         "Logo and badges sit within the top 10% that's cropped when 4:5 is shown as a square"
+        ]
+       },
+       {
+        "size": "1:1",
+        "ok": true,
+        "notes": []
+       },
+       {
+        "size": "1.91:1",
+        "ok": true,
+        "notes": [
+         "Tight layout; key text stays inside the middle 80%"
+        ]
+       }
+      ],
+      "remark": "Kerala pillar and red-oxide floor give a strong regional setting, and the hierarchy is clean. No person, and it's part of the calendar cluster.",
+      "fixes": [
+       "Add a person in the Kerala setting",
+       "The revision line is borderline on 9:16 — lift it slightly",
+       "Differentiate from the other calendar statics"
+      ],
+      "thumb": "1OOstNngjz4dxmpLRE5WF9ZvUoRIzPs1F"
+     },
+     {
+      "name": "English_domino_5",
+      "lang": "English",
+      "track": "English",
+      "total": 68,
+      "groups": {
+       "P": 85,
+       "R": 80,
+       "S": 59,
+       "A": 40,
+       "D": 50,
+       "T": 65
+      },
+      "weights": {
+       "P": 25,
+       "R": 25,
+       "S": 15,
+       "A": 10,
+       "D": 15,
+       "T": 10
+      },
+      "sizes": [
+       {
+        "size": "9:16",
+        "ok": false,
+        "notes": [
+         "Axis Max Life logo and the trust badges sit in the top 14%, under the Stories/Reels header",
+         "₹892/month falls in the bottom 35%, under the Reels caption and CTA",
+         "'Premiums revise every 3 months' falls in the bottom 35%"
+        ]
+       },
+       {
+        "size": "4:5",
+        "ok": true,
+        "notes": [
+         "Logo and badges sit within the top 10% that's cropped when 4:5 is shown as a square"
+        ]
+       },
+       {
+        "size": "1:1",
+        "ok": true,
+        "notes": []
+       },
+       {
+        "size": "1.91:1",
+        "ok": true,
+        "notes": [
+         "Tight layout; key text stays inside the middle 80%"
+        ]
+       }
+      ],
+      "remark": "Domino metaphor is clear and premium-looking. It repeats the stairs message, and the only human element is a hand.",
+      "fixes": [
+       "Move ₹892 and the revision line up on 9:16",
+       "Swap the message or visual so it doesn't overlap stairs_2",
+       "Show who's buying (age or life stage)"
+      ],
+      "thumb": "12fnwXB2LnpnkqKldNcWfNsSD8cs4hpnh"
+     },
+     {
+      "name": "Hindi_bus",
+      "lang": "Hindi",
+      "track": "Vernacular-adapted",
+      "total": 67,
+      "groups": {
+       "P": 80,
+       "R": 75,
+       "S": 59,
+       "A": 45,
+       "D": 60,
+       "T": 60,
+       "N": 60
+      },
+      "weights": {
+       "P": 25,
+       "R": 25,
+       "S": 15,
+       "A": 10,
+       "N": 10,
+       "D": 10,
+       "T": 5
+      },
+      "sizes": [
+       {
+        "size": "9:16",
+        "ok": false,
+        "notes": [
+         "Axis Max Life logo and the trust badges sit in the top 14%, under the Stories/Reels header",
+         "₹892/month falls in the bottom 35%, under the Reels caption and CTA",
+         "'Premiums revise every 3 months' falls in the bottom 35%"
+        ]
+       },
+       {
+        "size": "4:5",
+        "ok": true,
+        "notes": [
+         "Logo and badges sit within the top 10% that's cropped when 4:5 is shown as a square"
+        ]
+       },
+       {
+        "size": "1:1",
+        "ok": true,
+        "notes": []
+       },
+       {
+        "size": "1.91:1",
+        "ok": true,
+        "notes": [
+         "Tight layout; key text stays inside the middle 80%"
+        ]
+       }
+      ],
+      "remark": "Illustrated bus on a highway road gives a different look from the English photo bus. Price pill and revision line drop into the Reels UI zone on 9:16.",
+      "fixes": [
+       "Move ₹892 and the revision line up on 9:16",
+       "Add a passenger to give a persona"
+      ],
+      "thumb": "1nKtG0O0Oq71YKcN1b57ix3d10AxCdLJB"
+     },
+     {
+      "name": "English_silhouette_1",
+      "lang": "English",
+      "track": "English",
+      "total": 66,
+      "groups": {
+       "P": 80,
+       "R": 70,
+       "S": 59,
+       "A": 55,
+       "D": 60,
+       "T": 55
+      },
+      "weights": {
+       "P": 25,
+       "R": 25,
+       "S": 15,
+       "A": 10,
+       "D": 15,
+       "T": 10
+      },
+      "sizes": [
+       {
+        "size": "9:16",
+        "ok": false,
+        "notes": [
+         "Axis Max Life logo and the trust badges sit in the top 14%, under the Stories/Reels header",
+         "₹892/month falls in the bottom 35%, under the Reels caption and CTA",
+         "'Premiums revise every 3 months' falls in the bottom 35%"
+        ]
+       },
+       {
+        "size": "4:5",
+        "ok": true,
+        "notes": [
+         "Logo and badges sit within the top 10% that's cropped when 4:5 is shown as a square"
+        ]
+       },
+       {
+        "size": "1:1",
+        "ok": true,
+        "notes": []
+       },
+       {
+        "size": "1.91:1",
+        "ok": true,
+        "notes": [
+         "Tight layout; key text stays inside the middle 80%"
+        ]
+       }
+      ],
+      "remark": "Bold ₹2 Cr lockup reads instantly, and the family silhouette sets the right emotional tone. Persona is generic, and the 9:16 pushes the price into the Reels UI.",
+      "fixes": [
+       "Move ₹892/month and the revision line above the 65% mark on 9:16",
+       "Make the silhouettes read as a specific family stage (young parents, one child)",
+       "Add a visible CTA such as 'Check your premium'"
+      ],
+      "thumb": "1519gFRA1u4g5HsZVD6MSy9YQv2Leqi5t"
+     },
+     {
+      "name": "Bengali_family",
+      "lang": "Bengali",
+      "track": "Vernacular-native",
+      "total": 66,
+      "groups": {
+       "P": 75,
+       "R": 60,
+       "S": 54,
+       "A": 65,
+       "D": 70,
+       "T": 60,
+       "N": 80
+      },
+      "weights": {
+       "P": 25,
+       "R": 25,
+       "S": 15,
+       "A": 10,
+       "N": 10,
+       "D": 10,
+       "T": 5
+      },
+      "sizes": [
+       {
+        "size": "9:16",
+        "ok": false,
+        "notes": [
+         "Axis Max Life logo and the trust badges sit in the top 14%, under the Stories/Reels header",
+         "Part of the headline falls in the bottom 35%",
+         "₹892/month falls in the bottom 35%, under the Reels caption and CTA"
+        ]
+       },
+       {
+        "size": "4:5",
+        "ok": true,
+        "notes": [
+         "Logo and badges sit within the top 10% that's cropped when 4:5 is shown as a square"
+        ]
+       },
+       {
+        "size": "1:1",
+        "ok": true,
+        "notes": []
+       },
+       {
+        "size": "1.91:1",
+        "ok": true,
+        "notes": [
+         "Tight layout; key text stays inside the middle 80%"
+        ]
+       }
+      ],
+      "remark": "Kantha-style hand-drawn family is a distinctive Bengali cue. The headline sits at the bottom, below the price, which reverses the reading order and lands in the Reels UI zone.",
+      "fixes": [
+       "Move the headline to the top, above ₹2 Cr",
+       "Lift ₹892 and the headline out of the bottom 35% on 9:16"
+      ],
+      "thumb": "1P6eYa2dWXKDHwfzRTbq10rhHPmoL4prV"
+     },
+     {
+      "name": "Hindi_calendar",
+      "lang": "Hindi",
+      "track": "Vernacular-adapted",
+      "total": 65,
+      "groups": {
+       "P": 80,
+       "R": 75,
+       "S": 69,
+       "A": 45,
+       "D": 40,
+       "T": 55,
+       "N": 45
+      },
+      "weights": {
+       "P": 25,
+       "R": 25,
+       "S": 15,
+       "A": 10,
+       "N": 10,
+       "D": 10,
+       "T": 5
+      },
+      "sizes": [
+       {
+        "size": "9:16",
+        "ok": false,
+        "notes": [
+         "Axis Max Life logo and the trust badges sit in the top 14%, under the Stories/Reels header",
+         "'Premiums revise every 3 months' falls in the bottom 35%"
+        ]
+       },
+       {
+        "size": "4:5",
+        "ok": true,
+        "notes": [
+         "Logo and badges sit within the top 10% that's cropped when 4:5 is shown as a square"
+        ]
+       },
+       {
+        "size": "1:1",
+        "ok": true,
+        "notes": []
+       },
+       {
+        "size": "1.91:1",
+        "ok": true,
+        "notes": [
+         "Tight layout; key text stays inside the middle 80%"
+        ]
+       }
+      ],
+      "remark": "Clean Hindi copy, and the '3' on the calendar reinforces the 3-month revision. The family photo frame is small. Part of the calendar cluster.",
+      "fixes": [
+       "Enlarge the family photo",
+       "Move the revision line up on 9:16",
+       "Differentiate from the other calendar statics"
+      ],
+      "thumb": "14t-PlDYY6t_aheo-ry__X_v3sYocziwR"
+     },
+     {
+      "name": "Marathi_calendar_3",
+      "lang": "Marathi",
+      "track": "Vernacular-adapted",
+      "total": 64,
+      "groups": {
+       "P": 80,
+       "R": 65,
+       "S": 54,
+       "A": 70,
+       "D": 45,
+       "T": 55,
+       "N": 50
+      },
+      "weights": {
+       "P": 25,
+       "R": 25,
+       "S": 15,
+       "A": 10,
+       "N": 10,
+       "D": 10,
+       "T": 5
+      },
+      "sizes": [
+       {
+        "size": "9:16",
+        "ok": false,
+        "notes": [
+         "Axis Max Life logo and the trust badges sit in the top 14%, under the Stories/Reels header",
+         "Part of the headline falls in the bottom 35%"
+        ]
+       },
+       {
+        "size": "4:5",
+        "ok": true,
+        "notes": [
+         "Logo and badges sit within the top 10% that's cropped when 4:5 is shown as a square"
+        ]
+       },
+       {
+        "size": "1:1",
+        "ok": true,
+        "notes": []
+       },
+       {
+        "size": "1.91:1",
+        "ok": true,
+        "notes": [
+         "Tight layout; key text stays inside the middle 80%"
+        ]
+       }
+      ],
+      "remark": "Young couple photo gives a clear persona. The headline is split above and below the calendar, and its second half sits in the Reels UI zone on 9:16.",
+      "fixes": [
+       "Keep the headline in one block above the calendar",
+       "Move it out of the bottom 35% on 9:16",
+       "Calendar device overlaps 6 other statics this week"
+      ],
+      "thumb": "1xP4cCEDv5fpKs7IwYgn8pKdyI9mYC7yi"
+     },
+     {
+      "name": "Tamil_calendar_2",
+      "lang": "Tamil",
+      "track": "Vernacular-adapted",
+      "total": 63,
+      "groups": {
+       "P": 80,
+       "R": 75,
+       "S": 69,
+       "A": 30,
+       "D": 35,
+       "T": 55,
+       "N": 50
+      },
+      "weights": {
+       "P": 25,
+       "R": 25,
+       "S": 15,
+       "A": 10,
+       "N": 10,
+       "D": 10,
+       "T": 5
+      },
+      "sizes": [
+       {
+        "size": "9:16",
+        "ok": false,
+        "notes": [
+         "Axis Max Life logo and the trust badges sit in the top 14%, under the Stories/Reels header",
+         "'Premiums revise every 3 months' falls in the bottom 35%"
+        ]
+       },
+       {
+        "size": "4:5",
+        "ok": true,
+        "notes": [
+         "Logo and badges sit within the top 10% that's cropped when 4:5 is shown as a square"
+        ]
+       },
+       {
+        "size": "1:1",
+        "ok": true,
+        "notes": []
+       },
+       {
+        "size": "1.91:1",
+        "ok": true,
+        "notes": [
+         "Tight layout; key text stays inside the middle 80%"
+        ]
+       }
+      ],
+      "remark": "Good Tamil copy and a warm wooden-door setting. Still part of the calendar cluster, with no person.",
+      "fixes": [
+       "Add a Tamil family or person",
+       "Move the revision line up on 9:16",
+       "Differentiate from the other calendar statics"
+      ],
+      "thumb": "1bUHjyx5gGWN9cSVP7soH10XR_4uGxf70"
+     },
+     {
+      "name": "Kannada_calendar_1",
+      "lang": "Kannada",
+      "track": "Vernacular-adapted",
+      "total": 62,
+      "groups": {
+       "P": 80,
+       "R": 75,
+       "S": 69,
+       "A": 30,
+       "D": 30,
+       "T": 50,
+       "N": 45
+      },
+      "weights": {
+       "P": 25,
+       "R": 25,
+       "S": 15,
+       "A": 10,
+       "N": 10,
+       "D": 10,
+       "T": 5
+      },
+      "sizes": [
+       {
+        "size": "9:16",
+        "ok": false,
+        "notes": [
+         "Axis Max Life logo and the trust badges sit in the top 14%, under the Stories/Reels header",
+         "'Premiums revise every 3 months' falls in the bottom 35%"
+        ]
+       },
+       {
+        "size": "4:5",
+        "ok": true,
+        "notes": [
+         "Logo and badges sit within the top 10% that's cropped when 4:5 is shown as a square"
+        ]
+       },
+       {
+        "size": "1:1",
+        "ok": true,
+        "notes": []
+       },
+       {
+        "size": "1.91:1",
+        "ok": true,
+        "notes": [
+         "Tight layout; key text stays inside the middle 80%"
+        ]
+       }
+      ],
+      "remark": "Clear Kannada copy and a readable number block, but the calendar is generic and visually close to the Telugu and Bengali versions.",
+      "fixes": [
+       "Add a Kannada-specific cue",
+       "Move the revision line up on 9:16",
+       "Likely grouped with the other calendar statics by Meta"
+      ],
+      "thumb": "1eQdQnwQFSBt6u6ZzMKlYWdDFSHGjmwX9"
+     },
+     {
+      "name": "Telugu_calendar",
+      "lang": "Telugu",
+      "track": "Vernacular-adapted",
+      "total": 61,
+      "groups": {
+       "P": 80,
+       "R": 70,
+       "S": 69,
+       "A": 30,
+       "D": 35,
+       "T": 50,
+       "N": 45
+      },
+      "weights": {
+       "P": 25,
+       "R": 25,
+       "S": 15,
+       "A": 10,
+       "N": 10,
+       "D": 10,
+       "T": 5
+      },
+      "sizes": [
+       {
+        "size": "9:16",
+        "ok": false,
+        "notes": [
+         "Axis Max Life logo and the trust badges sit in the top 14%, under the Stories/Reels header",
+         "'Premiums revise every 3 months' falls in the bottom 35%"
+        ]
+       },
+       {
+        "size": "4:5",
+        "ok": true,
+        "notes": [
+         "Logo and badges sit within the top 10% that's cropped when 4:5 is shown as a square"
+        ]
+       },
+       {
+        "size": "1:1",
+        "ok": true,
+        "notes": []
+       },
+       {
+        "size": "1.91:1",
+        "ok": true,
+        "notes": [
+         "Tight layout; key text stays inside the middle 80%"
+        ]
+       }
+      ],
+      "remark": "Native Telugu script and correct number format, but the calendar visual is generic and could be any market.",
+      "fixes": [
+       "Add a Telugu-specific cue (people, setting, festival)",
+       "Move the revision line up on 9:16",
+       "One of 7 calendar statics this week — likely grouped together by Meta"
+      ],
+      "thumb": "1T85kCA_cFIWsbj8-EIUzFiCNSxF5uTBL"
+     },
+     {
+      "name": "Marathi_silhouette_1",
+      "lang": "Marathi",
+      "track": "Vernacular-adapted",
+      "total": 58,
+      "groups": {
+       "P": 75,
+       "R": 60,
+       "S": 59,
+       "A": 45,
+       "D": 55,
+       "T": 40,
+       "N": 35
+      },
+      "weights": {
+       "P": 25,
+       "R": 25,
+       "S": 15,
+       "A": 10,
+       "N": 10,
+       "D": 10,
+       "T": 5
+      },
+      "sizes": [
+       {
+        "size": "9:16",
+        "ok": false,
+        "notes": [
+         "Axis Max Life logo and the trust badges sit in the top 14%, under the Stories/Reels header",
+         "₹892/month falls in the bottom 35%, under the Reels caption and CTA",
+         "'Premiums revise every 3 months' falls in the bottom 35%"
+        ]
+       },
+       {
+        "size": "4:5",
+        "ok": true,
+        "notes": [
+         "Logo and badges sit within the top 10% that's cropped when 4:5 is shown as a square"
+        ]
+       },
+       {
+        "size": "1:1",
+        "ok": true,
+        "notes": []
+       },
+       {
+        "size": "1.91:1",
+        "ok": true,
+        "notes": [
+         "Tight layout; key text stays inside the middle 80%"
+        ]
+       }
+      ],
+      "remark": "The thin line-art family and hut feel light and don't stop the scroll. 'लाइफ कव्हर' is transliterated English rather than Marathi.",
+      "fixes": [
+       "Use a stronger visual (a photo or a richer illustration)",
+       "Consider जीवन विमा कव्हर instead of लाइफ कव्हर",
+       "Move ₹892 and the revision line up on 9:16"
+      ],
+      "thumb": "1yg8YQmANqSF8G24uin91fbfC6KpeU2lo"
+     },
+     {
+      "name": "Bengali_calendar",
+      "lang": "Bengali",
+      "track": "Vernacular-adapted",
+      "total": 52,
+      "groups": {
+       "P": 75,
+       "R": 55,
+       "S": 54,
+       "A": 25,
+       "D": 30,
+       "T": 45,
+       "N": 40
+      },
+      "weights": {
+       "P": 25,
+       "R": 25,
+       "S": 15,
+       "A": 10,
+       "N": 10,
+       "D": 10,
+       "T": 5
+      },
+      "sizes": [
+       {
+        "size": "9:16",
+        "ok": false,
+        "notes": [
+         "Axis Max Life logo and the trust badges sit in the top 14%, under the Stories/Reels header",
+         "Part of the headline falls in the bottom 35%",
+         "₹892/month falls in the bottom 35%, under the Reels caption and CTA",
+         "'Premiums revise every 3 months' falls in the bottom 35%"
+        ]
+       },
+       {
+        "size": "4:5",
+        "ok": true,
+        "notes": [
+         "Logo and badges sit within the top 10% that's cropped when 4:5 is shown as a square"
+        ]
+       },
+       {
+        "size": "1:1",
+        "ok": true,
+        "notes": []
+       },
+       {
+        "size": "1.91:1",
+        "ok": true,
+        "notes": [
+         "Tight layout; key text stays inside the middle 80%"
+        ]
+       }
+      ],
+      "remark": "Weakest hierarchy this week: the question headline is buried inside the calendar under ₹2 Cr, and on 9:16 the headline, price and revision line all fall in the Reels UI zone. No person or Bengali cue.",
+      "fixes": [
+       "Bring the headline to the top",
+       "Redo the 9:16 so everything important is in the middle third",
+       "Add a Bengali cue or person"
+      ],
+      "thumb": "1JPAK4HmkNuOW-XgJilZLxRS4pb_zG3fp"
+     }
+    ],
+    "scoredAt": "2026-12-03T14:30:00Z",
+    "note": "Scored by Claude from the actual images, with safe zones overlaid per size. Weights: English P25 R25 S15 A10 D15 T10; Vernacular P25 R25 S15 A10 N10 D10 T5."
+   }
   }
  ]
 }

@@ -91,6 +91,44 @@
   .sizes{display:flex;gap:6px;margin-top:8px}
   .sizes button{flex:1;aspect-ratio:1;padding:0;border:2px solid transparent;border-radius:5px;background:#ecebe6 center/contain no-repeat;cursor:pointer}
   .sizes button[aria-pressed=true]{border-color:var(--ink)}
+  /* Feedback */
+  .fb-sum{padding:16px 0 6px;display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:18px}
+  .fb-avg{background:var(--bg);border-radius:6px;padding:14px;text-align:center}
+  .fb-avg b{display:block;font-size:40px;line-height:1;font-variant-numeric:tabular-nums}
+  .fb-avg span{font-size:12px;color:var(--muted)}
+  .fb-head{font-weight:600;margin:0 0 10px}
+  .fb-issues{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+  .fb-issues li{font-size:13px;line-height:1.45;padding-left:12px;border-left:3px solid var(--brand)}
+  .fb-issues li b{display:block;font-size:13px}
+  .fb-meta{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
+  .fb-meta span{font-size:12px;padding:2px 9px;border-radius:999px;background:var(--brand-soft);color:var(--brand);font-weight:600}
+  .fb-next{font-size:13px;margin:12px 0 0;padding-left:18px}
+  .fb-rows{display:grid;gap:8px;margin-top:14px}
+  details.fb{border:1px solid var(--line);border-radius:6px;background:var(--card)}
+  details.fb>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:64px minmax(0,1fr) 64px;gap:14px;align-items:center;padding:10px 12px}
+  details.fb>summary::-webkit-details-marker{display:none}
+  .fb-th{width:64px;height:64px;border-radius:4px;background:#ecebe6 center/cover no-repeat}
+  .fb-name{font-weight:600;font-size:14px}
+  .fb-tags{display:flex;flex-wrap:wrap;gap:5px;margin:3px 0 4px}
+  .fb-tags span{font-size:11px;padding:1px 7px;border-radius:3px;background:var(--video-soft);color:var(--video);font-weight:600}
+  .fb-tags span.nat{background:#e4f1e7;color:#23683a}
+  .fb-rem{font-size:13px;color:var(--muted);line-height:1.4}
+  .fb-score{font-size:26px;font-weight:700;text-align:right;font-variant-numeric:tabular-nums;line-height:1}
+  .fb-score small{display:block;font-size:11px;font-weight:600;margin-top:3px}
+  .band-hi{color:#23683a}.band-mid{color:#9a6b00}.band-lo{color:#b3261e}
+  .fb-body{border-top:1px solid var(--line);padding:14px 12px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+  .fb-body h4{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin:0 0 8px}
+  .gb{margin:0 0 9px}
+  .gb div{display:flex;justify-content:space-between;font-size:13px}
+  .gb .bar{height:6px;margin-top:4px}
+  .gb .bar i{background:var(--video)} .gb.lo .bar i{background:#b3261e} .gb.lo div span{color:#b3261e;font-weight:600}
+  .sz{display:grid;gap:6px;margin-bottom:14px}
+  .sz div{font-size:13px;line-height:1.4}
+  .sz b{display:inline-block;min-width:52px;font-size:12px;padding:1px 6px;border-radius:3px;margin-right:6px;text-align:center}
+  .sz .ok b{background:#e4f1e7;color:#23683a}.sz .bad b{background:#fbe4e2;color:#b3261e}
+  .fx{margin:0;padding-left:18px;font-size:13px;line-height:1.5}
+  .fb-ctrl{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+  @media(max-width:680px){.fb-sum,.fb-body{grid-template-columns:1fr}details.fb>summary{grid-template-columns:48px minmax(0,1fr) 52px}.fb-th{width:48px;height:48px}}
   .wk-empty{color:var(--muted);font-size:14px;padding:18px 0}
   @media (max-width:680px){
     .tiles{grid-template-columns:1fr 1fr 1fr;gap:8px}.tile{padding:12px}.tile .v{font-size:26px}
@@ -104,6 +142,7 @@
     <a class="top-tab" role="tab" href="#received" data-view="counts" aria-selected="true">Creatives Received</a>
     <a class="top-tab" role="tab" href="#reels" data-view="reels" aria-selected="false">Reels</a>
     <a class="top-tab" role="tab" href="#statics" data-view="statics" aria-selected="false">Statics</a>
+    <a class="top-tab" role="tab" href="#feedback" data-view="feedback" aria-selected="false">Feedback</a>
   </nav>
   <div id="view-counts">
   <header>
@@ -172,6 +211,19 @@
     <p class="wk-sub">Statics logged in the Term – Brand tracker each week, with every size uploaded to the row’s Drive folder. Click a week to expand or collapse it, and click a size to preview it. Images show for anyone signed in to a Google account that can open the Drive files.</p>
     <div class="wk-filters" data-kind="statics"></div>
     <div class="wk-list" data-kind="statics"><p class="wk-empty">Loading…</p></div>
+  </section>
+  </div>
+  <div id="view-feedback" hidden>
+  <header>
+    <div>
+      <p class="eyebrow">Axis Max Life × HiveMinds · Term</p>
+      <h1>Static feedback</h1>
+    </div>
+  </header>
+  <section class="wk-sec">
+    <p class="wk-sub">Each static received this week, scored out of 100 on proposition, readability, safe zones for each size, audience signal, distinctiveness (how Meta's Andromeda system groups similar ads) and, for vernacular statics, how native they feel. Open a static for its full breakdown and fixes.</p>
+    <div class="wk-filters" id="fb-filters"></div>
+    <div id="fb-list"><p class="wk-empty">Loading…</p></div>
   </section>
   </div>
 </div>
@@ -343,8 +395,8 @@ setInterval(load, 30 * 60 * 1000);
 
   // Top tabs: #received (default), #reels, #statics
   const showView = () => {
-    const v = ['#reels','#statics'].includes(location.hash) ? location.hash.slice(1) : 'counts';
-    ['counts','reels','statics'].forEach(k => document.getElementById('view-' + k).hidden = k !== v);
+    const v = ['#reels','#statics','#feedback'].includes(location.hash) ? location.hash.slice(1) : 'counts';
+    ['counts','reels','statics','feedback'].forEach(k => document.getElementById('view-' + k).hidden = k !== v);
     document.querySelectorAll('.top-tab').forEach(t => t.setAttribute('aria-selected', t.dataset.view === v));
   };
   window.addEventListener('hashchange', showView);
@@ -352,9 +404,73 @@ setInterval(load, 30 * 60 * 1000);
 
   fetch('/creatives-weekly.json?t=' + Date.now(), {cache:'no-store'})
     .then(r => { if (!r.ok) throw 0; return r.json(); })
-    .then(d => { DATA.weeks = d.weeks; Object.values(KINDS).forEach(K => K.draw()); })
+    .then(d => { DATA.weeks = d.weeks; Object.values(KINDS).forEach(K => K.draw()); window.__drawFeedback && window.__drawFeedback(d.weeks); })
     .catch(() => document.querySelectorAll('.wk-list').forEach(el =>
       el.innerHTML = '<p class="wk-empty">Couldn\'t load this week\'s creatives. Please reload the page.</p>'));
+}
+</script>
+
+<script>
+// Feedback: static scores from weeks[].feedback
+{
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const thumb = id => `https://drive.google.com/thumbnail?id=${encodeURIComponent(id)}&sz=w200`;
+  const G = {P:'Proposition',R:'Readability',S:'Safe zones (all sizes)',A:'Audience signal',N:'Vernacular nativeness',D:'Distinctiveness (Andromeda)',T:'Thumb-stop, brand & CTA'};
+  const band = t => t >= 70 ? ['band-hi','Strong'] : t >= 60 ? ['band-mid','Fix before scaling'] : ['band-lo','Needs rework'];
+  const st = {lang:'All', sort:'high', open:{}};
+  let weeks = null;
+  const fEl = document.getElementById('fb-filters'), lEl = document.getElementById('fb-list');
+  const group = l => l === 'English' ? 'English' : 'Vernacular';
+
+  const row = i => {
+    const [cls, lbl] = band(i.total);
+    const bars = Object.keys(i.weights).map(k => `<div class="gb ${i.groups[k] < 50 ? 'lo' : ''}"><div>${G[k]} <span>${i.groups[k]}% · ${i.weights[k]} pts</span></div>
+      <div class="bar"><i style="width:${i.groups[k]}%"></i></div></div>`).join('');
+    const sizes = i.sizes.map(z => `<div class="${z.ok ? 'ok' : 'bad'}"><b>${esc(z.size)}</b>${z.ok ? (z.notes.length ? esc(z.notes.join('. ')) : 'Clear') : esc(z.notes.join('. '))}</div>`).join('');
+    return `<details class="fb">
+      <summary><span class="fb-th" style="background-image:url('${thumb(i.thumb)}')"></span>
+        <span><span class="fb-name">${esc(i.name)}</span>
+          <span class="fb-tags"><span class="${i.track === 'Vernacular-native' ? 'nat' : ''}">${esc(i.track)}</span><span>${esc(i.lang)}</span></span>
+          <span class="fb-rem">${esc(i.remark)}</span></span>
+        <span class="fb-score ${cls}">${i.total}<small>${lbl}</small></span></summary>
+      <div class="fb-body"><div><h4>Score breakdown</h4>${bars}</div>
+        <div><h4>Safe zones by size</h4><div class="sz">${sizes}</div><h4>Fixes</h4><ol class="fx">${i.fixes.map(f => `<li>${esc(f)}</li>`).join('')}</ol></div></div>
+    </details>`;
+  };
+
+  const draw = () => {
+    if (!weeks) return;
+    fEl.innerHTML = '<span>Language</span>' + ['All','English','Vernacular'].map(l =>
+      `<button class="chip" data-lang="${l}" aria-pressed="${st.lang===l}">${l}</button>`).join('') +
+      '<span style="margin-left:12px">Sort</span>' + [['high','Highest first'],['low','Lowest first']].map(([k,l]) =>
+      `<button class="chip" data-sort="${k}" aria-pressed="${st.sort===k}">${l}</button>`).join('');
+    const ws = weeks.filter(w => w.feedback);
+    lEl.innerHTML = ws.map((w, idx) => {
+      const f = w.feedback, s = f.summary;
+      let items = f.items.filter(i => st.lang === 'All' || group(i.lang) === st.lang);
+      items = items.slice().sort((a,b) => st.sort === 'high' ? b.total - a.total : a.total - b.total);
+      const avg = items.length ? Math.round(items.reduce((a,i) => a + i.total, 0) / items.length) : 0;
+      const counts = items.reduce((o,i) => { const b = band(i.total)[1]; o[b] = (o[b]||0)+1; return o; }, {});
+      const isOpen = st.open[w.id] ?? (idx === 0);
+      return `<details class="week" data-week="${esc(w.id)}" ${isOpen ? 'open' : ''}>
+        <summary><b>${esc(w.title)}</b><span>${items.length} statics scored · average ${avg}</span>
+          <div class="langs">${['Strong','Fix before scaling','Needs rework'].filter(k => counts[k]).map(k => `<span class="${k==='Strong'?'tot':''}">${k} ${counts[k]}</span>`).join('')}</div></summary>
+        <div class="wk-body">
+          <div class="fb-sum">
+            <div class="fb-avg"><b>${avg}</b><span>average score${st.lang==='All'?'':' · '+st.lang}</span></div>
+            <div><p class="fb-head">${esc(s.headline)}</p>
+              <ul class="fb-issues">${s.issues.map(x => `<li><b>${esc(x.t)}</b>${esc(x.d)}</li>`).join('')}</ul>
+              <div class="fb-meta">${s.clusters.map(([c,n]) => `<span>${esc(c)} ×${n}</span>`).join('')}</div>
+              <ol class="fb-next">${s.next.map(x => `<li>${esc(x)}</li>`).join('')}</ol></div>
+          </div>
+          <div class="fb-rows">${items.map(row).join('') || '<p class="wk-empty">No statics match this filter.</p>'}</div>
+        </div></details>`;
+    }).join('') || '<p class="wk-empty">No feedback added yet.</p>';
+  };
+  fEl.addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return;
+    if (b.dataset.lang) st.lang = b.dataset.lang; if (b.dataset.sort) st.sort = b.dataset.sort; draw(); });
+  lEl.addEventListener('toggle', e => { const d = e.target; if (d.matches && d.matches('details.week')) st.open[d.dataset.week] = d.open; }, true);
+  window.__drawFeedback = w => { weeks = w; draw(); };
 }
 </script>
 </body>

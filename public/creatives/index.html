@@ -85,6 +85,12 @@
   .vcap h3{font-size:15px;margin:0 0 2px}
   .vcap .m{color:var(--muted);overflow-wrap:anywhere}
   .vcap a{color:var(--video);text-decoration:none}
+  .sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:22px 16px;margin-top:14px}
+  .sframe{position:relative;aspect-ratio:4/5;background:#ecebe6;border-radius:8px;overflow:hidden;display:block}
+  .sframe img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;color:transparent;font-size:0}
+  .sizes{display:flex;gap:6px;margin-top:8px}
+  .sizes button{flex:1;aspect-ratio:1;padding:0;border:2px solid transparent;border-radius:5px;background:#ecebe6 center/contain no-repeat;cursor:pointer}
+  .sizes button[aria-pressed=true]{border-color:var(--ink)}
   .wk-empty{color:var(--muted);font-size:14px;padding:18px 0}
   @media (max-width:680px){
     .tiles{grid-template-columns:1fr 1fr 1fr;gap:8px}.tile{padding:12px}.tile .v{font-size:26px}
@@ -97,6 +103,7 @@
   <nav class="top-tabs" role="tablist" aria-label="Views">
     <a class="top-tab" role="tab" href="#received" data-view="counts" aria-selected="true">Creatives Received</a>
     <a class="top-tab" role="tab" href="#reels" data-view="reels" aria-selected="false">Reels</a>
+    <a class="top-tab" role="tab" href="#statics" data-view="statics" aria-selected="false">Statics</a>
   </nav>
   <div id="view-counts">
   <header>
@@ -148,10 +155,23 @@
       <h1>Reels</h1>
     </div>
   </header>
-  <section class="wk-sec" id="weekly">
+  <section class="wk-sec">
     <p class="wk-sub">Reels logged in the Term – Brand tracker each week, with the vertical (9:16) video from Drive. Click a week to expand or collapse it. Videos play for anyone signed in to a Google account that can open the Drive file.</p>
-    <div class="wk-filters" id="wk-filters"></div>
-    <div id="wk-list"><p class="wk-empty">Loading…</p></div>
+    <div class="wk-filters" data-kind="reels"></div>
+    <div class="wk-list" data-kind="reels"><p class="wk-empty">Loading…</p></div>
+  </section>
+  </div>
+  <div id="view-statics" hidden>
+  <header>
+    <div>
+      <p class="eyebrow">Axis Max Life × HiveMinds · Term</p>
+      <h1>Statics</h1>
+    </div>
+  </header>
+  <section class="wk-sec">
+    <p class="wk-sub">Statics logged in the Term – Brand tracker each week, with every size uploaded to the row’s Drive folder. Click a week to expand or collapse it, and click a size to preview it. Images show for anyone signed in to a Google account that can open the Drive files.</p>
+    <div class="wk-filters" data-kind="statics"></div>
+    <div class="wk-list" data-kind="statics"><p class="wk-empty">Loading…</p></div>
   </section>
   </div>
 </div>
@@ -236,74 +256,105 @@ setInterval(load, 30 * 60 * 1000);
 </script>
 
 <script>
-// Reels: reads /creatives-weekly.json (newest week first).
+// Reels and Statics: both read /creatives-weekly.json (newest week first).
 {
-  const W = {data:null, lang:'All', open:{}};
+  const DATA = {weeks:null};
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const when = iso => { const d = new Date(iso);
     return d.toLocaleDateString('en-IN',{day:'numeric',month:'short',timeZone:'Asia/Kolkata'}) + ', ' +
            d.toLocaleTimeString('en-IN',{hour:'numeric',minute:'2-digit',timeZone:'Asia/Kolkata'}); };
   const group = l => l === 'English' ? 'English' : 'Vernacular';
-  const fEl = document.getElementById('wk-filters'), lEl = document.getElementById('wk-list');
+  const thumb = (id, w) => `https://drive.google.com/thumbnail?id=${encodeURIComponent(id)}&sz=w${w}`;
+  const view = id => `https://drive.google.com/file/d/${encodeURIComponent(id)}/view`;
 
-  const card = v => `<article>
-    <div class="frame"><span class="lang">${esc(v.lang)}</span>
-      <button class="play" data-id="${esc(v.id)}" aria-label="Play ${esc(v.name)}"
-        style="background-image:url('https://drive.google.com/thumbnail?id=${encodeURIComponent(v.id)}&sz=w500')"></button></div>
-    <div class="vcap"><h3>${esc(v.name)}</h3>
-      <div class="m">${esc(v.owner)} · uploaded ${esc(when(v.at))}</div>
-      <div class="m">${esc(v.file)}</div>
-      <a href="https://drive.google.com/file/d/${encodeURIComponent(v.id)}/view" target="_blank" rel="noopener">Open in Drive ↗</a></div></article>`;
-
-  // "Total 11 · Malayalam 3 · Telugu 3 …" for the current filter
-  const breakdown = items => {
-    const by = {};
-    items.forEach(v => { by[v.lang] = (by[v.lang] || 0) + 1; });
-    const parts = Object.entries(by).sort((a,b) => b[1]-a[1] || a[0].localeCompare(b[0]))
-      .map(([l,n]) => `<span>${esc(l)} ${n}</span>`).join('');
-    if (W.lang === 'English') return `<span class="tot">English ${items.length}</span>`;
-    return `<span class="tot">Total ${items.length}</span>${parts}`;
+  const KINDS = {
+    reels: {
+      field: 'videos', unit: 'reel',
+      card: v => `<article>
+        <div class="frame"><span class="lang">${esc(v.lang)}</span>
+          <button class="play" data-id="${esc(v.id)}" aria-label="Play ${esc(v.name)}"
+            style="background-image:url('${thumb(v.id,500)}')"></button></div>
+        <div class="vcap"><h3>${esc(v.name)}</h3>
+          <div class="m">${esc(v.owner)} · uploaded ${esc(when(v.at))}</div>
+          <div class="m">${esc(v.file)}</div>
+          <a href="${view(v.id)}" target="_blank" rel="noopener">Open in Drive ↗</a></div></article>`,
+      grid: 'vgrid'
+    },
+    statics: {
+      field: 'statics', unit: 'static',
+      card: v => `<article>
+        <a class="sframe" href="${view(v.files[0])}" target="_blank" rel="noopener" aria-label="Open ${esc(v.name)} in Drive">
+          <span class="lang">${esc(v.lang)}</span><img loading="lazy" alt="${esc(v.name)}" src="${thumb(v.files[0],700)}"></a>
+        ${v.files.length > 1 ? `<div class="sizes" role="group" aria-label="Sizes">${v.files.map((f,i) =>
+          `<button data-id="${esc(f)}" aria-pressed="${i===0}" aria-label="Size ${i+1}" style="background-image:url('${thumb(f,160)}')"></button>`).join('')}</div>` : ''}
+        <div class="vcap"><h3>${esc(v.name)}</h3>
+          <div class="m">${esc(v.owner)} · uploaded ${esc(when(v.at))} · ${v.files.length} size${v.files.length===1?'':'s'}</div>
+          <div class="m">${esc(v.arn || '')}</div></div></article>`,
+      grid: 'sgrid'
+    }
   };
 
-  function draw(){
-    if (!W.data) return;
-    fEl.innerHTML = '<span>Language</span>' + ['All','English','Vernacular'].map(l =>
-      `<button class="chip" data-lang="${l}" aria-pressed="${W.lang===l}">${l}</button>`).join('');
-    lEl.innerHTML = W.data.weeks.map((w, i) => {
-      const items = (w.videos || []).filter(v => W.lang === 'All' || group(v.lang) === W.lang);
-      const isOpen = W.open[w.id] ?? (i === 0);
-      const body = items.length ? `<div class="vgrid">${items.map(card).join('')}</div>`
-        : `<p class="wk-empty">No ${W.lang === 'All' ? '' : W.lang + ' '}reels this week.</p>`;
-      return `<details class="week" data-week="${esc(w.id)}" ${isOpen ? 'open' : ''}>
-        <summary><b>${esc(w.title)}</b><span>${esc(w.range)}</span><div class="langs">${breakdown(items)}</div></summary>
-        <div class="wk-body">${body}</div></details>`;
-    }).join('') || '<p class="wk-empty">No weeks added yet.</p>';
-  }
+  // "Total 21 · English 5 · Hindi 3 …" for the current filter
+  const breakdown = (items, lang) => {
+    if (lang === 'English') return `<span class="tot">English ${items.length}</span>`;
+    const by = {};
+    items.forEach(v => { by[v.lang] = (by[v.lang] || 0) + 1; });
+    return `<span class="tot">Total ${items.length}</span>` + Object.entries(by)
+      .sort((a,b) => b[1]-a[1] || a[0].localeCompare(b[0])).map(([l,n]) => `<span>${esc(l)} ${n}</span>`).join('');
+  };
 
-  fEl.addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; W.lang = b.dataset.lang; draw(); });
-  lEl.addEventListener('toggle', e => { const d = e.target; if (d.matches && d.matches('details.week')) W.open[d.dataset.week] = d.open; }, true);
-  lEl.addEventListener('click', e => {
-    const b = e.target.closest('.play'); if (!b) return;
-    const f = document.createElement('iframe');
-    f.src = 'https://drive.google.com/file/d/' + encodeURIComponent(b.dataset.id) + '/preview';
-    f.allow = 'autoplay; fullscreen'; f.allowFullscreen = true; f.title = 'Video player';
-    b.replaceWith(f);
+  Object.entries(KINDS).forEach(([kind, K]) => {
+    const st = {lang:'All', open:{}};
+    const fEl = document.querySelector(`.wk-filters[data-kind="${kind}"]`);
+    const lEl = document.querySelector(`.wk-list[data-kind="${kind}"]`);
+    K.draw = () => {
+      if (!DATA.weeks) return;
+      fEl.innerHTML = '<span>Language</span>' + ['All','English','Vernacular'].map(l =>
+        `<button class="chip" data-lang="${l}" aria-pressed="${st.lang===l}">${l}</button>`).join('');
+      lEl.innerHTML = DATA.weeks.map((w, i) => {
+        const items = (w[K.field] || []).filter(v => st.lang === 'All' || group(v.lang) === st.lang);
+        const isOpen = st.open[w.id] ?? (i === 0);
+        const body = items.length ? `<div class="${K.grid}">${items.map(K.card).join('')}</div>`
+          : `<p class="wk-empty">No ${st.lang === 'All' ? '' : st.lang + ' '}${K.unit}s this week.</p>`;
+        return `<details class="week" data-week="${esc(w.id)}" ${isOpen ? 'open' : ''}>
+          <summary><b>${esc(w.title)}</b><span>${esc(w.range)}</span><div class="langs">${breakdown(items, st.lang)}</div></summary>
+          <div class="wk-body">${body}</div></details>`;
+      }).join('') || '<p class="wk-empty">No weeks added yet.</p>';
+    };
+    fEl.addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; st.lang = b.dataset.lang; K.draw(); });
+    lEl.addEventListener('toggle', e => { const d = e.target; if (d.matches && d.matches('details.week')) st.open[d.dataset.week] = d.open; }, true);
+    lEl.addEventListener('click', e => {
+      const p = e.target.closest('.play');
+      if (p) {
+        const f = document.createElement('iframe');
+        f.src = 'https://drive.google.com/file/d/' + encodeURIComponent(p.dataset.id) + '/preview';
+        f.allow = 'autoplay; fullscreen'; f.allowFullscreen = true; f.title = 'Video player';
+        p.replaceWith(f); return;
+      }
+      const sz = e.target.closest('.sizes button');
+      if (sz) {
+        const card = sz.closest('article'), id = sz.dataset.id;
+        card.querySelector('.sframe img').src = thumb(id, 700);
+        card.querySelector('.sframe').href = view(id);
+        card.querySelectorAll('.sizes button').forEach(x => x.setAttribute('aria-pressed', x === sz));
+      }
+    });
   });
 
-  // Top tabs: #received (default) and #reels
+  // Top tabs: #received (default), #reels, #statics
   const showView = () => {
-    const reels = location.hash === '#reels';
-    document.getElementById('view-counts').hidden = reels;
-    document.getElementById('view-reels').hidden = !reels;
-    document.querySelectorAll('.top-tab').forEach(t => t.setAttribute('aria-selected', (t.dataset.view === 'reels') === reels));
+    const v = ['#reels','#statics'].includes(location.hash) ? location.hash.slice(1) : 'counts';
+    ['counts','reels','statics'].forEach(k => document.getElementById('view-' + k).hidden = k !== v);
+    document.querySelectorAll('.top-tab').forEach(t => t.setAttribute('aria-selected', t.dataset.view === v));
   };
   window.addEventListener('hashchange', showView);
   showView();
 
   fetch('/creatives-weekly.json?t=' + Date.now(), {cache:'no-store'})
     .then(r => { if (!r.ok) throw 0; return r.json(); })
-    .then(d => { W.data = d; draw(); })
-    .catch(() => { lEl.innerHTML = '<p class="wk-empty">Couldn\'t load the reels. Please reload the page.</p>'; });
+    .then(d => { DATA.weeks = d.weeks; Object.values(KINDS).forEach(K => K.draw()); })
+    .catch(() => document.querySelectorAll('.wk-list').forEach(el =>
+      el.innerHTML = '<p class="wk-empty">Couldn\'t load this week\'s creatives. Please reload the page.</p>'));
 }
 </script>
 </body>

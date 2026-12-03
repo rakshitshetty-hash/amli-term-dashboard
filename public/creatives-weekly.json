@@ -1,25 +1,387 @@
 {
-  "updatedAt": "2026-12-03T13:05:00Z",
-  "note": "Add each new week at the TOP of weeks[]. Only tracker rows (Term - Brand tab) with a vertical 9:16 video. lang 'English' counts as English, everything else as Vernacular.",
-  "weeks": [
+ "updatedAt": "2026-12-03T13:35:00Z",
+ "note": "Add each new week at the TOP of weeks[]. Only tracker rows (Term - Brand tab). videos[]: one vertical 9:16 file per row. statics[]: all image files in the row's folder. lang 'English' = English, everything else = Vernacular.",
+ "weeks": [
+  {
+   "id": "2026-12-w1",
+   "title": "Week 1 · December",
+   "range": "Tracker rows marked December'26",
+   "videos": [
     {
-      "id": "2026-12-w1",
-      "title": "Week 1 · December",
-      "range": "Tracker rows marked December'26",
-      "videos": [
-        {"name":"Vaartha Pennu","lang":"Malayalam","owner":"TPM","arn":"AMLI/TPM/25/11/26/VAARTHAPENNU","id":"1j28HrgYFTnA76N2csB6LpZSEM94Dk1au","file":"VAARTHAN PENNU_9x16.mp4","at":"2026-12-01T17:25:34Z"},
-        {"name":"Digilonatv","lang":"Kannada","owner":"TPM","arn":"AMLI/KANNADA/TPM/25/11/2026/DIGILONATV/02","id":"1dorL4CFNQ5R0yEfQBR857rLzD8Y9MuGD","file":"9X16-.mp4","at":"2026-12-01T16:56:36Z"},
-        {"name":"Sayan Debnath","lang":"Bengali","owner":"TPM","arn":"TPM/25/11/26SAYAN DEBNAT/BENGALI","id":"1Dm3lncR5aV7-ISttO676zn6ut-61kLmv","file":"Sayan Debnat-Bengali 9X16.mp4","at":"2026-12-01T15:44:06Z"},
-        {"name":"Ajju","lang":"Malayalam","owner":"TPM","arn":"TPM/25/11/26/AJJU/MALAYALAM","id":"1UPPXzzD20DKm6K126rhohZCBevlC_2e9","file":"mallu_ajju 19-6.mp4","at":"2026-12-01T14:12:46Z"},
-        {"name":"Be Practical Karthik","lang":"Telugu","owner":"TPM","arn":"TPM/25/11/26/BEPRACTICALKARTHIK/TELUGU","id":"19yCMYYXYdV5fOLlU_hW8IYFpMdgr1SLH","file":"bepracticalkarthik - Telugu_1 (Portrait).mp4","at":"2026-12-01T12:13:49Z"},
-        {"name":"SaiKrishna","lang":"Telugu","owner":"TPM","arn":"AMLI/TELUGU/TPM/25/11/2026/01","id":"1OiptX2j4bvaSaFLZWpwr2bkpM6iE55Ld","file":"AMLI_TELUGU_INFLUENCER_9X16.mp4","at":"2026-12-01T10:08:39Z"},
-        {"name":"Real Talk with Shivani","lang":"Hindi","owner":"TPM","arn":"TPM/25/11/26/REALTALKWITHSHIVANI/","id":"1qHf-ZuozW7XK6Ye3LhUNXjMVQDmoxa1y","file":"Realtalk_with_shivani_9x16.mp4","at":"2026-12-01T07:19:58Z"},
-        {"name":"RJ Gayatri","lang":"Marathi","owner":"TPM","arn":"TPM/25/11/26/RJ Gayatri/Marathi","id":"1e1WQrvc279pNQQ8TPe55XcMi0aEXv5tO","file":"RJ Gaytri Marathi 19-6.mp4","at":"2026-11-30T13:14:35Z"},
-        {"name":"Maneesha Techy","lang":"Telugu","owner":"TPM","arn":"25/11/26/Maneesha/Techy/Telugu","id":"1flna9LqClw8Qxw_Xqt0k3kMme5y5sHxl","file":"Maneesha techy - Telugu_ 19-6.mp4","at":"2026-11-30T10:04:07Z"},
-        {"name":"Capzo","lang":"Malayalam","owner":"TPM","arn":"TPM/25/11/26/Capzo.in/MALAYALAM","id":"1pTjHHrFvltwqWwnuL3bMNXXL0bJ_oZSJ","file":"capzo.in Malayalam 9-16.mp4","at":"2026-11-30T09:41:06Z"},
-        {"name":"Food Talks Tamil","lang":"Tamil","owner":"TPM","arn":"TPM/25/11/26/Foodtalks/Tamil","id":"1SA__xSnBYSJJhzknpN41ZRMLdomMFoOS","file":"food.talkstamil AI 9*16.mp4","at":"2026-11-27T18:43:27Z"}
-      ],
-      "statics": []
+     "name": "Vaartha Pennu",
+     "lang": "Malayalam",
+     "owner": "TPM",
+     "arn": "AMLI/TPM/25/11/26/VAARTHAPENNU",
+     "id": "1j28HrgYFTnA76N2csB6LpZSEM94Dk1au",
+     "file": "VAARTHAN PENNU_9x16.mp4",
+     "at": "2026-12-01T17:25:34Z"
+    },
+    {
+     "name": "Digilonatv",
+     "lang": "Kannada",
+     "owner": "TPM",
+     "arn": "AMLI/KANNADA/TPM/25/11/2026/DIGILONATV/02",
+     "id": "1dorL4CFNQ5R0yEfQBR857rLzD8Y9MuGD",
+     "file": "9X16-.mp4",
+     "at": "2026-12-01T16:56:36Z"
+    },
+    {
+     "name": "Sayan Debnath",
+     "lang": "Bengali",
+     "owner": "TPM",
+     "arn": "TPM/25/11/26SAYAN DEBNAT/BENGALI",
+     "id": "1Dm3lncR5aV7-ISttO676zn6ut-61kLmv",
+     "file": "Sayan Debnat-Bengali 9X16.mp4",
+     "at": "2026-12-01T15:44:06Z"
+    },
+    {
+     "name": "Ajju",
+     "lang": "Malayalam",
+     "owner": "TPM",
+     "arn": "TPM/25/11/26/AJJU/MALAYALAM",
+     "id": "1UPPXzzD20DKm6K126rhohZCBevlC_2e9",
+     "file": "mallu_ajju 19-6.mp4",
+     "at": "2026-12-01T14:12:46Z"
+    },
+    {
+     "name": "Be Practical Karthik",
+     "lang": "Telugu",
+     "owner": "TPM",
+     "arn": "TPM/25/11/26/BEPRACTICALKARTHIK/TELUGU",
+     "id": "19yCMYYXYdV5fOLlU_hW8IYFpMdgr1SLH",
+     "file": "bepracticalkarthik - Telugu_1 (Portrait).mp4",
+     "at": "2026-12-01T12:13:49Z"
+    },
+    {
+     "name": "SaiKrishna",
+     "lang": "Telugu",
+     "owner": "TPM",
+     "arn": "AMLI/TELUGU/TPM/25/11/2026/01",
+     "id": "1OiptX2j4bvaSaFLZWpwr2bkpM6iE55Ld",
+     "file": "AMLI_TELUGU_INFLUENCER_9X16.mp4",
+     "at": "2026-12-01T10:08:39Z"
+    },
+    {
+     "name": "Real Talk with Shivani",
+     "lang": "Hindi",
+     "owner": "TPM",
+     "arn": "TPM/25/11/26/REALTALKWITHSHIVANI/",
+     "id": "1qHf-ZuozW7XK6Ye3LhUNXjMVQDmoxa1y",
+     "file": "Realtalk_with_shivani_9x16.mp4",
+     "at": "2026-12-01T07:19:58Z"
+    },
+    {
+     "name": "RJ Gayatri",
+     "lang": "Marathi",
+     "owner": "TPM",
+     "arn": "TPM/25/11/26/RJ Gayatri/Marathi",
+     "id": "1e1WQrvc279pNQQ8TPe55XcMi0aEXv5tO",
+     "file": "RJ Gaytri Marathi 19-6.mp4",
+     "at": "2026-11-30T13:14:35Z"
+    },
+    {
+     "name": "Maneesha Techy",
+     "lang": "Telugu",
+     "owner": "TPM",
+     "arn": "25/11/26/Maneesha/Techy/Telugu",
+     "id": "1flna9LqClw8Qxw_Xqt0k3kMme5y5sHxl",
+     "file": "Maneesha techy - Telugu_ 19-6.mp4",
+     "at": "2026-11-30T10:04:07Z"
+    },
+    {
+     "name": "Capzo",
+     "lang": "Malayalam",
+     "owner": "TPM",
+     "arn": "TPM/25/11/26/Capzo.in/MALAYALAM",
+     "id": "1pTjHHrFvltwqWwnuL3bMNXXL0bJ_oZSJ",
+     "file": "capzo.in Malayalam 9-16.mp4",
+     "at": "2026-11-30T09:41:06Z"
+    },
+    {
+     "name": "Food Talks Tamil",
+     "lang": "Tamil",
+     "owner": "TPM",
+     "arn": "TPM/25/11/26/Foodtalks/Tamil",
+     "id": "1SA__xSnBYSJJhzknpN41ZRMLdomMFoOS",
+     "file": "food.talkstamil AI 9*16.mp4",
+     "at": "2026-11-27T18:43:27Z"
     }
-  ]
+   ],
+   "statics": [
+    {
+     "name": "English_silhouette_1",
+     "lang": "English",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V5/Vitra",
+     "at": "2026-12-01T04:50:22Z",
+     "files": [
+      "1wxXjeqpczB8TiRn4GfQM7mLYdZCmGusO",
+      "1519gFRA1u4g5HsZVD6MSy9YQv2Leqi5t",
+      "1h0HFuL1SzmZcIDlCeyPRx0onKkqTbpl0",
+      "1T0JNTKVAmhIC-CS8_IrwXdlIWYyFXVSS"
+     ]
+    },
+    {
+     "name": "English_stairs_2",
+     "lang": "English",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V4/Vitra",
+     "at": "2026-12-01T04:51:15Z",
+     "files": [
+      "15ARQi_4Uat1gvZyPD2N5lFmAmULP8hY4",
+      "1mshBlmjwPivI8DL9Q_q9yBFm8C06uUbt",
+      "1TGHRYBpVFYjTKJ57SF5uD70fzid4J7k8",
+      "1EDSVReRd8G2UXnYVhptxSM5OCWgMrk1b"
+     ]
+    },
+    {
+     "name": "English_pricing_3",
+     "lang": "English",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V3/Vitra",
+     "at": "2026-12-01T04:51:56Z",
+     "files": [
+      "19x7YnA-l_YEcHz_72ktxNJBLbZYUMIyq",
+      "1PwX-3MQxcsiBPYeUlMjUPyl9cJ2_fRck",
+      "1V_coee0evL1wE96DQIxJmyMiMmAsJrMw",
+      "1WZoyn4aqcTn2Ta07c8Mcc_jJpmwAERHM"
+     ]
+    },
+    {
+     "name": "English_bus_4",
+     "lang": "English",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V2/Vitra",
+     "at": "2026-12-01T04:52:33Z",
+     "files": [
+      "11omhLAS_2gTHg8aDS80bAACMsLoV29SA",
+      "1gyEkeaacSUqsxYvsdTeSzYrhE_gbnTL2",
+      "110FXeNKt5Mmd4CeB0efXlFCEEZRRIMcz",
+      "1PCdRDD-oamOy-V_-jDKjUCWjCuFhbUYJ"
+     ]
+    },
+    {
+     "name": "English_domino_5",
+     "lang": "English",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V1/Vitra",
+     "at": "2026-12-01T04:53:06Z",
+     "files": [
+      "1EBifzYhACLudQEUurKKBvgCF0u32itVN",
+      "12fnwXB2LnpnkqKldNcWfNsSD8cs4hpnh",
+      "1TqXVlWcbDnb4XEn8eHKOhQiKugnaoirF",
+      "1ryzfXvyLcnhm_1STkdraDAsGrRTUpZiy"
+     ]
+    },
+    {
+     "name": "Telugu_calendar",
+     "lang": "Telugu",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V3/Vitra",
+     "at": "2026-12-01T04:56:34Z",
+     "files": [
+      "1Q6934DLiMziuJg8M7xT4cCSzH-Z8jjTh",
+      "1T85kCA_cFIWsbj8-EIUzFiCNSxF5uTBL",
+      "1Vx5PGbII1q-xYe_jhtItDNUPpIOQLTfT",
+      "1itL_wddhTve71q2FgBhKPqjuTgjI6ytA"
+     ]
+    },
+    {
+     "name": "Tamil_ring_1",
+     "lang": "Tamil",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V4/Vitra",
+     "at": "2026-12-01T04:59:46Z",
+     "files": [
+      "18UsVEwoqDwuRyhO_SpOsj2FiJ3Kmdsat",
+      "1OegQkX0-J4IIf8uaH1oZYehcz-yFD_Dw",
+      "1qeh3ek_VELhbHctUXUGhYR7ad6Hl4xut",
+      "1W7D_7wusUUS7cDooNRjRsIIlQ4fIRoYp"
+     ]
+    },
+    {
+     "name": "Tamil_calendar_2",
+     "lang": "Tamil",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V3/Vitra",
+     "at": "2026-12-01T05:00:37Z",
+     "files": [
+      "1OuLuIOXULTFIbdIYXhzX6WnyAFhIFGqY",
+      "1bUHjyx5gGWN9cSVP7soH10XR_4uGxf70",
+      "1-P05sRfmbd5ur98hGPKQ6iawGsbNunqw",
+      "1UnfEzIY2SoehMzZOJ79gsFXdtmqsseVT"
+     ]
+    },
+    {
+     "name": "Marathi_silhouette_1",
+     "lang": "Marathi",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V3/Vitra",
+     "at": "2026-12-01T05:04:47Z",
+     "files": [
+      "1QR0Z-2SRjoGOJTlH02DU1xXVVR5gR2ST",
+      "1yg8YQmANqSF8G24uin91fbfC6KpeU2lo",
+      "1_oi2vCotR0-JruxvxQ_0btc6YzroMYrq",
+      "1WLZA5oDN750sCX3YO6RjGUDlueDN16kD"
+     ]
+    },
+    {
+     "name": "Marathi_cloth_2",
+     "lang": "Marathi",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V2/Vitra",
+     "at": "2026-12-01T05:05:39Z",
+     "files": [
+      "19LmPBYhbKKavR_EGBznEfHHlklY2RlK9",
+      "1kW4WsZjyPxGXjnYmUmsY9cnf43W2eeb7",
+      "1bhqG0x1o7xtwNB-P78jZlJWsuxR1T6cS",
+      "1yBLfxbHenCm_u1Yy_Z_17kS-A8nZKN6p"
+     ]
+    },
+    {
+     "name": "Marathi_calendar_3",
+     "lang": "Marathi",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V1/Vitra",
+     "at": "2026-12-01T05:06:10Z",
+     "files": [
+      "1W7I4gw_1dDT-6oegAmULLndy1V5bNObU",
+      "1xP4cCEDv5fpKs7IwYgn8pKdyI9mYC7yi",
+      "19bHjXerzBMq1fwWOIxqVUVzOT_gypuEr",
+      "1vcBkF-i2sZhE3Sw_YfDD9ZA_S3DQABOL"
+     ]
+    },
+    {
+     "name": "Malayalam_family_2",
+     "lang": "Malayalam",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V4/Vitra",
+     "at": "2026-12-01T05:10:28Z",
+     "files": [
+      "19z4gniJZvSE2Aa7mh3bguyKN6CtXk62C",
+      "1qVmMyoxnR_U0ACnS15AQWiMdGhVFyXQT",
+      "1gFSLebvEt-pZqDUQL8VbLySnHk3sKdf8",
+      "1F0RjUVviSAwn7rMWb4ZOj6ahFRY_4UiC"
+     ]
+    },
+    {
+     "name": "Malayalam_calendar_2",
+     "lang": "Malayalam",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V3/Vitra",
+     "at": "2026-12-01T05:11:18Z",
+     "files": [
+      "1n9-F7R4P8xSjFchCuT3n7nNgWOohbE25",
+      "1OOstNngjz4dxmpLRE5WF9ZvUoRIzPs1F",
+      "1_To26MELJL8RfVwuecBQEL1qJBvFF-U8",
+      "1nQwzure0P0MmKwjnj3gieSzu9Z0VR7mk"
+     ]
+    },
+    {
+     "name": "Kannada_calendar_1",
+     "lang": "Kannada",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V3/Vitra",
+     "at": "2026-12-01T05:24:07Z",
+     "files": [
+      "1n0-7i8uzqvYfDLpT_tPDw3qMJ3gD-L9u",
+      "1eQdQnwQFSBt6u6ZzMKlYWdDFSHGjmwX9",
+      "1gdqXEUthnklGGfGEImoD6ZFKoYs46dTG",
+      "1Kbe42D9neN24fP50olq1wWNN6_0qYUpv"
+     ]
+    },
+    {
+     "name": "Kannada_2",
+     "lang": "Kannada",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V2/Vitra",
+     "at": "2026-12-01T05:24:59Z",
+     "files": [
+      "1IKfJp_74vNRRe7eRhlhJuCldWb2jveIg",
+      "1whWlCCWc8-N8dQ9UC5TZuZ6npnh6dUBi",
+      "1JN19-M2SetKdkQVvhK_dccqdUH06q3fB",
+      "1CVA5CZTYZjkkwDGNe1dZen-xaqXvNLyc"
+     ]
+    },
+    {
+     "name": "Kannada_bus",
+     "lang": "Kannada",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V1/Vitra",
+     "at": "2026-12-01T05:25:56Z",
+     "files": [
+      "1E7Aug9P7XbpVrkv-rHXM__P-ra4qbOGk",
+      "1KIbVdPD1HosCpyFN9AtILytIrKJrlBW3",
+      "1T-KcRxBHViIFZmyboNgbLKbMe6OJMZQK",
+      "1WW1KFnjyE0cr9Jb0dOUMh4glTpjplPO_"
+     ]
+    },
+    {
+     "name": "Hindi_bus",
+     "lang": "Hindi",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V3/Vitra",
+     "at": "2026-12-01T05:28:26Z",
+     "files": [
+      "1mcDHdYWSjFGK1OWb4Z7I6wHOxexFRQ_m",
+      "1nKtG0O0Oq71YKcN1b57ix3d10AxCdLJB",
+      "1FWNMkLO3XjMS1TCUa93EtT1xaCE-OkEL",
+      "16iXt9mVmvcTNiwlgxBVdY7PO_7JsR-mG"
+     ]
+    },
+    {
+     "name": "Hindi_calendar",
+     "lang": "Hindi",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V2/Vitra",
+     "at": "2026-12-01T05:29:11Z",
+     "files": [
+      "16ZdZllAWYVtcvKNNQgtf3r8gCieeYAWf",
+      "14t-PlDYY6t_aheo-ry__X_v3sYocziwR",
+      "1MFey7_OW5RwXc1TNBRvOO3iN3Z28pk4j",
+      "1FTVvQ90dXP9BQETzUVImCDotx4khoHip"
+     ]
+    },
+    {
+     "name": "Hindi_family",
+     "lang": "Hindi",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V1/Vitra",
+     "at": "2026-12-01T05:29:47Z",
+     "files": [
+      "1VM-rnD8E0Vc-H6dSzBZCwjbhCvHWgcWO",
+      "1Z4QN-6s4Bk6J0oqpXJPCN2Hjuqw1lvgC",
+      "1ZDn4K-6aoqZh4Eup_lc-H4UjyIWtDqn8",
+      "1aw13kM4t88_G-sjvq3preHpPJmMRN0ls"
+     ]
+    },
+    {
+     "name": "Bengali_calendar",
+     "lang": "Bengali",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V3/Vitra",
+     "at": "2026-12-01T05:31:59Z",
+     "files": [
+      "1KMtk7dmfvRmVbL9YgPE_MijXeU7Qcry2",
+      "1JPAK4HmkNuOW-XgJilZLxRS4pb_zG3fp",
+      "1g2O9QA38iXTlnrtBxCAXlz00COasCxPR",
+      "157KyRegRhmvPwQIgcwNucIfvh7yn-BnD"
+     ]
+    },
+    {
+     "name": "Bengali_family",
+     "lang": "Bengali",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V4/Vitra",
+     "at": "2026-12-01T05:45:09Z",
+     "files": [
+      "17OtM9qOw6h7jtInI5PEjUzcGUYNSlf6W",
+      "1P6eYa2dWXKDHwfzRTbq10rhHPmoL4prV",
+      "1RaFi9JOVvFlIzzmwMEBApq0T-kcrZ5jA",
+      "1bmTMKe2MAiWyJ4_qW9O_cKIDrBvUCl5t"
+     ]
+    }
+   ]
+  }
+ ]
 }

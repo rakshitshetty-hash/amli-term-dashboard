@@ -123,7 +123,7 @@
     "videoAnnual": 7,
     "videoNonAnnual": 5,
     "videoNano": 22,
-    "videoBranded": 36
+    "videoBranded": 40
    }
   },
   {
@@ -132,15 +132,15 @@
    "year": 2026,
    "month": 12,
    "counts": {
-    "staticBranded": 0,
-    "staticNonBranded": 9,
+    "staticBranded": 21,
+    "staticNonBranded": 10,
     "videoAnnual": 0,
     "videoNonAnnual": 0,
     "videoNano": 14,
-    "videoBranded": 0
+    "videoBranded": 11
    }
   }
  ],
- "generatedAt": "2026-12-03T00:32:27.371Z",
+ "generatedAt": "2026-12-03T12:35:34.322Z",
  "syncDate": "2026-12-03"
 }

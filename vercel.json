@@ -12,6 +12,15 @@
       ]
     },
     {
+      "source": "/creatives-weekly.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    },
+    {
       "source": "/data.json",
       "headers": [
         {

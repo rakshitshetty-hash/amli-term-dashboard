@@ -50,6 +50,37 @@
   .scroll{overflow-x:auto}
   .msg{padding:14px 16px;border-radius:6px;background:#fff4e5;border:1px solid #f0d3a6;margin-bottom:20px;display:none}
   footer{margin-top:28px;font-size:12px;color:var(--muted)}
+  /* Weekly uploads */
+  .wk-sec{margin-top:36px}
+  .wk-sec>h2{font-size:20px;margin:0 0 4px;font-weight:650}
+  .wk-sub{font-size:13px;color:var(--muted);margin:0 0 14px}
+  .wk-tabs{display:flex;gap:2px;border-bottom:1px solid var(--line);margin-bottom:12px}
+  .wk-tab{background:none;color:var(--muted);border:0;border-bottom:3px solid transparent;border-radius:0;padding:8px 14px;font-weight:600}
+  .wk-tab[aria-selected=true]{color:var(--ink);border-color:var(--ink)}
+  .wk-filters{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:14px}
+  .wk-filters span{font-size:13px;color:var(--muted);margin-right:4px}
+  .chip{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13px}
+  .chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+  details.week{background:var(--card);border:1px solid var(--line);border-radius:6px;margin-bottom:12px}
+  details.week>summary{list-style:none;cursor:pointer;padding:14px 18px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  details.week>summary::-webkit-details-marker{display:none}
+  details.week>summary::before{content:"▸";font-size:13px;color:var(--muted);transition:transform .15s;display:inline-block}
+  details.week[open]>summary::before{transform:rotate(90deg)}
+  details.week>summary b{font-size:16px}
+  details.week>summary span{font-size:13px;color:var(--muted)}
+  .wk-body{padding:4px 18px 18px;border-top:1px solid var(--line)}
+  .vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:20px 16px;margin-top:14px}
+  .frame{position:relative;aspect-ratio:9/16;background:#111;border-radius:8px;overflow:hidden}
+  .frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .play{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;border-radius:0;background:#111 center/cover no-repeat;cursor:pointer}
+  .play::after{content:"";position:absolute;left:50%;top:50%;width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;
+    background:rgba(255,255,255,.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5v14l11-7z' fill='%231c1f24'/%3E%3C/svg%3E") 55% 50%/24px no-repeat}
+  .lang{position:absolute;left:8px;top:8px;z-index:2;font-size:11px;font-weight:700;padding:2px 7px;border-radius:3px;background:rgba(0,0,0,.62);color:#fff;pointer-events:none}
+  .vcap{padding-top:8px;font-size:13px;line-height:1.4}
+  .vcap h3{font-size:15px;margin:0 0 2px}
+  .vcap .m{color:var(--muted);overflow-wrap:anywhere}
+  .vcap a{color:var(--video);text-decoration:none}
+  .wk-empty{color:var(--muted);font-size:14px;padding:18px 0}
   @media (max-width:680px){
     .tiles{grid-template-columns:1fr 1fr 1fr;gap:8px}.tile{padding:12px}.tile .v{font-size:26px}
     .grid{grid-template-columns:1fr} h1{font-size:21px}
@@ -95,6 +126,17 @@
         <tbody id="mom"></tbody>
       </table>
     </div>
+  </section>
+
+  <section class="wk-sec" id="weekly">
+    <h2>Weekly uploads</h2>
+    <p class="wk-sub">Creatives logged in the Term – Brand tracker each week, with their vertical (9:16) video from Drive. Click a week to expand or collapse it. Videos play for anyone signed in to a Google account with access to the Drive folder.</p>
+    <div class="wk-tabs" role="tablist">
+      <button class="wk-tab" role="tab" data-tab="videos" aria-selected="true">Videos</button>
+      <button class="wk-tab" role="tab" data-tab="statics" aria-selected="false">Statics</button>
+    </div>
+    <div class="wk-filters" id="wk-filters"></div>
+    <div id="wk-list"><p class="wk-empty">Loading…</p></div>
   </section>
 
   <footer>Counts are creatives logged in the AMLI × HiveMinds creative repository for the selected month. The current month shows everything received up to the last sync. Numbers update automatically twice a day, around 6 am and 6 pm IST.</footer>
@@ -177,6 +219,69 @@ $('month').addEventListener('change', render);
 load();
 // If the page is left open, pick up the next sync without a manual reload.
 setInterval(load, 30 * 60 * 1000);
+</script>
+
+<script>
+// Weekly uploads: reads /creatives-weekly.json (newest week first).
+{
+  const W = {data:null, tab:'videos', lang:'All', open:{}};
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const when = iso => { const d = new Date(iso);
+    return d.toLocaleDateString('en-IN',{day:'numeric',month:'short',timeZone:'Asia/Kolkata'}) + ', ' +
+           d.toLocaleTimeString('en-IN',{hour:'numeric',minute:'2-digit',timeZone:'Asia/Kolkata'}); };
+  const group = l => l === 'English' ? 'English' : 'Vernacular';
+  const fEl = document.getElementById('wk-filters'), lEl = document.getElementById('wk-list');
+
+  const card = v => `<article>
+    <div class="frame"><span class="lang">${esc(v.lang)}</span>
+      <button class="play" data-id="${esc(v.id)}" aria-label="Play ${esc(v.name)}"
+        style="background-image:url('https://drive.google.com/thumbnail?id=${encodeURIComponent(v.id)}&sz=w500')"></button></div>
+    <div class="vcap"><h3>${esc(v.name)}</h3>
+      <div class="m">${esc(v.owner)} · uploaded ${esc(when(v.at))}</div>
+      <div class="m">${esc(v.file)}</div>
+      <a href="https://drive.google.com/file/d/${encodeURIComponent(v.id)}/view" target="_blank" rel="noopener">Open in Drive ↗</a></div></article>`;
+
+  function draw(){
+    if (!W.data) return;
+    fEl.innerHTML = W.tab === 'videos'
+      ? '<span>Language</span>' + ['All','English','Vernacular'].map(l =>
+          `<button class="chip" data-lang="${l}" aria-pressed="${W.lang===l}">${l}</button>`).join('')
+      : '';
+    lEl.innerHTML = W.data.weeks.map((w, i) => {
+      const items = (w[W.tab] || []).filter(v => W.tab !== 'videos' || W.lang === 'All' || group(v.lang) === W.lang);
+      const isOpen = W.open[w.id] ?? (i === 0);
+      const unit = W.tab === 'videos' ? 'vertical video' : 'static';
+      const body = W.tab === 'statics' && !(w.statics || []).length
+        ? '<p class="wk-empty">Statics for this week will be added here.</p>'
+        : items.length ? `<div class="vgrid">${items.map(card).join('')}</div>`
+        : '<p class="wk-empty">Nothing matches this language filter for this week.</p>';
+      return `<details class="week" data-week="${esc(w.id)}" ${isOpen ? 'open' : ''}>
+        <summary><b>${esc(w.title)}</b><span>${esc(w.range)} · ${items.length} ${unit}${items.length===1?'':'s'}</span></summary>
+        <div class="wk-body">${body}</div></details>`;
+    }).join('') || '<p class="wk-empty">No weeks added yet.</p>';
+  }
+
+  document.querySelector('.wk-tabs').addEventListener('click', e => {
+    const b = e.target.closest('.wk-tab'); if (!b) return;
+    W.tab = b.dataset.tab;
+    document.querySelectorAll('.wk-tab').forEach(t => t.setAttribute('aria-selected', t === b));
+    draw();
+  });
+  fEl.addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; W.lang = b.dataset.lang; draw(); });
+  lEl.addEventListener('toggle', e => { const d = e.target; if (d.matches && d.matches('details.week')) W.open[d.dataset.week] = d.open; }, true);
+  lEl.addEventListener('click', e => {
+    const b = e.target.closest('.play'); if (!b) return;
+    const f = document.createElement('iframe');
+    f.src = 'https://drive.google.com/file/d/' + encodeURIComponent(b.dataset.id) + '/preview';
+    f.allow = 'autoplay; fullscreen'; f.allowFullscreen = true; f.title = 'Video player';
+    b.replaceWith(f);
+  });
+
+  fetch('/creatives-weekly.json?t=' + Date.now(), {cache:'no-store'})
+    .then(r => { if (!r.ok) throw 0; return r.json(); })
+    .then(d => { W.data = d; draw(); })
+    .catch(() => { lEl.innerHTML = '<p class="wk-empty">Couldn\'t load the weekly uploads. Please reload the page.</p>'; });
+}
 </script>
 </body>
 </html>

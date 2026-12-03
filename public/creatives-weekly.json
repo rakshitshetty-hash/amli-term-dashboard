@@ -1,0 +1,25 @@
+{
+  "updatedAt": "2026-12-03T13:05:00Z",
+  "note": "Add each new week at the TOP of weeks[]. Only tracker rows (Term - Brand tab) with a vertical 9:16 video. lang 'English' counts as English, everything else as Vernacular.",
+  "weeks": [
+    {
+      "id": "2026-12-w1",
+      "title": "Week 1 · December",
+      "range": "Tracker rows marked December'26",
+      "videos": [
+        {"name":"Vaartha Pennu","lang":"Malayalam","owner":"TPM","arn":"AMLI/TPM/25/11/26/VAARTHAPENNU","id":"1j28HrgYFTnA76N2csB6LpZSEM94Dk1au","file":"VAARTHAN PENNU_9x16.mp4","at":"2026-12-01T17:25:34Z"},
+        {"name":"Digilonatv","lang":"Kannada","owner":"TPM","arn":"AMLI/KANNADA/TPM/25/11/2026/DIGILONATV/02","id":"1dorL4CFNQ5R0yEfQBR857rLzD8Y9MuGD","file":"9X16-.mp4","at":"2026-12-01T16:56:36Z"},
+        {"name":"Sayan Debnath","lang":"Bengali","owner":"TPM","arn":"TPM/25/11/26SAYAN DEBNAT/BENGALI","id":"1Dm3lncR5aV7-ISttO676zn6ut-61kLmv","file":"Sayan Debnat-Bengali 9X16.mp4","at":"2026-12-01T15:44:06Z"},
+        {"name":"Ajju","lang":"Malayalam","owner":"TPM","arn":"TPM/25/11/26/AJJU/MALAYALAM","id":"1UPPXzzD20DKm6K126rhohZCBevlC_2e9","file":"mallu_ajju 19-6.mp4","at":"2026-12-01T14:12:46Z"},
+        {"name":"Be Practical Karthik","lang":"Telugu","owner":"TPM","arn":"TPM/25/11/26/BEPRACTICALKARTHIK/TELUGU","id":"19yCMYYXYdV5fOLlU_hW8IYFpMdgr1SLH","file":"bepracticalkarthik - Telugu_1 (Portrait).mp4","at":"2026-12-01T12:13:49Z"},
+        {"name":"SaiKrishna","lang":"Telugu","owner":"TPM","arn":"AMLI/TELUGU/TPM/25/11/2026/01","id":"1OiptX2j4bvaSaFLZWpwr2bkpM6iE55Ld","file":"AMLI_TELUGU_INFLUENCER_9X16.mp4","at":"2026-12-01T10:08:39Z"},
+        {"name":"Real Talk with Shivani","lang":"Hindi","owner":"TPM","arn":"TPM/25/11/26/REALTALKWITHSHIVANI/","id":"1qHf-ZuozW7XK6Ye3LhUNXjMVQDmoxa1y","file":"Realtalk_with_shivani_9x16.mp4","at":"2026-12-01T07:19:58Z"},
+        {"name":"RJ Gayatri","lang":"Marathi","owner":"TPM","arn":"TPM/25/11/26/RJ Gayatri/Marathi","id":"1e1WQrvc279pNQQ8TPe55XcMi0aEXv5tO","file":"RJ Gaytri Marathi 19-6.mp4","at":"2026-11-30T13:14:35Z"},
+        {"name":"Maneesha Techy","lang":"Telugu","owner":"TPM","arn":"25/11/26/Maneesha/Techy/Telugu","id":"1flna9LqClw8Qxw_Xqt0k3kMme5y5sHxl","file":"Maneesha techy - Telugu_ 19-6.mp4","at":"2026-11-30T10:04:07Z"},
+        {"name":"Capzo","lang":"Malayalam","owner":"TPM","arn":"TPM/25/11/26/Capzo.in/MALAYALAM","id":"1pTjHHrFvltwqWwnuL3bMNXXL0bJ_oZSJ","file":"capzo.in Malayalam 9-16.mp4","at":"2026-11-30T09:41:06Z"},
+        {"name":"Food Talks Tamil","lang":"Tamil","owner":"TPM","arn":"TPM/25/11/26/Foodtalks/Tamil","id":"1SA__xSnBYSJJhzknpN41ZRMLdomMFoOS","file":"food.talkstamil AI 9*16.mp4","at":"2026-11-27T18:43:27Z"}
+      ],
+      "statics": []
+    }
+  ]
+}

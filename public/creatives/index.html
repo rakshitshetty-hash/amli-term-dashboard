@@ -50,13 +50,18 @@
   .scroll{overflow-x:auto}
   .msg{padding:14px 16px;border-radius:6px;background:#fff4e5;border:1px solid #f0d3a6;margin-bottom:20px;display:none}
   footer{margin-top:28px;font-size:12px;color:var(--muted)}
+  /* Top view tabs */
+  .top-tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:-8px 0 22px}
+  .top-tab{color:var(--muted);text-decoration:none;font-weight:600;font-size:15px;padding:10px 16px;border-bottom:3px solid transparent}
+  .top-tab[aria-selected=true]{color:var(--ink);border-color:var(--brand)}
+  .top-tab:focus-visible{outline:2px solid var(--video);outline-offset:2px}
+  .langs{display:flex;flex-wrap:wrap;gap:6px;width:100%;margin-top:2px}
+  .langs span{font-size:12px;padding:2px 9px;border-radius:999px;background:var(--video-soft);color:var(--video);font-weight:600;white-space:nowrap}
+  .langs span.tot{background:var(--ink);color:#fff}
   /* Weekly uploads */
-  .wk-sec{margin-top:36px}
+  .wk-sec{margin-top:0}
   .wk-sec>h2{font-size:20px;margin:0 0 4px;font-weight:650}
   .wk-sub{font-size:13px;color:var(--muted);margin:0 0 14px}
-  .wk-tabs{display:flex;gap:2px;border-bottom:1px solid var(--line);margin-bottom:12px}
-  .wk-tab{background:none;color:var(--muted);border:0;border-bottom:3px solid transparent;border-radius:0;padding:8px 14px;font-weight:600}
-  .wk-tab[aria-selected=true]{color:var(--ink);border-color:var(--ink)}
   .wk-filters{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:14px}
   .wk-filters span{font-size:13px;color:var(--muted);margin-right:4px}
   .chip{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13px}
@@ -89,6 +94,11 @@
 </head>
 <body>
 <div class="wrap">
+  <nav class="top-tabs" role="tablist" aria-label="Views">
+    <a class="top-tab" role="tab" href="#received" data-view="counts" aria-selected="true">Creatives Received</a>
+    <a class="top-tab" role="tab" href="#reels" data-view="reels" aria-selected="false">Reels</a>
+  </nav>
+  <div id="view-counts">
   <header>
     <div>
       <p class="eyebrow">Axis Max Life × HiveMinds · Term</p>
@@ -128,18 +138,22 @@
     </div>
   </section>
 
-  <section class="wk-sec" id="weekly">
-    <h2>Weekly uploads</h2>
-    <p class="wk-sub">Creatives logged in the Term – Brand tracker each week, with their vertical (9:16) video from Drive. Click a week to expand or collapse it. Videos play for anyone signed in to a Google account with access to the Drive folder.</p>
-    <div class="wk-tabs" role="tablist">
-      <button class="wk-tab" role="tab" data-tab="videos" aria-selected="true">Videos</button>
-      <button class="wk-tab" role="tab" data-tab="statics" aria-selected="false">Statics</button>
+  <footer>Counts are creatives logged in the AMLI × HiveMinds creative repository for the selected month. The current month shows everything received up to the last sync. Numbers update automatically twice a day, around 6 am and 6 pm IST.</footer>
+  </div>
+
+  <div id="view-reels" hidden>
+  <header>
+    <div>
+      <p class="eyebrow">Axis Max Life × HiveMinds · Term</p>
+      <h1>Reels</h1>
     </div>
+  </header>
+  <section class="wk-sec" id="weekly">
+    <p class="wk-sub">Reels logged in the Term – Brand tracker each week, with the vertical (9:16) video from Drive. Click a week to expand or collapse it. Videos play for anyone signed in to a Google account that can open the Drive file.</p>
     <div class="wk-filters" id="wk-filters"></div>
     <div id="wk-list"><p class="wk-empty">Loading…</p></div>
   </section>
-
-  <footer>Counts are creatives logged in the AMLI × HiveMinds creative repository for the selected month. The current month shows everything received up to the last sync. Numbers update automatically twice a day, around 6 am and 6 pm IST.</footer>
+  </div>
 </div>
 
 <script>
@@ -222,9 +236,9 @@ setInterval(load, 30 * 60 * 1000);
 </script>
 
 <script>
-// Weekly uploads: reads /creatives-weekly.json (newest week first).
+// Reels: reads /creatives-weekly.json (newest week first).
 {
-  const W = {data:null, tab:'videos', lang:'All', open:{}};
+  const W = {data:null, lang:'All', open:{}};
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const when = iso => { const d = new Date(iso);
     return d.toLocaleDateString('en-IN',{day:'numeric',month:'short',timeZone:'Asia/Kolkata'}) + ', ' +
@@ -241,32 +255,31 @@ setInterval(load, 30 * 60 * 1000);
       <div class="m">${esc(v.file)}</div>
       <a href="https://drive.google.com/file/d/${encodeURIComponent(v.id)}/view" target="_blank" rel="noopener">Open in Drive ↗</a></div></article>`;
 
+  // "Total 11 · Malayalam 3 · Telugu 3 …" for the current filter
+  const breakdown = items => {
+    const by = {};
+    items.forEach(v => { by[v.lang] = (by[v.lang] || 0) + 1; });
+    const parts = Object.entries(by).sort((a,b) => b[1]-a[1] || a[0].localeCompare(b[0]))
+      .map(([l,n]) => `<span>${esc(l)} ${n}</span>`).join('');
+    if (W.lang === 'English') return `<span class="tot">English ${items.length}</span>`;
+    return `<span class="tot">Total ${items.length}</span>${parts}`;
+  };
+
   function draw(){
     if (!W.data) return;
-    fEl.innerHTML = W.tab === 'videos'
-      ? '<span>Language</span>' + ['All','English','Vernacular'].map(l =>
-          `<button class="chip" data-lang="${l}" aria-pressed="${W.lang===l}">${l}</button>`).join('')
-      : '';
+    fEl.innerHTML = '<span>Language</span>' + ['All','English','Vernacular'].map(l =>
+      `<button class="chip" data-lang="${l}" aria-pressed="${W.lang===l}">${l}</button>`).join('');
     lEl.innerHTML = W.data.weeks.map((w, i) => {
-      const items = (w[W.tab] || []).filter(v => W.tab !== 'videos' || W.lang === 'All' || group(v.lang) === W.lang);
+      const items = (w.videos || []).filter(v => W.lang === 'All' || group(v.lang) === W.lang);
       const isOpen = W.open[w.id] ?? (i === 0);
-      const unit = W.tab === 'videos' ? 'vertical video' : 'static';
-      const body = W.tab === 'statics' && !(w.statics || []).length
-        ? '<p class="wk-empty">Statics for this week will be added here.</p>'
-        : items.length ? `<div class="vgrid">${items.map(card).join('')}</div>`
-        : '<p class="wk-empty">Nothing matches this language filter for this week.</p>';
+      const body = items.length ? `<div class="vgrid">${items.map(card).join('')}</div>`
+        : `<p class="wk-empty">No ${W.lang === 'All' ? '' : W.lang + ' '}reels this week.</p>`;
       return `<details class="week" data-week="${esc(w.id)}" ${isOpen ? 'open' : ''}>
-        <summary><b>${esc(w.title)}</b><span>${esc(w.range)} · ${items.length} ${unit}${items.length===1?'':'s'}</span></summary>
+        <summary><b>${esc(w.title)}</b><span>${esc(w.range)}</span><div class="langs">${breakdown(items)}</div></summary>
         <div class="wk-body">${body}</div></details>`;
     }).join('') || '<p class="wk-empty">No weeks added yet.</p>';
   }
 
-  document.querySelector('.wk-tabs').addEventListener('click', e => {
-    const b = e.target.closest('.wk-tab'); if (!b) return;
-    W.tab = b.dataset.tab;
-    document.querySelectorAll('.wk-tab').forEach(t => t.setAttribute('aria-selected', t === b));
-    draw();
-  });
   fEl.addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; W.lang = b.dataset.lang; draw(); });
   lEl.addEventListener('toggle', e => { const d = e.target; if (d.matches && d.matches('details.week')) W.open[d.dataset.week] = d.open; }, true);
   lEl.addEventListener('click', e => {
@@ -277,10 +290,20 @@ setInterval(load, 30 * 60 * 1000);
     b.replaceWith(f);
   });
 
+  // Top tabs: #received (default) and #reels
+  const showView = () => {
+    const reels = location.hash === '#reels';
+    document.getElementById('view-counts').hidden = reels;
+    document.getElementById('view-reels').hidden = !reels;
+    document.querySelectorAll('.top-tab').forEach(t => t.setAttribute('aria-selected', (t.dataset.view === 'reels') === reels));
+  };
+  window.addEventListener('hashchange', showView);
+  showView();
+
   fetch('/creatives-weekly.json?t=' + Date.now(), {cache:'no-store'})
     .then(r => { if (!r.ok) throw 0; return r.json(); })
     .then(d => { W.data = d; draw(); })
-    .catch(() => { lEl.innerHTML = '<p class="wk-empty">Couldn\'t load the weekly uploads. Please reload the page.</p>'; });
+    .catch(() => { lEl.innerHTML = '<p class="wk-empty">Couldn\'t load the reels. Please reload the page.</p>'; });
 }
 </script>
 </body>

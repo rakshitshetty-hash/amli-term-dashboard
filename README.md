@@ -30,6 +30,12 @@ python3 scripts/prospecting.py --report <GA4 consolidated .xlsb> --out public/pr
 
 Then commit and push. The tab covers Meta and Google rows with Theme1 = Prospecting and shows CPL (Spend ÷ Leads), QL% (QL ÷ Leads) and CPQQG (Spend ÷ QQ-G), MTD against the same days last month. Creative attributes (format, partner, language, creator type, launch date) are read from the Meta ad naming convention. The "What to do" list is worked out on the page: line items against their channel's CPQQG (Efficient ≤ 0.9×, Expensive ≥ 1.2×), Meta ads with ₹1L+ spend in the last 14 days against the Meta CPQQG (Scale ≤ 0.8×, Pause ≥ 1.5× or no QQ-G).
 
+## Uploading the report from the site
+
+Anyone with the upload password can open `/upload.html` (linked from the Prospecting tab and the Reels/Statics tabs), pick the GA4 consolidated `.xlsb` and upload it. The browser sends it to Vercel Blob (`api/upload.js`), `api/process.js` deletes older uploads and starts the GitHub workflow `.github/workflows/report.yml`, which runs `prospecting.py` and `creative_perf.py` and commits the JSON. Vercel redeploys on that commit. Takes about 3–5 minutes end to end.
+
+Vercel settings it needs: a Blob store connected to the project (adds `BLOB_READ_WRITE_TOKEN`), `UPLOAD_PASSWORD`, and `GITHUB_TOKEN` (fine-grained token for this repo with Actions: read and write). `public/vendor/blob-client.js` is `@vercel/blob/client` bundled for the browser with esbuild.
+
 ## Creative results on Reels and Statics
 
 From the same GA4 consolidated report, also run:

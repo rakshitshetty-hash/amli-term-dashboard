@@ -3,6 +3,15 @@
   "outputDirectory": "public",
   "headers": [
     {
+      "source": "/creatives-perf.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    },
+    {
       "source": "/creatives.json",
       "headers": [
         {

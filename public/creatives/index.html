@@ -98,6 +98,7 @@
   .perf .good b{color:#23683a} .perf .bad b{color:#b3261e}
   .perf-none{margin-top:6px;border-top:1px solid var(--line);padding-top:6px;font-size:12px;color:var(--muted)}
   .perf-note{font-size:12px;color:var(--muted);margin:-6px 0 14px}
+  .perf-note a{color:var(--ink);font-weight:600;margin-left:8px}
   .vmodal{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.82);display:flex;align-items:center;justify-content:center}
   .vmodal[hidden]{display:none}
   .vmodal .box{position:relative;height:min(88vh,calc(94vw * 16 / 9));aspect-ratio:9/16;background:#000;border-radius:8px;overflow:hidden}
@@ -383,7 +384,8 @@ setInterval(load, 30 * 60 * 1000);
     K.draw = () => {
       if (!DATA.weeks) return;
       const nEl = document.querySelector(`.perf-note[data-kind="${kind}"]`), b = PERF.d && PERF.d.benchmark;
-      nEl.textContent = PERF.d ? `Meta prospecting till ${fmtDay(PERF.d.as_of)}` + (b && b.qqg ? ` · Avg CPQQG ${inr(b.spend / b.qqg)}` : '') : '';
+      nEl.innerHTML = (PERF.d ? esc(`Meta prospecting till ${fmtDay(PERF.d.as_of)}` + (b && b.qqg ? ` · Avg CPQQG ${inr(b.spend / b.qqg)}` : '')) : '') +
+        '<a href="/upload.html">Upload report ↑</a>';
       const all = DATA.weeks.flatMap(w => w[K.field] || []);
       const langs = ['All','English','Vernacular', ...byLang(all).map(x => x[0]).filter(l => l !== 'English')];
       fEl.innerHTML = langs.map(l =>

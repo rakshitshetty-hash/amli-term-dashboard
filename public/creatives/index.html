@@ -58,6 +58,7 @@
   .langs{display:flex;flex-wrap:wrap;gap:6px;width:100%;margin-top:2px}
   .langs span{font-size:12px;padding:2px 9px;border-radius:999px;background:var(--video-soft);color:var(--video);font-weight:600;white-space:nowrap}
   .langs span.tot{background:var(--ink);color:#fff}
+  .langs span[data-lang]{cursor:pointer} .langs span.on{background:var(--video);color:#fff}
   /* Weekly uploads */
   .wk-sec{margin-top:0}
   .wk-sec>h2{font-size:20px;margin:0 0 4px;font-weight:650}
@@ -201,7 +202,6 @@
     </div>
   </header>
   <section class="wk-sec">
-    <p class="wk-sub">Reels logged in the Term – Brand tracker each week, with the vertical (9:16) video from Drive. Click a week to expand or collapse it, and click a video to play it. Videos play for anyone signed in to a Google account that can open the Drive file.</p>
     <div class="wk-filters" data-kind="reels"></div>
     <p class="perf-note" data-kind="reels"></p>
     <div class="wk-list" data-kind="reels"><p class="wk-empty">Loading…</p></div>
@@ -215,7 +215,6 @@
     </div>
   </header>
   <section class="wk-sec">
-    <p class="wk-sub">Statics logged in the Term – Brand tracker each week, with every size uploaded to the row’s Drive folder. Click a week to expand or collapse it, and click a size to preview it. Images show for anyone signed in to a Google account that can open the Drive files.</p>
     <div class="wk-filters" data-kind="statics"></div>
     <p class="perf-note" data-kind="statics"></p>
     <div class="wk-list" data-kind="statics"><p class="wk-empty">Loading…</p></div>
@@ -330,7 +329,7 @@ setInterval(load, 30 * 60 * 1000);
   const perf = (wid, name) => {
     if (!PERF.d) return '';
     const r = PERF.d.creatives[wid + '|' + name];
-    if (!r) return '<div class="perf-none">Not live on Meta prospecting yet</div>';
+    if (!r) return '<div class="perf-none">Not live yet</div>';
     const b = PERF.d.benchmark, avg = b && b.qqg ? b.spend / b.qqg : null;
     const cpq = r.qqg ? r.spend / r.qqg : null;
     // Same bands as the Prospecting tab: ≤0.9× Meta avg is efficient, ≥1.2× (or no QQ-G after ₹10k) is expensive
@@ -365,13 +364,12 @@ setInterval(load, 30 * 60 * 1000);
   };
 
   // "Total 21 · English 5 · Hindi 3 …" for the current filter
-  const breakdown = (items, lang) => {
-    if (lang === 'English') return `<span class="tot">English ${items.length}</span>`;
-    const by = {};
-    items.forEach(v => { by[v.lang] = (by[v.lang] || 0) + 1; });
-    return `<span class="tot">Total ${items.length}</span>` + Object.entries(by)
-      .sort((a,b) => b[1]-a[1] || a[0].localeCompare(b[0])).map(([l,n]) => `<span>${esc(l)} ${n}</span>`).join('');
-  };
+  const byLang = items => { const by = {}; items.forEach(v => { by[v.lang] = (by[v.lang] || 0) + 1; });
+    return Object.entries(by).sort((a,b) => b[1]-a[1] || a[0].localeCompare(b[0])); };
+  const breakdown = (items, lang) =>
+    `<span class="tot">Total ${items.length}</span>` + byLang(items).map(([l,n]) =>
+      `<span role="button" tabindex="0" data-lang="${esc(l)}" class="${l===lang?'on':''}">${esc(l)} ${n}</span>`).join('');
+  const show = (v, lang) => lang === 'All' || v.lang === lang || (lang === 'Vernacular' && v.lang !== 'English');
 
   Object.entries(KINDS).forEach(([kind, K]) => {
     const st = {lang:'All', open:{}};
@@ -380,23 +378,27 @@ setInterval(load, 30 * 60 * 1000);
     K.draw = () => {
       if (!DATA.weeks) return;
       const nEl = document.querySelector(`.perf-note[data-kind="${kind}"]`), b = PERF.d && PERF.d.benchmark;
-      nEl.textContent = PERF.d ? `Cost, QQ-G and CPQQG are Meta prospecting results from each creative's first live day to ${fmtDay(PERF.d.as_of)} (all its ads added together).` +
-        (b && b.qqg ? ` Meta prospecting CPQQG over the same period: ${inr(b.spend / b.qqg)}. Green = 10%+ cheaper, red = 20%+ dearer.` : '') : '';
-      fEl.innerHTML = '<span>Language</span>' + ['All','English','Vernacular'].map(l =>
-        `<button class="chip" data-lang="${l}" aria-pressed="${st.lang===l}">${l}</button>`).join('');
+      nEl.textContent = PERF.d ? `Meta prospecting till ${fmtDay(PERF.d.as_of)}` + (b && b.qqg ? ` · Avg CPQQG ${inr(b.spend / b.qqg)}` : '') : '';
+      const all = DATA.weeks.flatMap(w => w[K.field] || []);
+      const langs = ['All','English','Vernacular', ...byLang(all).map(x => x[0]).filter(l => l !== 'English')];
+      fEl.innerHTML = langs.map(l =>
+        `<button class="chip" data-lang="${esc(l)}" aria-pressed="${st.lang===l}">${esc(l)}</button>`).join('');
       lEl.innerHTML = DATA.weeks.map((w, i) => {
-        const items = (w[K.field] || []).filter(v => st.lang === 'All' || group(v.lang) === st.lang);
+        const wAll = (w[K.field] || []).filter(v => show(v, ['All','English','Vernacular'].includes(st.lang) ? st.lang : 'All'));
+        const items = (w[K.field] || []).filter(v => show(v, st.lang));
         const isOpen = st.open[w.id] ?? (i === 0);
         const body = items.length ? `<div class="${K.grid}">${items.map(v => K.card(v, w.id)).join('')}</div>`
           : `<p class="wk-empty">No ${st.lang === 'All' ? '' : st.lang + ' '}${K.unit}s this week.</p>`;
         return `<details class="week" data-week="${esc(w.id)}" ${isOpen ? 'open' : ''}>
-          <summary><b>${esc(w.title)}</b><span>${esc(w.range)}</span><div class="langs">${breakdown(items, st.lang)}</div></summary>
+          <summary><b>${esc(w.title)}</b><span>${esc(w.range)}</span><div class="langs">${breakdown(wAll, st.lang)}</div></summary>
           <div class="wk-body">${body}</div></details>`;
       }).join('') || '<p class="wk-empty">No weeks added yet.</p>';
     };
     fEl.addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; st.lang = b.dataset.lang; K.draw(); });
     lEl.addEventListener('toggle', e => { const d = e.target; if (d.matches && d.matches('details.week')) st.open[d.dataset.week] = d.open; }, true);
     lEl.addEventListener('click', e => {
+      const lp = e.target.closest('.langs span[data-lang]');
+      if (lp) { e.preventDefault(); st.lang = st.lang === lp.dataset.lang ? 'All' : lp.dataset.lang; K.draw(); return; }
       const p = e.target.closest('.play');
       if (p) {
         const f = document.createElement('iframe');

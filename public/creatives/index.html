@@ -233,7 +233,7 @@
     </div>
   </header>
   <section class="wk-sec">
-    <p class="wk-sub">Each static received this week, scored out of 100 on proposition, readability, safe zones for each size, audience signal, distinctiveness (how Meta's Andromeda system groups similar ads) and, for vernacular statics, how native they feel. Open a static for its full breakdown and fixes.</p>
+    <p class="wk-sub">Score out of 100, calibrated on statics that delivered under ₹4k CPQQG. 75+ Strong · 60–74 Fix before scaling · under 60 Rework.</p>
     <div class="wk-filters" id="fb-filters"></div>
     <div id="fb-list"><p class="wk-empty">Loading…</p></div>
   </section>
@@ -455,8 +455,9 @@ setInterval(load, 30 * 60 * 1000);
 {
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const thumb = id => `https://drive.google.com/thumbnail?id=${encodeURIComponent(id)}&sz=w200`;
-  const G = {P:'Proposition',R:'Readability',S:'Safe zones (all sizes)',A:'Audience signal',N:'Vernacular nativeness',D:'Distinctiveness (Andromeda)',T:'Thumb-stop, brand & CTA'};
-  const band = t => t >= 70 ? ['band-hi','Strong'] : t >= 60 ? ['band-mid','Fix before scaling'] : ['band-lo','Needs rework'];
+  const G = {H:'Hero number (₹ Cr + Life Cover)',V:'Visual role (backdrop vs scene)',K:'Hook / reason to act now',F:'Face (Rohit or real adult)',R:'Readability & safe zones',C:'Salaried callout',B:'Brand system',
+             P:'Proposition',S:'Safe zones (all sizes)',A:'Audience signal',N:'Vernacular nativeness',D:'Distinctiveness (Andromeda)',T:'Thumb-stop, brand & CTA'};
+  const band = t => t >= 75 ? ['band-hi','Strong'] : t >= 60 ? ['band-mid','Fix before scaling'] : ['band-lo','Needs rework'];
   const st = {lang:'All', sort:'high', open:{}};
   let weeks = null;
   const fEl = document.getElementById('fb-filters'), lEl = document.getElementById('fb-list');

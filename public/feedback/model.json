@@ -1,0 +1,77 @@
+{
+ "calibrated": "2026-12-07",
+ "weights": {
+  "H": 30,
+  "K": 20,
+  "V": 20,
+  "F": 15,
+  "R": 10,
+  "B": 5
+ },
+ "desc": {
+  "H": "\"₹2 Cr Life Cover\" is the biggest element and reads in a second; monthly price in a high-contrast pill",
+  "V": "Plain blue or festive backdrop supports the number. Scenes or metaphors to decode (calendar, bus, shopping, train) score low",
+  "K": "A reason to act now: payday discount, 0% GST, new price, launch or festival",
+  "F": "Rohit scores highest, then one real-looking adult facing camera. No person is OK on festive backdrops",
+  "R": "Readable at feed size; key text clear of the 9:16 Reels UI zones",
+  "B": "Navy/blue with maroon accents, logo top right, trust badges top left"
+ },
+ "evidence": [
+  "10 statics under ₹4k CPQQG at scale share a hero ₹ Cr number, a blue backdrop and a clear hook",
+  "Lifestyle-scene statics: 0 of 10 under ₹4k, ₹5,265 CPQQG together",
+  "With Rohit: ₹3,390 CPQQG vs ₹3,937 without (67 statics, ₹3L+ spend since Jul)",
+  "December live statics rank in the same order as their CPQQG (silhouettes cheapest, calendar and bus dearest)"
+ ],
+ "winners": [
+  {
+   "name": "Payday Rohit pointing",
+   "img": "/feedback/winners/w2.jpg",
+   "total": 93
+  },
+  {
+   "name": "Payday Rohit family",
+   "img": "/feedback/winners/w6.jpg",
+   "total": 91
+  },
+  {
+   "name": "Rohit 0% GST",
+   "img": "/feedback/winners/w3.jpg",
+   "total": 90
+  },
+  {
+   "name": "Telugu launch actor",
+   "img": "/feedback/winners/w9.jpg",
+   "total": 88
+  },
+  {
+   "name": "Navratri dandiya (Hindi)",
+   "img": "/feedback/winners/w1.jpg",
+   "total": 78
+  },
+  {
+   "name": "Diwali diyas",
+   "img": "/feedback/winners/w5.jpg",
+   "total": 78
+  },
+  {
+   "name": "1/2/3 Cr desk man",
+   "img": "/feedback/winners/w7.jpg",
+   "total": 72
+  },
+  {
+   "name": "Fear father-daughter",
+   "img": "/feedback/winners/w4.jpg",
+   "total": 71
+  },
+  {
+   "name": "Onam pookalam",
+   "img": "/feedback/winners/w10.jpg",
+   "total": 71
+  },
+  {
+   "name": "Monsoon salaried",
+   "img": "/feedback/winners/w8.jpg",
+   "total": 70
+  }
+ ]
+}

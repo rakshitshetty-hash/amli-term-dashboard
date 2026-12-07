@@ -1,4 +1,4 @@
-W={'H':30,'K':15,'C':5,'F':15,'V':20,'R':10,'B':5}
+W={'H':30,'K':20,'C':0,'F':15,'V':20,'R':10,'B':5}
 tot=lambda g: round(sum(W[k]*g[k] for k in W)/100)
 win={ # name: (H,K,C,F,V,R,B), CPQQG
  'Navratri dandiya (Hindi)':((90,80,100,35,85,80,90),3624),

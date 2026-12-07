@@ -384,8 +384,8 @@
    ],
    "feedback": {
     "summary": {
-     "avg": 54,
-     "headline": "Re-scored on the calibrated model: none of the 21 reach the 75 that sub-₹4k winners score. The ₹2 Cr number is rarely the hero, and nothing calls out salaried.",
+     "avg": 57,
+     "headline": "None of the 21 reach 70, the score every sub-₹4k winner clears. The ₹2 Cr number is rarely the hero, and the visual is usually a scene to decode.",
      "issues": [
       {
        "t": "Number not the hero",
@@ -394,10 +394,6 @@
       {
        "t": "Scene-led visuals",
        "d": "Calendars and buses need decoding. Live: Hindi bus ₹8,026, Telugu calendar ₹16,426. In the report, 0 of 10 lifestyle-scene statics got under ₹4k."
-      },
-      {
-       "t": "No salaried callout",
-       "d": "8 of the 10 winners say \"Exclusively for salaried professionals\". None of the 21 do."
       },
       {
        "t": "Weak hook",
@@ -428,7 +424,7 @@
      ],
      "next": [
       "Brief a bold ₹2 Cr lockup template on a blue backdrop, per language",
-      "Add the salaried strip and a payday or festive hook",
+      "Lead with a payday, new-price or festive hook",
       "Use Rohit or one adult facing camera; drop calendar and bus scenes"
      ],
      "tracks": {
@@ -442,11 +438,10 @@
       "name": "English_silhouette_1",
       "lang": "English",
       "track": "English",
-      "total": 66,
+      "total": 69,
       "groups": {
        "H": 85,
        "K": 55,
-       "C": 0,
        "F": 40,
        "V": 75,
        "R": 70,
@@ -454,8 +449,7 @@
       },
       "weights": {
        "H": 30,
-       "K": 15,
-       "C": 5,
+       "K": 20,
        "F": 15,
        "V": 20,
        "R": 10,
@@ -493,8 +487,7 @@
       ],
       "remark": "Bold ₹2 Cr lockup reads instantly, and the family silhouette sets the right emotional tone. Persona is generic, and the 9:16 pushes the price into the Reels UI.",
       "fixes": [
-       "Add an \"Exclusively for salaried professionals\" strip",
-       "Lead with a reason to buy now (salaried discount, new price, festive moment) rather than \"premiums revise every 3 months\"",
+       "Lead with a reason to buy now (payday discount, new price, festive moment) rather than \"premiums revise every 3 months\"",
        "Move ₹892/month and the revision line above the 65% mark on 9:16"
       ],
       "thumb": "1519gFRA1u4g5HsZVD6MSy9YQv2Leqi5t"
@@ -503,11 +496,10 @@
       "name": "Marathi_silhouette_1",
       "lang": "Marathi",
       "track": "Vernacular-adapted",
-      "total": 65,
+      "total": 68,
       "groups": {
        "H": 85,
        "K": 55,
-       "C": 0,
        "F": 40,
        "V": 75,
        "R": 60,
@@ -515,8 +507,7 @@
       },
       "weights": {
        "H": 30,
-       "K": 15,
-       "C": 5,
+       "K": 20,
        "F": 15,
        "V": 20,
        "R": 10,
@@ -554,8 +545,7 @@
       ],
       "remark": "The thin line-art family and hut feel light and don't stop the scroll. 'लाइफ कव्हर' is transliterated English rather than Marathi.",
       "fixes": [
-       "Add an \"Exclusively for salaried professionals\" strip",
-       "Lead with a reason to buy now (salaried discount, new price, festive moment) rather than \"premiums revise every 3 months\"",
+       "Lead with a reason to buy now (payday discount, new price, festive moment) rather than \"premiums revise every 3 months\"",
        "Move ₹892 and the revision line up on 9:16"
       ],
       "thumb": "1yg8YQmANqSF8G24uin91fbfC6KpeU2lo"
@@ -564,11 +554,10 @@
       "name": "Hindi_family",
       "lang": "Hindi",
       "track": "Vernacular-adapted",
-      "total": 64,
+      "total": 67,
       "groups": {
        "H": 70,
        "K": 55,
-       "C": 0,
        "F": 75,
        "V": 60,
        "R": 75,
@@ -576,8 +565,7 @@
       },
       "weights": {
        "H": 30,
-       "K": 15,
-       "C": 5,
+       "K": 20,
        "F": 15,
        "V": 20,
        "R": 10,
@@ -615,8 +603,7 @@
       "remark": "Real young-family photo with a torn-paper layout gives a clear persona and a warm tone. The revision line sits in the Reels UI zone on 9:16.",
       "fixes": [
        "Make \"₹2 Cr Life Cover\" the biggest thing on the static, with the monthly price in a maroon pill",
-       "Add an \"Exclusively for salaried professionals\" strip",
-       "Lead with a reason to buy now (salaried discount, new price, festive moment) rather than \"premiums revise every 3 months\"",
+       "Lead with a reason to buy now (payday discount, new price, festive moment) rather than \"premiums revise every 3 months\"",
        "Move the revision line up on 9:16"
       ],
       "thumb": "1Z4QN-6s4Bk6J0oqpXJPCN2Hjuqw1lvgC"
@@ -625,11 +612,10 @@
       "name": "English_pricing_3",
       "lang": "English",
       "track": "English",
-      "total": 63,
+      "total": 66,
       "groups": {
        "H": 90,
        "K": 55,
-       "C": 0,
        "F": 10,
        "V": 70,
        "R": 85,
@@ -637,8 +623,7 @@
       },
       "weights": {
        "H": 30,
-       "K": 15,
-       "C": 5,
+       "K": 20,
        "F": 15,
        "V": 20,
        "R": 10,
@@ -676,8 +661,7 @@
       "remark": "The cleanest typography in the set: question, ₹2 Cr and price all read in one glance. There's no person, so Andromeda gets no audience signal.",
       "fixes": [
        "Add Rohit, or one real-looking adult facing the camera",
-       "Add an \"Exclusively for salaried professionals\" strip",
-       "Lead with a reason to buy now (salaried discount, new price, festive moment) rather than \"premiums revise every 3 months\"",
+       "Lead with a reason to buy now (payday discount, new price, festive moment) rather than \"premiums revise every 3 months\"",
        "Move the revision line up on 9:16"
       ],
       "thumb": "1PwX-3MQxcsiBPYeUlMjUPyl9cJ2_fRck"
@@ -686,11 +670,10 @@
       "name": "Malayalam_family_2",
       "lang": "Malayalam",
       "track": "Vernacular-native",
-      "total": 63,
+      "total": 66,
       "groups": {
        "H": 70,
        "K": 55,
-       "C": 0,
        "F": 80,
        "V": 55,
        "R": 70,
@@ -698,8 +681,7 @@
       },
       "weights": {
        "H": 30,
-       "K": 15,
-       "C": 5,
+       "K": 20,
        "F": 15,
        "V": 20,
        "R": 10,
@@ -738,8 +720,7 @@
       "remark": "Kerala family in a cane swing is warm, regional and clearly about young parents — one of the strongest statics this week. The price and revision line drop into the Reels UI zone on 9:16.",
       "fixes": [
        "Make \"₹2 Cr Life Cover\" the biggest thing on the static, with the monthly price in a maroon pill",
-       "Add an \"Exclusively for salaried professionals\" strip",
-       "Lead with a reason to buy now (salaried discount, new price, festive moment) rather than \"premiums revise every 3 months\"",
+       "Lead with a reason to buy now (payday discount, new price, festive moment) rather than \"premiums revise every 3 months\"",
        "Move ₹892 and the revision line above the 65% mark on 9:16"
       ],
       "thumb": "1qVmMyoxnR_U0ACnS15AQWiMdGhVFyXQT"
@@ -748,11 +729,10 @@
       "name": "Kannada_2",
       "lang": "Kannada",
       "track": "Vernacular-native",
-      "total": 60,
+      "total": 62,
       "groups": {
        "H": 70,
        "K": 55,
-       "C": 0,
        "F": 50,
        "V": 60,
        "R": 70,
@@ -760,8 +740,7 @@
       },
       "weights": {
        "H": 30,
-       "K": 15,
-       "C": 5,
+       "K": 20,
        "F": 15,
        "V": 20,
        "R": 10,
@@ -800,8 +779,7 @@
       "remark": "Channapatna wooden-toy family is a distinctive Karnataka cue and very thumb-stopping. The price and revision line sit in the Reels UI zone on 9:16.",
       "fixes": [
        "Make \"₹2 Cr Life Cover\" the biggest thing on the static, with the monthly price in a maroon pill",
-       "Add an \"Exclusively for salaried professionals\" strip",
-       "Lead with a reason to buy now (salaried discount, new price, festive moment) rather than \"premiums revise every 3 months\"",
+       "Lead with a reason to buy now (payday discount, new price, festive moment) rather than \"premiums revise every 3 months\"",
        "Move ₹892 and the revision line up on 9:16"
       ],
       "thumb": "1whWlCCWc8-N8dQ9UC5TZuZ6npnh6dUBi"
@@ -810,11 +788,10 @@
       "name": "English_stairs_2",
       "lang": "English",
       "track": "English",
-      "total": 56,
+      "total": 59,
       "groups": {
        "H": 75,
        "K": 60,
-       "C": 0,
        "F": 25,
        "V": 45,
        "R": 80,
@@ -822,8 +799,7 @@
       },
       "weights": {
        "H": 30,
-       "K": 15,
-       "C": 5,
+       "K": 20,
        "F": 15,
        "V": 20,
        "R": 10,
@@ -861,8 +837,7 @@
       "remark": "Clear 'buy earlier, pay lower' metaphor with clean hierarchy. Same message as English_domino_5, so Meta will likely treat the two as one concept.",
       "fixes": [
        "Add Rohit, or one real-looking adult facing the camera",
-       "Add an \"Exclusively for salaried professionals\" strip",
-       "Lead with a reason to buy now (salaried discount, new price, festive moment) rather than \"premiums revise every 3 months\"",
+       "Lead with a reason to buy now (payday discount, new price, festive moment) rather than \"premiums revise every 3 months\"",
        "Lift the ₹892/month pill out of the bottom 35% on 9:16"
       ],
       "thumb": "1mshBlmjwPivI8DL9Q_q9yBFm8C06uUbt"
@@ -871,11 +846,10 @@
       "name": "English_domino_5",
       "lang": "English",
       "track": "English",
-      "total": 56,
+      "total": 58,
       "groups": {
        "H": 75,
        "K": 60,
-       "C": 0,
        "F": 20,
        "V": 45,
        "R": 80,
@@ -883,8 +857,7 @@
       },
       "weights": {
        "H": 30,
-       "K": 15,
-       "C": 5,
+       "K": 20,
        "F": 15,
        "V": 20,
        "R": 10,
@@ -923,8 +896,7 @@
       "remark": "Domino metaphor is clear and premium-looking. It repeats the stairs message, and the only human element is a hand.",
       "fixes": [
        "Add Rohit, or one real-looking adult facing the camera",
-       "Add an \"Exclusively for salaried professionals\" strip",
-       "Lead with a reason to buy now (salaried discount, new price, festive moment) rather than \"premiums revise every 3 months\"",
+       "Lead with a reason to buy now (payday discount, new price, festive moment) rather than \"premiums revise every 3 months\"",
        "Move ₹892 and the revision line up on 9:16"
       ],
       "thumb": "12fnwXB2LnpnkqKldNcWfNsSD8cs4hpnh"
@@ -933,11 +905,10 @@
       "name": "Marathi_cloth_2",
       "lang": "Marathi",
       "track": "Vernacular-native",
-      "total": 55,
+      "total": 58,
       "groups": {
        "H": 70,
        "K": 55,
-       "C": 0,
        "F": 10,
        "V": 65,
        "R": 75,
@@ -945,8 +916,7 @@
       },
       "weights": {
        "H": 30,
-       "K": 15,
-       "C": 5,
+       "K": 20,
        "F": 15,
        "V": 20,
        "R": 10,
@@ -985,8 +955,7 @@
       "fixes": [
        "Make \"₹2 Cr Life Cover\" the biggest thing on the static, with the monthly price in a maroon pill",
        "Add Rohit, or one real-looking adult facing the camera",
-       "Add an \"Exclusively for salaried professionals\" strip",
-       "Lead with a reason to buy now (salaried discount, new price, festive moment) rather than \"premiums revise every 3 months\""
+       "Lead with a reason to buy now (payday discount, new price, festive moment) rather than \"premiums revise every 3 months\""
       ],
       "thumb": "1kW4WsZjyPxGXjnYmUmsY9cnf43W2eeb7"
      },
@@ -994,11 +963,10 @@
       "name": "Bengali_family",
       "lang": "Bengali",
       "track": "Vernacular-native",
-      "total": 55,
+      "total": 58,
       "groups": {
        "H": 55,
        "K": 55,
-       "C": 0,
        "F": 55,
        "V": 60,
        "R": 60,
@@ -1006,8 +974,7 @@
       },
       "weights": {
        "H": 30,
-       "K": 15,
-       "C": 5,
+       "K": 20,
        "F": 15,
        "V": 20,
        "R": 10,
@@ -1046,8 +1013,7 @@
       "remark": "Kantha-style hand-drawn family is a distinctive Bengali cue. The headline sits at the bottom, below the price, which reverses the reading order and lands in the Reels UI zone.",
       "fixes": [
        "Make \"₹2 Cr Life Cover\" the biggest thing on the static, with the monthly price in a maroon pill",
-       "Add an \"Exclusively for salaried professionals\" strip",
-       "Lead with a reason to buy now (salaried discount, new price, festive moment) rather than \"premiums revise every 3 months\"",
+       "Lead with a reason to buy now (payday discount, new price, festive moment) rather than \"premiums revise every 3 months\"",
        "Lift ₹892 and the headline out of the bottom 35% on 9:16"
       ],
       "thumb": "1P6eYa2dWXKDHwfzRTbq10rhHPmoL4prV"
@@ -1056,11 +1022,10 @@
       "name": "English_bus_4",
       "lang": "English",
       "track": "English",
-      "total": 52,
+      "total": 55,
       "groups": {
        "H": 65,
        "K": 55,
-       "C": 0,
        "F": 45,
        "V": 35,
        "R": 70,
@@ -1068,8 +1033,7 @@
       },
       "weights": {
        "H": 30,
-       "K": 15,
-       "C": 5,
+       "K": 20,
        "F": 15,
        "V": 20,
        "R": 10,
@@ -1108,8 +1072,7 @@
       "fixes": [
        "Drop the scene or metaphor. Put the ₹2 Cr lockup on a plain blue or festive backdrop",
        "Make \"₹2 Cr Life Cover\" the biggest thing on the static, with the monthly price in a maroon pill",
-       "Add an \"Exclusively for salaried professionals\" strip",
-       "Lead with a reason to buy now (salaried discount, new price, festive moment) rather than \"premiums revise every 3 months\""
+       "Lead with a reason to buy now (payday discount, new price, festive moment) rather than \"premiums revise every 3 months\""
       ],
       "thumb": "1gyEkeaacSUqsxYvsdTeSzYrhE_gbnTL2"
      },
@@ -1117,11 +1080,10 @@
       "name": "Hindi_bus",
       "lang": "Hindi",
       "track": "Vernacular-adapted",
-      "total": 50,
+      "total": 53,
       "groups": {
        "H": 65,
        "K": 55,
-       "C": 0,
        "F": 30,
        "V": 35,
        "R": 70,
@@ -1129,8 +1091,7 @@
       },
       "weights": {
        "H": 30,
-       "K": 15,
-       "C": 5,
+       "K": 20,
        "F": 15,
        "V": 20,
        "R": 10,
@@ -1170,8 +1131,7 @@
       "fixes": [
        "Drop the scene or metaphor. Put the ₹2 Cr lockup on a plain blue or festive backdrop",
        "Make \"₹2 Cr Life Cover\" the biggest thing on the static, with the monthly price in a maroon pill",
-       "Add Rohit, or one real-looking adult facing the camera",
-       "Add an \"Exclusively for salaried professionals\" strip"
+       "Add Rohit, or one real-looking adult facing the camera"
       ],
       "thumb": "1nKtG0O0Oq71YKcN1b57ix3d10AxCdLJB"
      },
@@ -1179,11 +1139,10 @@
       "name": "Hindi_calendar",
       "lang": "Hindi",
       "track": "Vernacular-adapted",
-      "total": 50,
+      "total": 53,
       "groups": {
        "H": 65,
        "K": 55,
-       "C": 0,
        "F": 35,
        "V": 30,
        "R": 75,
@@ -1191,8 +1150,7 @@
       },
       "weights": {
        "H": 30,
-       "K": 15,
-       "C": 5,
+       "K": 20,
        "F": 15,
        "V": 20,
        "R": 10,
@@ -1231,8 +1189,7 @@
       "fixes": [
        "Drop the scene or metaphor. Put the ₹2 Cr lockup on a plain blue or festive backdrop",
        "Make \"₹2 Cr Life Cover\" the biggest thing on the static, with the monthly price in a maroon pill",
-       "Add Rohit, or one real-looking adult facing the camera",
-       "Add an \"Exclusively for salaried professionals\" strip"
+       "Add Rohit, or one real-looking adult facing the camera"
       ],
       "thumb": "14t-PlDYY6t_aheo-ry__X_v3sYocziwR"
      },
@@ -1240,11 +1197,10 @@
       "name": "Marathi_calendar_3",
       "lang": "Marathi",
       "track": "Vernacular-adapted",
-      "total": 50,
+      "total": 53,
       "groups": {
        "H": 60,
        "K": 55,
-       "C": 0,
        "F": 50,
        "V": 30,
        "R": 65,
@@ -1252,8 +1208,7 @@
       },
       "weights": {
        "H": 30,
-       "K": 15,
-       "C": 5,
+       "K": 20,
        "F": 15,
        "V": 20,
        "R": 10,
@@ -1292,8 +1247,7 @@
       "fixes": [
        "Drop the scene or metaphor. Put the ₹2 Cr lockup on a plain blue or festive backdrop",
        "Make \"₹2 Cr Life Cover\" the biggest thing on the static, with the monthly price in a maroon pill",
-       "Add an \"Exclusively for salaried professionals\" strip",
-       "Lead with a reason to buy now (salaried discount, new price, festive moment) rather than \"premiums revise every 3 months\""
+       "Lead with a reason to buy now (payday discount, new price, festive moment) rather than \"premiums revise every 3 months\""
       ],
       "thumb": "1xP4cCEDv5fpKs7IwYgn8pKdyI9mYC7yi"
      },
@@ -1301,11 +1255,10 @@
       "name": "Kannada_bus",
       "lang": "Kannada",
       "track": "Vernacular-native",
-      "total": 48,
+      "total": 51,
       "groups": {
        "H": 60,
        "K": 55,
-       "C": 0,
        "F": 30,
        "V": 35,
        "R": 65,
@@ -1313,8 +1266,7 @@
       },
       "weights": {
        "H": 30,
-       "K": 15,
-       "C": 5,
+       "K": 20,
        "F": 15,
        "V": 20,
        "R": 10,
@@ -1354,8 +1306,7 @@
       "fixes": [
        "Drop the scene or metaphor. Put the ₹2 Cr lockup on a plain blue or festive backdrop",
        "Make \"₹2 Cr Life Cover\" the biggest thing on the static, with the monthly price in a maroon pill",
-       "Add Rohit, or one real-looking adult facing the camera",
-       "Add an \"Exclusively for salaried professionals\" strip"
+       "Add Rohit, or one real-looking adult facing the camera"
       ],
       "thumb": "1KIbVdPD1HosCpyFN9AtILytIrKJrlBW3"
      },
@@ -1363,11 +1314,10 @@
       "name": "Malayalam_calendar_2",
       "lang": "Malayalam",
       "track": "Vernacular-native",
-      "total": 48,
+      "total": 51,
       "groups": {
        "H": 65,
        "K": 55,
-       "C": 0,
        "F": 15,
        "V": 30,
        "R": 80,
@@ -1375,8 +1325,7 @@
       },
       "weights": {
        "H": 30,
-       "K": 15,
-       "C": 5,
+       "K": 20,
        "F": 15,
        "V": 20,
        "R": 10,
@@ -1414,8 +1363,7 @@
       "fixes": [
        "Drop the scene or metaphor. Put the ₹2 Cr lockup on a plain blue or festive backdrop",
        "Make \"₹2 Cr Life Cover\" the biggest thing on the static, with the monthly price in a maroon pill",
-       "Add Rohit, or one real-looking adult facing the camera",
-       "Add an \"Exclusively for salaried professionals\" strip"
+       "Add Rohit, or one real-looking adult facing the camera"
       ],
       "thumb": "1OOstNngjz4dxmpLRE5WF9ZvUoRIzPs1F"
      },
@@ -1423,11 +1371,10 @@
       "name": "Tamil_calendar_2",
       "lang": "Tamil",
       "track": "Vernacular-adapted",
-      "total": 48,
+      "total": 50,
       "groups": {
        "H": 65,
        "K": 55,
-       "C": 0,
        "F": 15,
        "V": 30,
        "R": 75,
@@ -1435,8 +1382,7 @@
       },
       "weights": {
        "H": 30,
-       "K": 15,
-       "C": 5,
+       "K": 20,
        "F": 15,
        "V": 20,
        "R": 10,
@@ -1475,8 +1421,7 @@
       "fixes": [
        "Drop the scene or metaphor. Put the ₹2 Cr lockup on a plain blue or festive backdrop",
        "Make \"₹2 Cr Life Cover\" the biggest thing on the static, with the monthly price in a maroon pill",
-       "Add Rohit, or one real-looking adult facing the camera",
-       "Add an \"Exclusively for salaried professionals\" strip"
+       "Add Rohit, or one real-looking adult facing the camera"
       ],
       "thumb": "1bUHjyx5gGWN9cSVP7soH10XR_4uGxf70"
      },
@@ -1484,11 +1429,10 @@
       "name": "Kannada_calendar_1",
       "lang": "Kannada",
       "track": "Vernacular-adapted",
-      "total": 48,
+      "total": 50,
       "groups": {
        "H": 65,
        "K": 55,
-       "C": 0,
        "F": 15,
        "V": 30,
        "R": 75,
@@ -1496,8 +1440,7 @@
       },
       "weights": {
        "H": 30,
-       "K": 15,
-       "C": 5,
+       "K": 20,
        "F": 15,
        "V": 20,
        "R": 10,
@@ -1536,8 +1479,7 @@
       "fixes": [
        "Drop the scene or metaphor. Put the ₹2 Cr lockup on a plain blue or festive backdrop",
        "Make \"₹2 Cr Life Cover\" the biggest thing on the static, with the monthly price in a maroon pill",
-       "Add Rohit, or one real-looking adult facing the camera",
-       "Add an \"Exclusively for salaried professionals\" strip"
+       "Add Rohit, or one real-looking adult facing the camera"
       ],
       "thumb": "1eQdQnwQFSBt6u6ZzMKlYWdDFSHGjmwX9"
      },
@@ -1545,11 +1487,10 @@
       "name": "Tamil_ring_1",
       "lang": "Tamil",
       "track": "Vernacular-native",
-      "total": 47,
+      "total": 50,
       "groups": {
        "H": 55,
        "K": 55,
-       "C": 0,
        "F": 10,
        "V": 50,
        "R": 65,
@@ -1557,8 +1498,7 @@
       },
       "weights": {
        "H": 30,
-       "K": 15,
-       "C": 5,
+       "K": 20,
        "F": 15,
        "V": 20,
        "R": 10,
@@ -1596,8 +1536,7 @@
       "fixes": [
        "Make \"₹2 Cr Life Cover\" the biggest thing on the static, with the monthly price in a maroon pill",
        "Add Rohit, or one real-looking adult facing the camera",
-       "Add an \"Exclusively for salaried professionals\" strip",
-       "Lead with a reason to buy now (salaried discount, new price, festive moment) rather than \"premiums revise every 3 months\""
+       "Lead with a reason to buy now (payday discount, new price, festive moment) rather than \"premiums revise every 3 months\""
       ],
       "thumb": "1OegQkX0-J4IIf8uaH1oZYehcz-yFD_Dw"
      },
@@ -1605,11 +1544,10 @@
       "name": "Telugu_calendar",
       "lang": "Telugu",
       "track": "Vernacular-adapted",
-      "total": 47,
+      "total": 50,
       "groups": {
        "H": 65,
        "K": 55,
-       "C": 0,
        "F": 15,
        "V": 30,
        "R": 70,
@@ -1617,8 +1555,7 @@
       },
       "weights": {
        "H": 30,
-       "K": 15,
-       "C": 5,
+       "K": 20,
        "F": 15,
        "V": 20,
        "R": 10,
@@ -1657,8 +1594,7 @@
       "fixes": [
        "Drop the scene or metaphor. Put the ₹2 Cr lockup on a plain blue or festive backdrop",
        "Make \"₹2 Cr Life Cover\" the biggest thing on the static, with the monthly price in a maroon pill",
-       "Add Rohit, or one real-looking adult facing the camera",
-       "Add an \"Exclusively for salaried professionals\" strip"
+       "Add Rohit, or one real-looking adult facing the camera"
       ],
       "thumb": "1T85kCA_cFIWsbj8-EIUzFiCNSxF5uTBL"
      },
@@ -1666,11 +1602,10 @@
       "name": "Bengali_calendar",
       "lang": "Bengali",
       "track": "Vernacular-adapted",
-      "total": 40,
+      "total": 43,
       "groups": {
        "H": 50,
        "K": 55,
-       "C": 0,
        "F": 15,
        "V": 25,
        "R": 55,
@@ -1678,8 +1613,7 @@
       },
       "weights": {
        "H": 30,
-       "K": 15,
-       "C": 5,
+       "K": 20,
        "F": 15,
        "V": 20,
        "R": 10,
@@ -1720,14 +1654,13 @@
       "fixes": [
        "Drop the scene or metaphor. Put the ₹2 Cr lockup on a plain blue or festive backdrop",
        "Make \"₹2 Cr Life Cover\" the biggest thing on the static, with the monthly price in a maroon pill",
-       "Add Rohit, or one real-looking adult facing the camera",
-       "Add an \"Exclusively for salaried professionals\" strip"
+       "Add Rohit, or one real-looking adult facing the camera"
       ],
       "thumb": "1JPAK4HmkNuOW-XgJilZLxRS4pb_zG3fp"
      }
     ],
     "scoredAt": "2026-12-03T14:30:00Z",
-    "note": "Calibrated 7 Dec on 10 statics under ₹4k CPQQG and 67 statics that spent ₹3L+ since Jul. Weights: Hero number 30, Visual role 20, Hook 15, Face 15, Readability & safe zones 10, Salaried callout 5, Brand system 5."
+    "note": "Calibrated 7 Dec on 10 statics under ₹4k CPQQG and 67 statics that spent ₹3L+ since Jul. Weights: Hero number 30, Visual role 20, Hook 20, Face 15, Readability & safe zones 10, Brand system 5."
    }
   }
  ]

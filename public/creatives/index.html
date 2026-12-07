@@ -103,6 +103,17 @@
   .vmodal .box{position:relative;height:min(88vh,calc(94vw * 16 / 9));aspect-ratio:9/16;background:#000;border-radius:8px;overflow:hidden}
   .vmodal iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
   .vmodal .x{position:absolute;top:12px;right:14px;z-index:51;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#1c1f24;font-size:22px;line-height:1;cursor:pointer}
+  .fb-model{background:var(--card,#fff);border:1px solid var(--line);border-radius:6px;margin:0 0 14px}
+  .fb-model>summary{cursor:pointer;padding:10px 14px;font-weight:600;font-size:14px}
+  .fbm-body{padding:0 14px 14px;display:grid;gap:14px}
+  .fbm-w{display:grid;grid-template-columns:44px 1fr;gap:6px 10px;font-size:13px;align-items:baseline}
+  .fbm-w b{font-size:15px;font-variant-numeric:tabular-nums}
+  .fbm-w span{color:var(--muted)} .fbm-w strong{color:var(--ink)}
+  .fbm-ev{margin:0;padding-left:18px;font-size:13px;color:var(--muted)}
+  .fbm-win{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px}
+  .fbm-win figure{margin:0;font-size:12px} .fbm-win img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:4px;display:block}
+  .fbm-win figcaption{display:flex;justify-content:space-between;gap:6px;margin-top:4px} .fbm-win figcaption b{color:#23683a}
+  .fbm-h{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
   /* Feedback */
   .fb-sum{padding:16px 0 6px;display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:18px}
   .fb-avg{background:var(--bg);border-radius:6px;padding:14px;text-align:center}
@@ -233,7 +244,8 @@
     </div>
   </header>
   <section class="wk-sec">
-    <p class="wk-sub">Score out of 100, calibrated on statics that delivered under ₹4k CPQQG. 75+ Strong · 60–74 Fix before scaling · under 60 Rework.</p>
+    <p class="wk-sub">Score out of 100, calibrated on statics that delivered under ₹4k CPQQG. 70+ Strong · 55–69 Fix before scaling · under 55 Rework.</p>
+    <details class="fb-model" id="fb-model"><summary>How it's scored</summary><div class="fbm-body"></div></details>
     <div class="wk-filters" id="fb-filters"></div>
     <div id="fb-list"><p class="wk-empty">Loading…</p></div>
   </section>
@@ -457,7 +469,7 @@ setInterval(load, 30 * 60 * 1000);
   const thumb = id => `https://drive.google.com/thumbnail?id=${encodeURIComponent(id)}&sz=w200`;
   const G = {H:'Hero number (₹ Cr + Life Cover)',V:'Visual role (backdrop vs scene)',K:'Hook / reason to act now',F:'Face (Rohit or real adult)',R:'Readability & safe zones',C:'Salaried callout',B:'Brand system',
              P:'Proposition',S:'Safe zones (all sizes)',A:'Audience signal',N:'Vernacular nativeness',D:'Distinctiveness (Andromeda)',T:'Thumb-stop, brand & CTA'};
-  const band = t => t >= 75 ? ['band-hi','Strong'] : t >= 60 ? ['band-mid','Fix before scaling'] : ['band-lo','Needs rework'];
+  const band = t => t >= 70 ? ['band-hi','Strong'] : t >= 55 ? ['band-mid','Fix before scaling'] : ['band-lo','Needs rework'];
   const st = {lang:'All', sort:'high', open:{}};
   let weeks = null;
   const fEl = document.getElementById('fb-filters'), lEl = document.getElementById('fb-list');
@@ -512,6 +524,15 @@ setInterval(load, 30 * 60 * 1000);
     if (b.dataset.lang) st.lang = b.dataset.lang; if (b.dataset.sort) st.sort = b.dataset.sort; draw(); });
   lEl.addEventListener('toggle', e => { const d = e.target; if (d.matches && d.matches('details.week')) st.open[d.dataset.week] = d.open; }, true);
   window.__drawFeedback = w => { weeks = w; draw(); };
+  fetch('/feedback/model.json', {cache:'no-store'}).then(r => r.ok ? r.json() : null).then(m => {
+    if (!m) return;
+    const body = document.querySelector('#fb-model .fbm-body');
+    body.innerHTML = `<div><p class="fbm-h">Weights</p><div class="fbm-w">${Object.entries(m.weights).map(([k,v]) =>
+        `<b>${v}</b><span><strong>${esc(G[k])}.</strong> ${esc(m.desc[k] || '')}</span>`).join('')}</div></div>
+      <div><p class="fbm-h">Why</p><ul class="fbm-ev">${m.evidence.map(e => `<li>${esc(e)}</li>`).join('')}</ul></div>
+      <div><p class="fbm-h">Reference winners (under ₹4k CPQQG at scale)</p><div class="fbm-win">${m.winners.map(x =>
+        `<figure><img src="${esc(x.img)}" alt="" loading="lazy"><figcaption><span>${esc(x.name)}</span><b>${x.total}</b></figcaption></figure>`).join('')}</div></div>`;
+  }).catch(() => {});
 }
 </script>
 </body>

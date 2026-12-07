@@ -114,6 +114,8 @@
   .fbm-win figure{margin:0;font-size:12px} .fbm-win img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:4px;display:block}
   .fbm-win figcaption{display:flex;justify-content:space-between;gap:6px;margin-top:4px} .fbm-win figcaption b{color:#23683a}
   .fbm-h{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
+  .fb-row{display:grid;grid-template-columns:64px minmax(0,1fr) 64px;gap:14px;align-items:start;padding:10px 12px}
+  .fb-imp{display:block;margin-top:6px;font-size:13px;color:var(--ink)} .fb-imp b{color:var(--brand,#97144d)}
   /* Feedback */
   .fb-sum{padding:16px 0 6px;display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:18px}
   .fb-avg{background:var(--bg);border-radius:6px;padding:14px;text-align:center}
@@ -127,7 +129,7 @@
   .fb-meta span{font-size:12px;padding:2px 9px;border-radius:999px;background:var(--brand-soft);color:var(--brand);font-weight:600}
   .fb-next{font-size:13px;margin:12px 0 0;padding-left:18px}
   .fb-rows{display:grid;gap:8px;margin-top:14px}
-  details.fb{border:1px solid var(--line);border-radius:6px;background:var(--card)}
+  .fb{border:1px solid var(--line);border-radius:6px;background:var(--card)}
   details.fb>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:64px minmax(0,1fr) 64px;gap:14px;align-items:center;padding:10px 12px}
   details.fb>summary::-webkit-details-marker{display:none}
   .fb-th{width:64px;height:64px;border-radius:4px;background:#ecebe6 center/cover no-repeat}
@@ -151,7 +153,7 @@
   .sz .ok b{background:#e4f1e7;color:#23683a}.sz .bad b{background:#fbe4e2;color:#b3261e}
   .fx{margin:0;padding-left:18px;font-size:13px;line-height:1.5}
   .fb-ctrl{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-  @media(max-width:680px){.fb-sum,.fb-body{grid-template-columns:1fr}details.fb>summary{grid-template-columns:48px minmax(0,1fr) 52px}.fb-th{width:48px;height:48px}}
+  @media(max-width:680px){.fb-sum,.fb-body{grid-template-columns:1fr}details.fb>summary,.fb-row{grid-template-columns:48px minmax(0,1fr) 52px}.fb-th{width:48px;height:48px}}
   .wk-empty{color:var(--muted);font-size:14px;padding:18px 0}
   @media (max-width:680px){
     .tiles{grid-template-columns:1fr 1fr 1fr;gap:8px}.tile{padding:12px}.tile .v{font-size:26px}
@@ -477,18 +479,12 @@ setInterval(load, 30 * 60 * 1000);
 
   const row = i => {
     const [cls, lbl] = band(i.total);
-    const bars = Object.keys(i.weights).map(k => `<div class="gb ${i.groups[k] < 50 ? 'lo' : ''}"><div>${G[k]} <span>${i.groups[k]}% · ${i.weights[k]} pts</span></div>
-      <div class="bar"><i style="width:${i.groups[k]}%"></i></div></div>`).join('');
-    const sizes = i.sizes.map(z => `<div class="${z.ok ? 'ok' : 'bad'}"><b>${esc(z.size)}</b>${z.ok ? (z.notes.length ? esc(z.notes.join('. ')) : 'Clear') : esc(z.notes.join('. '))}</div>`).join('');
-    return `<details class="fb">
-      <summary><span class="fb-th" style="background-image:url('${thumb(i.thumb)}')"></span>
+    return `<div class="fb"><div class="fb-row"><span class="fb-th" style="background-image:url('${thumb(i.thumb)}')"></span>
         <span><span class="fb-name">${esc(i.name)}</span>
           <span class="fb-tags"><span class="${i.track === 'Vernacular-native' ? 'nat' : ''}">${esc(i.track)}</span><span>${esc(i.lang)}</span></span>
-          <span class="fb-rem">${esc(i.remark)}</span></span>
-        <span class="fb-score ${cls}">${i.total}<small>${lbl}</small></span></summary>
-      <div class="fb-body"><div><h4>Score breakdown</h4>${bars}</div>
-        <div><h4>Safe zones by size</h4><div class="sz">${sizes}</div><h4>Fixes</h4><ol class="fx">${i.fixes.map(f => `<li>${esc(f)}</li>`).join('')}</ol></div></div>
-    </details>`;
+          <span class="fb-rem">${esc(i.remark)}</span>
+          ${i.improve ? `<span class="fb-imp"><b>Improve:</b> ${esc(i.improve)}</span>` : ''}</span>
+        <span class="fb-score ${cls}">${i.total}<small>${lbl}</small></span></div></div>`;
   };
 
   const draw = () => {

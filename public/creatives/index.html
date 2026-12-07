@@ -98,6 +98,11 @@
   .perf .good b{color:#23683a} .perf .bad b{color:#b3261e}
   .perf-none{margin-top:6px;border-top:1px solid var(--line);padding-top:6px;font-size:12px;color:var(--muted)}
   .perf-note{font-size:12px;color:var(--muted);margin:-6px 0 14px}
+  .vmodal{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.82);display:flex;align-items:center;justify-content:center}
+  .vmodal[hidden]{display:none}
+  .vmodal .box{position:relative;height:min(88vh,calc(94vw * 16 / 9));aspect-ratio:9/16;background:#000;border-radius:8px;overflow:hidden}
+  .vmodal iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .vmodal .x{position:absolute;top:12px;right:14px;z-index:51;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#1c1f24;font-size:22px;line-height:1;cursor:pointer}
   /* Feedback */
   .fb-sum{padding:16px 0 6px;display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:18px}
   .fb-avg{background:var(--bg);border-radius:6px;padding:14px;text-align:center}
@@ -400,12 +405,7 @@ setInterval(load, 30 * 60 * 1000);
       const lp = e.target.closest('.langs span[data-lang]');
       if (lp) { e.preventDefault(); st.lang = st.lang === lp.dataset.lang ? 'All' : lp.dataset.lang; K.draw(); return; }
       const p = e.target.closest('.play');
-      if (p) {
-        const f = document.createElement('iframe');
-        f.src = 'https://drive.google.com/file/d/' + encodeURIComponent(p.dataset.id) + '/preview';
-        f.allow = 'autoplay; fullscreen'; f.allowFullscreen = true; f.title = 'Video player';
-        p.replaceWith(f); return;
-      }
+      if (p) { openVideo(p.dataset.id); return; }
       const sz = e.target.closest('.sizes button');
       if (sz) {
         const card = sz.closest('article'), id = sz.dataset.id;
@@ -415,6 +415,20 @@ setInterval(load, 30 * 60 * 1000);
       }
     });
   });
+
+  // Play reels in a full-height popup: the Drive player crops and shifts the video when the iframe is card-sized
+  const modal = document.createElement('div');
+  modal.className = 'vmodal'; modal.hidden = true;
+  modal.innerHTML = '<button class="x" aria-label="Close">×</button><div class="box"></div>';
+  document.body.appendChild(modal);
+  const closeVideo = () => { modal.hidden = true; modal.querySelector('.box').innerHTML = ''; };
+  function openVideo(id) {
+    modal.querySelector('.box').innerHTML = `<iframe src="https://drive.google.com/file/d/${encodeURIComponent(id)}/preview"
+      allow="autoplay; fullscreen" allowfullscreen title="Video player"></iframe>`;
+    modal.hidden = false;
+  }
+  modal.addEventListener('click', e => { if (e.target === modal || e.target.closest('.x')) closeVideo(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !modal.hidden) closeVideo(); });
 
   // Top tabs: #received (default), #reels, #statics
   const showView = () => {

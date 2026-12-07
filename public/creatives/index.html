@@ -91,6 +91,12 @@
   .sizes{display:flex;gap:6px;margin-top:8px}
   .sizes button{flex:1;aspect-ratio:1;padding:0;border:2px solid transparent;border-radius:5px;background:#ecebe6 center/contain no-repeat;cursor:pointer}
   .sizes button[aria-pressed=true]{border-color:var(--ink)}
+  .perf{margin-top:6px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;border-top:1px solid var(--line);padding-top:6px}
+  .perf div{font-size:11px;color:var(--muted);line-height:1.25}
+  .perf b{display:block;font-size:14px;color:var(--ink);font-variant-numeric:tabular-nums}
+  .perf .good b{color:#23683a} .perf .bad b{color:#b3261e}
+  .perf-none{margin-top:6px;border-top:1px solid var(--line);padding-top:6px;font-size:12px;color:var(--muted)}
+  .perf-note{font-size:12px;color:var(--muted);margin:-6px 0 14px}
   /* Feedback */
   .fb-sum{padding:16px 0 6px;display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:18px}
   .fb-avg{background:var(--bg);border-radius:6px;padding:14px;text-align:center}
@@ -197,6 +203,7 @@
   <section class="wk-sec">
     <p class="wk-sub">Reels logged in the Term – Brand tracker each week, with the vertical (9:16) video from Drive. Click a week to expand or collapse it, and click a video to play it. Videos play for anyone signed in to a Google account that can open the Drive file.</p>
     <div class="wk-filters" data-kind="reels"></div>
+    <p class="perf-note" data-kind="reels"></p>
     <div class="wk-list" data-kind="reels"><p class="wk-empty">Loading…</p></div>
   </section>
   </div>
@@ -210,6 +217,7 @@
   <section class="wk-sec">
     <p class="wk-sub">Statics logged in the Term – Brand tracker each week, with every size uploaded to the row’s Drive folder. Click a week to expand or collapse it, and click a size to preview it. Images show for anyone signed in to a Google account that can open the Drive files.</p>
     <div class="wk-filters" data-kind="statics"></div>
+    <p class="perf-note" data-kind="statics"></p>
     <div class="wk-list" data-kind="statics"><p class="wk-empty">Loading…</p></div>
   </section>
   </div>
@@ -316,26 +324,42 @@ setInterval(load, 30 * 60 * 1000);
   const thumb = (id, w) => `https://drive.google.com/thumbnail?id=${encodeURIComponent(id)}&sz=w${w}`;
   const view = id => `https://drive.google.com/file/d/${encodeURIComponent(id)}/view`;
 
+  // Meta prospecting results per creative, from /creatives-perf.json
+  const PERF = {d:null};
+  const inr = n => '₹' + Math.round(n).toLocaleString('en-IN');
+  const perf = (wid, name) => {
+    if (!PERF.d) return '';
+    const r = PERF.d.creatives[wid + '|' + name];
+    if (!r) return '<div class="perf-none">Not live on Meta prospecting yet</div>';
+    const b = PERF.d.benchmark, avg = b && b.qqg ? b.spend / b.qqg : null;
+    const cpq = r.qqg ? r.spend / r.qqg : null;
+    // Same bands as the Prospecting tab: ≤0.9× Meta avg is efficient, ≥1.2× (or no QQ-G after ₹10k) is expensive
+    const cls = !avg ? '' : cpq == null ? (r.spend >= 10000 ? 'bad' : '') : cpq <= 0.9 * avg ? 'good' : cpq >= 1.2 * avg ? 'bad' : '';
+    return `<div class="perf" title="Meta prospecting, ${esc(r.first)} to ${esc(PERF.d.as_of)}">
+      <div>Cost<b>${inr(r.spend)}</b></div><div>QQ-G<b>${r.qqg}</b></div>
+      <div class="${cls}">CPQQG<b>${cpq == null ? '–' : inr(cpq)}</b></div></div>`;
+  };
+  const fmtDay = iso => new Date(iso + 'T00:00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short'});
+
   const KINDS = {
     reels: {
       field: 'videos', unit: 'reel',
-      card: v => `<article>
+      card: (v, wid) => `<article>
         <div class="frame"><span class="lang">${esc(v.lang)}</span>
           <button class="play" data-id="${esc(v.id)}" aria-label="Play ${esc(v.name)}"
             style="background-image:url('${thumb(v.id,500)}')"></button></div>
-        <div class="vcap"><h3>${esc(v.name)}</h3>
-</div></article>`,
+        <div class="vcap"><h3>${esc(v.name)}</h3>${perf(wid, v.name)}</div></article>`,
       grid: 'vgrid'
     },
     statics: {
       field: 'statics', unit: 'static',
-      card: v => `<article>
+      card: (v, wid) => `<article>
         <a class="sframe" href="${view(v.files[0])}" target="_blank" rel="noopener" aria-label="Open ${esc(v.name)} in Drive">
           <span class="lang">${esc(v.lang)}</span><img loading="lazy" alt="${esc(v.name)}" src="${thumb(v.files[0],700)}"></a>
         ${v.files.length > 1 ? `<div class="sizes" role="group" aria-label="Sizes">${v.files.map((f,i) =>
           `<button data-id="${esc(f)}" aria-pressed="${i===0}" aria-label="Size ${i+1}" style="background-image:url('${thumb(f,160)}')"></button>`).join('')}</div>` : ''}
         <div class="vcap"><h3>${esc(v.name)}</h3>
-          <div class="m">${v.files.length} size${v.files.length===1?'':'s'}</div></div></article>`,
+          <div class="m">${v.files.length} size${v.files.length===1?'':'s'}</div>${perf(wid, v.name)}</div></article>`,
       grid: 'sgrid'
     }
   };
@@ -355,12 +379,15 @@ setInterval(load, 30 * 60 * 1000);
     const lEl = document.querySelector(`.wk-list[data-kind="${kind}"]`);
     K.draw = () => {
       if (!DATA.weeks) return;
+      const nEl = document.querySelector(`.perf-note[data-kind="${kind}"]`), b = PERF.d && PERF.d.benchmark;
+      nEl.textContent = PERF.d ? `Cost, QQ-G and CPQQG are Meta prospecting results from each creative's first live day to ${fmtDay(PERF.d.as_of)} (all its ads added together).` +
+        (b && b.qqg ? ` Meta prospecting CPQQG over the same period: ${inr(b.spend / b.qqg)}. Green = 10%+ cheaper, red = 20%+ dearer.` : '') : '';
       fEl.innerHTML = '<span>Language</span>' + ['All','English','Vernacular'].map(l =>
         `<button class="chip" data-lang="${l}" aria-pressed="${st.lang===l}">${l}</button>`).join('');
       lEl.innerHTML = DATA.weeks.map((w, i) => {
         const items = (w[K.field] || []).filter(v => st.lang === 'All' || group(v.lang) === st.lang);
         const isOpen = st.open[w.id] ?? (i === 0);
-        const body = items.length ? `<div class="${K.grid}">${items.map(K.card).join('')}</div>`
+        const body = items.length ? `<div class="${K.grid}">${items.map(v => K.card(v, w.id)).join('')}</div>`
           : `<p class="wk-empty">No ${st.lang === 'All' ? '' : st.lang + ' '}${K.unit}s this week.</p>`;
         return `<details class="week" data-week="${esc(w.id)}" ${isOpen ? 'open' : ''}>
           <summary><b>${esc(w.title)}</b><span>${esc(w.range)}</span><div class="langs">${breakdown(items, st.lang)}</div></summary>
@@ -395,6 +422,9 @@ setInterval(load, 30 * 60 * 1000);
   };
   window.addEventListener('hashchange', showView);
   showView();
+
+  fetch('/creatives-perf.json?t=' + Date.now(), {cache:'no-store'})
+    .then(r => r.ok ? r.json() : null).then(d => { PERF.d = d; Object.values(KINDS).forEach(K => K.draw()); }).catch(() => {});
 
   fetch('/creatives-weekly.json?t=' + Date.now(), {cache:'no-store'})
     .then(r => { if (!r.ok) throw 0; return r.json(); })

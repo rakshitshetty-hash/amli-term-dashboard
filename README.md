@@ -30,6 +30,16 @@ python3 scripts/prospecting.py --report <GA4 consolidated .xlsb> --out public/pr
 
 Then commit and push. The tab covers Meta and Google rows with Theme1 = Prospecting and shows CPL (Spend ÷ Leads), QL% (QL ÷ Leads) and CPQQG (Spend ÷ QQ-G), MTD against the same days last month. Creative attributes (format, partner, language, creator type, launch date) are read from the Meta ad naming convention. The "What to do" list is worked out on the page: line items against their channel's CPQQG (Efficient ≤ 0.9×, Expensive ≥ 1.2×), Meta ads with ₹1L+ spend in the last 14 days against the Meta CPQQG (Scale ≤ 0.8×, Pause ≥ 1.5× or no QQ-G).
 
+## Creative results on Reels and Statics
+
+From the same GA4 consolidated report, also run:
+
+```
+python3 scripts/creative_perf.py --report <GA4 consolidated .xlsb>
+```
+
+It writes `public/creatives-perf.json`: Meta prospecting Cost, QQ-G and CPQQG for each Reels/Statics tracker row, from the creative's first live day to the report date, all its ads (including "-Copy" duplicates) added together. Rows are matched to ad names by name, or by the creator's first name plus language (e.g. "Sayan Debnath" → `TPM_Term_Video_Sayan_…_Bengali_…`); ads launched more than 7 days before the row was logged are ignored. It prints the rows it couldn't match. If a row is live under a different ad name, add it to `config/creative_ad_map.json` as `{"<tracker name>": ["<part of the ad name>"]}` and run again. Cards colour CPQQG against the Meta prospecting CPQQG over the same period (green ≤ 0.9×, red ≥ 1.2× or no QQ-G after ₹10k).
+
 ## Call centre tab update
 
 Export the "Call Centre report" Google Sheet as `.xlsx` (File → Download → Microsoft Excel), then run:

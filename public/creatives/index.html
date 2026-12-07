@@ -495,7 +495,7 @@ setInterval(load, 30 * 60 * 1000);
       `<button class="chip" data-sort="${k}" aria-pressed="${st.sort===k}">${l}</button>`).join('');
     const ws = weeks.filter(w => w.feedback);
     lEl.innerHTML = ws.map((w, idx) => {
-      const f = w.feedback, s = f.summary;
+      const f = w.feedback;
       let items = f.items.filter(i => st.lang === 'All' || group(i.lang) === st.lang);
       items = items.slice().sort((a,b) => st.sort === 'high' ? b.total - a.total : a.total - b.total);
       const avg = items.length ? Math.round(items.reduce((a,i) => a + i.total, 0) / items.length) : 0;
@@ -505,13 +505,6 @@ setInterval(load, 30 * 60 * 1000);
         <summary><b>${esc(w.title)}</b><span>${items.length} statics scored · average ${avg}</span>
           <div class="langs">${['Strong','Fix before scaling','Needs rework'].filter(k => counts[k]).map(k => `<span class="${k==='Strong'?'tot':''}">${k} ${counts[k]}</span>`).join('')}</div></summary>
         <div class="wk-body">
-          <div class="fb-sum">
-            <div class="fb-avg"><b>${avg}</b><span>average score${st.lang==='All'?'':' · '+st.lang}</span></div>
-            <div><p class="fb-head">${esc(s.headline)}</p>
-              <ul class="fb-issues">${s.issues.map(x => `<li><b>${esc(x.t)}</b>${esc(x.d)}</li>`).join('')}</ul>
-              <div class="fb-meta">${s.clusters.map(([c,n]) => `<span>${esc(c)} ×${n}</span>`).join('')}</div>
-              <ol class="fb-next">${s.next.map(x => `<li>${esc(x)}</li>`).join('')}</ol></div>
-          </div>
           <div class="fb-rows">${items.map(row).join('') || '<p class="wk-empty">No statics match this filter.</p>'}</div>
         </div></details>`;
     }).join('') || '<p class="wk-empty">No feedback added yet.</p>';

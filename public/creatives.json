@@ -132,15 +132,15 @@
    "year": 2026,
    "month": 12,
    "counts": {
-    "staticBranded": 21,
-    "staticNonBranded": 29,
-    "videoAnnual": 0,
+    "staticBranded": 25,
+    "staticNonBranded": 37,
+    "videoAnnual": 1,
     "videoNonAnnual": 1,
     "videoNano": 14,
     "videoBranded": 11
    }
   }
  ],
- "generatedAt": "2026-12-07T00:32:26.577Z",
+ "generatedAt": "2026-12-07T12:35:36.450Z",
  "syncDate": "2026-12-07"
 }

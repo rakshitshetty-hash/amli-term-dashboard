@@ -195,7 +195,7 @@
     </div>
   </header>
   <section class="wk-sec">
-    <p class="wk-sub">Reels logged in the Term – Brand tracker each week, with the vertical (9:16) video from Drive. Click a week to expand or collapse it. Videos play for anyone signed in to a Google account that can open the Drive file.</p>
+    <p class="wk-sub">Reels logged in the Term – Brand tracker each week, with the vertical (9:16) video from Drive. Click a week to expand or collapse it, and click a video to play it. Videos play for anyone signed in to a Google account that can open the Drive file.</p>
     <div class="wk-filters" data-kind="reels"></div>
     <div class="wk-list" data-kind="reels"><p class="wk-empty">Loading…</p></div>
   </section>
@@ -312,9 +312,6 @@ setInterval(load, 30 * 60 * 1000);
 {
   const DATA = {weeks:null};
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const when = iso => { const d = new Date(iso);
-    return d.toLocaleDateString('en-IN',{day:'numeric',month:'short',timeZone:'Asia/Kolkata'}) + ', ' +
-           d.toLocaleTimeString('en-IN',{hour:'numeric',minute:'2-digit',timeZone:'Asia/Kolkata'}); };
   const group = l => l === 'English' ? 'English' : 'Vernacular';
   const thumb = (id, w) => `https://drive.google.com/thumbnail?id=${encodeURIComponent(id)}&sz=w${w}`;
   const view = id => `https://drive.google.com/file/d/${encodeURIComponent(id)}/view`;
@@ -327,9 +324,7 @@ setInterval(load, 30 * 60 * 1000);
           <button class="play" data-id="${esc(v.id)}" aria-label="Play ${esc(v.name)}"
             style="background-image:url('${thumb(v.id,500)}')"></button></div>
         <div class="vcap"><h3>${esc(v.name)}</h3>
-          <div class="m">${esc(v.owner)} · uploaded ${esc(when(v.at))}</div>
-          <div class="m">${esc(v.file)}</div>
-          <a href="${view(v.id)}" target="_blank" rel="noopener">Open in Drive ↗</a></div></article>`,
+</div></article>`,
       grid: 'vgrid'
     },
     statics: {
@@ -340,8 +335,7 @@ setInterval(load, 30 * 60 * 1000);
         ${v.files.length > 1 ? `<div class="sizes" role="group" aria-label="Sizes">${v.files.map((f,i) =>
           `<button data-id="${esc(f)}" aria-pressed="${i===0}" aria-label="Size ${i+1}" style="background-image:url('${thumb(f,160)}')"></button>`).join('')}</div>` : ''}
         <div class="vcap"><h3>${esc(v.name)}</h3>
-          <div class="m">${esc(v.owner)} · uploaded ${esc(when(v.at))} · ${v.files.length} size${v.files.length===1?'':'s'}</div>
-          <div class="m">${esc(v.arn || '')}</div></div></article>`,
+          <div class="m">${v.files.length} size${v.files.length===1?'':'s'}</div></div></article>`,
       grid: 'sgrid'
     }
   };

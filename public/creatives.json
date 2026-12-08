@@ -134,13 +134,13 @@
    "counts": {
     "staticBranded": 25,
     "staticNonBranded": 37,
-    "videoAnnual": 1,
+    "videoAnnual": 2,
     "videoNonAnnual": 1,
-    "videoNano": 14,
+    "videoNano": 18,
     "videoBranded": 11
    }
   }
  ],
- "generatedAt": "2026-12-07T12:35:36.450Z",
- "syncDate": "2026-12-07"
+ "generatedAt": "2026-12-08T00:32:29.589Z",
+ "syncDate": "2026-12-08"
 }

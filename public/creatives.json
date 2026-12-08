@@ -133,14 +133,14 @@
    "month": 12,
    "counts": {
     "staticBranded": 25,
-    "staticNonBranded": 37,
+    "staticNonBranded": 61,
     "videoAnnual": 2,
     "videoNonAnnual": 1,
-    "videoNano": 18,
-    "videoBranded": 11
+    "videoNano": 20,
+    "videoBranded": 12
    }
   }
  ],
- "generatedAt": "2026-12-08T00:32:29.589Z",
+ "generatedAt": "2026-12-08T12:35:34.009Z",
  "syncDate": "2026-12-08"
 }

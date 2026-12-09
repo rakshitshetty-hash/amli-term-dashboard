@@ -1,11 +1,28 @@
 {
- "updatedAt": "2026-12-03T13:35:00Z",
+ "updatedAt": "2026-12-09T13:45:00Z",
  "note": "Add each new week at the TOP of weeks[]. Only tracker rows (Term - Brand tab). videos[]: one vertical 9:16 file per row. statics[]: all image files in the row's folder. lang 'English' = English, everything else = Vernacular.",
  "weeks": [
   {
+   "id": "2026-12-w2",
+   "title": "Week 2 · December",
+   "range": "Tracker rows added 4–9 Dec",
+   "videos": [
+    {
+     "name": "Sameer_family",
+     "lang": "English",
+     "owner": "Inhouse",
+     "arn": "TPM/AMLI/INFLUENCER/SAMEER/01",
+     "id": "1lKKwxJXHS2RJDHiiaYUgBMc1izyMCxqq",
+     "file": "Sameer_AMLI_9X16.mp4",
+     "at": "2026-12-08T09:51:38Z"
+    }
+   ],
+   "statics": []
+  },
+  {
    "id": "2026-12-w1",
    "title": "Week 1 · December",
-   "range": "Tracker rows marked December'26",
+   "range": "Tracker rows marked December'26, up to 3 Dec",
    "videos": [
     {
      "name": "Vaartha Pennu",

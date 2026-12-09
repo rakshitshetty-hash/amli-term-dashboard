@@ -1,9 +1,9 @@
 {
- "as_of": "2026-12-07",
- "source": "AMLI_GA4_Term_Consolidated_Report_8th_Dec_2026.xlsb",
+ "as_of": "2026-12-08",
+ "source": "AMLI_GA4_Term_Consolidated_Report_9th_Dec_2026.xlsb",
  "creatives": {
   "2026-12-w1|Sayan Debnath": {
-   "spend": 12865,
+   "spend": 20158,
    "leads": 0,
    "ql": 0,
    "qqg": 0,
@@ -25,7 +25,7 @@
    "first": "2026-12-04"
   },
   "2026-12-w1|RJ Gayatri": {
-   "spend": 1670,
+   "spend": 4329,
    "leads": 0,
    "ql": 0,
    "qqg": 0,
@@ -35,9 +35,9 @@
    "first": "2026-12-07"
   },
   "2026-12-w1|Maneesha Techy": {
-   "spend": 974,
-   "leads": 1,
-   "ql": 1,
+   "spend": 3249,
+   "leads": 3,
+   "ql": 3,
    "qqg": 0,
    "ads": [
     "TPM_Term_Video_ManeeshaTechy_NonAI_Telugu_InfluencerUGC_P2C_2cr892_Men_31to45_TermInsurance_3in1_07122026"
@@ -45,7 +45,7 @@
    "first": "2026-12-07"
   },
   "2026-12-w1|Capzo": {
-   "spend": 715,
+   "spend": 1389,
    "leads": 0,
    "ql": 0,
    "qqg": 0,
@@ -55,9 +55,9 @@
    "first": "2026-12-07"
   },
   "2026-12-w1|Food Talks Tamil": {
-   "spend": 2044,
-   "leads": 5,
-   "ql": 3,
+   "spend": 3200,
+   "leads": 7,
+   "ql": 4,
    "qqg": 0,
    "ads": [
     "TPM_Term_Video_Food TalksTamil_AI_Tamil_AIOthers_Skit_2cr892_Men_Above60__3in1_07122026"
@@ -74,10 +74,20 @@
    ],
    "first": "2026-12-04"
   },
+  "2026-12-w1|English_stairs_2": {
+   "spend": 49,
+   "leads": 0,
+   "ql": 0,
+   "qqg": 0,
+   "ads": [
+    "Vitraai_Term_Static_English_stairs_2_AI_English_AIOthers_Vector_2cr892_Men_NA__light_08122026"
+   ],
+   "first": "2026-12-08"
+  },
   "2026-12-w1|Telugu_calendar": {
-   "spend": 52083,
-   "leads": 58,
-   "ql": 39,
+   "spend": 55111,
+   "leads": 66,
+   "ql": 43,
    "qqg": 4,
    "ads": [
     "Vitraai_Term_Static_Telugu_calendar_AI_Telugu_AIOthers_Vector_2cr892_Men_NA__DarkBlue_04122026"
@@ -85,10 +95,10 @@
    "first": "2026-12-04"
   },
   "2026-12-w1|Tamil_calendar_2": {
-   "spend": 2168,
-   "leads": 5,
-   "ql": 4,
-   "qqg": 0,
+   "spend": 4560,
+   "leads": 10,
+   "ql": 8,
+   "qqg": 1,
    "ads": [
     "Vitraai_Term_Static_Tamil_calendar_2_AI_Tamil_AIOthers_Vector_2cr892_Men_NA__light_07122026"
    ],
@@ -105,9 +115,9 @@
    "first": "2026-12-03"
   },
   "2026-12-w1|Marathi_calendar_3": {
-   "spend": 4049,
-   "leads": 16,
-   "ql": 11,
+   "spend": 4845,
+   "leads": 19,
+   "ql": 14,
    "qqg": 1,
    "ads": [
     "Vitraai_Term_Static_Marathi_calendar_3_AI_Marathi_AIOthers_Vector_2cr892_Men_NA_TermInsurance_light_07122026",
@@ -128,10 +138,10 @@
    "first": "2026-11-30"
   },
   "2026-12-w1|Hindi_calendar": {
-   "spend": 93303,
-   "leads": 198,
-   "ql": 127,
-   "qqg": 17,
+   "spend": 129645,
+   "leads": 316,
+   "ql": 213,
+   "qqg": 30,
    "ads": [
     "Vitraai_Term_Static_Hindi_calendar_AI_Hindi_AIOthers_Vector_2cr892_Men_NA_TermInsurance_Blue_04122026",
     "Vitraai_Term_Static_Hindi_calendar_AI_Hindi_AIOthers_Vector_2cr892_Men_NA_TermInsurance_Blue_04122026-Copy"
@@ -149,24 +159,35 @@
    ],
    "first": "2026-12-02"
   },
+  "2026-12-w1|Bengali_calendar": {
+   "spend": 466,
+   "leads": 2,
+   "ql": 2,
+   "qqg": 0,
+   "ads": [
+    "Vitraai_Term_Static_Bengali_calendar_AI_Bengali_AIOthers_Vector_2cr892_Men_NA_TermInsurance_DarkBlue_08122026"
+   ],
+   "first": "2026-12-08"
+  },
   "2026-12-w1|Bengali_family": {
-   "spend": 3445,
+   "spend": 4604,
    "leads": 6,
    "ql": 4,
    "qqg": 0,
    "ads": [
-    "Vitraai_Term_Static_Bengali_family_AI_Bengali_AIOthers_Human_2Cr902_Men_NA_TermInsurance_Cream_02122026"
+    "Vitraai_Term_Static_Bengali_family_AI_Bengali_AIOthers_Human_2Cr902_Men_NA_TermInsurance_Cream_02122026",
+    "Vitraai_Term_Static_Bengali_family_AI_Bengali_AIOthers_Vector_2cr892_Men_NA_TermInsurance_light_08122026"
    ],
    "first": "2026-12-02"
   }
  },
  "unmatched": [
+  "2026-12-w2|Sameer_family",
   "2026-12-w1|Vaartha Pennu",
   "2026-12-w1|Digilonatv",
   "2026-12-w1|Ajju",
   "2026-12-w1|Be Practical Karthik",
   "2026-12-w1|SaiKrishna",
-  "2026-12-w1|English_stairs_2",
   "2026-12-w1|English_pricing_3",
   "2026-12-w1|English_bus_4",
   "2026-12-w1|English_domino_5",
@@ -176,14 +197,13 @@
   "2026-12-w1|Malayalam_calendar_2",
   "2026-12-w1|Kannada_calendar_1",
   "2026-12-w1|Kannada_2",
-  "2026-12-w1|Kannada_bus",
-  "2026-12-w1|Bengali_calendar"
+  "2026-12-w1|Kannada_bus"
  ],
  "benchmark": {
-  "spend": 12112280,
-  "leads": 27276,
-  "ql": 17768,
-  "qqg": 2422,
+  "spend": 13169441,
+  "leads": 30257,
+  "ql": 19663,
+  "qqg": 2687,
   "from": "2026-11-30"
  }
 }

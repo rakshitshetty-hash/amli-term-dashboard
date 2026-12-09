@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T13:45:00Z",
+ "updatedAt": "2026-12-09T13:50:00Z",
  "note": "Add each new week at the TOP of weeks[]. Only tracker rows (Term - Brand tab). videos[]: one vertical 9:16 file per row. statics[]: all image files in the row's folder. lang 'English' = English, everything else = Vernacular.",
  "weeks": [
   {
@@ -7,6 +7,15 @@
    "title": "Week 2 · December",
    "range": "Tracker rows added 4–9 Dec",
    "videos": [
+    {
+     "name": "Sameer_family · New Hook",
+     "lang": "English",
+     "owner": "Inhouse",
+     "arn": "TPM/AMLI/INFLUENCER/SAMEER/01",
+     "id": "1-DFeNt_b5gxQ75Od8u5n4OOGipxVXILi",
+     "file": "9X16_New_Hook_Sameer.mp4",
+     "at": "2026-12-09T11:41:36Z"
+    },
     {
      "name": "Sameer_family",
      "lang": "English",

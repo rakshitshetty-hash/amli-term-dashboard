@@ -24,7 +24,9 @@ ap.add_argument('--map', default='config/creative_ad_map.json')
 ap.add_argument('--out', default='public/creatives-perf.json')
 a = ap.parse_args()
 
-df = pd.read_excel(a.report, sheet_name='OTP GA4 Report', engine='pyxlsb')
+df = pd.read_excel(a.report, sheet_name='OTP GA4 Report', engine='pyxlsb' if a.report.lower().endswith('.xlsb') else 'calamine')
+if not a.report.lower().endswith('.xlsb'):  # .xlsx: dates arrive as datetimes; convert to Excel serials like .xlsb
+    df['Date'] = (pd.to_datetime(df['Date'], errors='coerce') - pd.Timestamp('1899-12-30')).dt.days
 m = df[(df.Channel == 'Meta') & (df.Theme1 == 'Prospecting')].copy()
 m['dt'] = pd.to_datetime(pd.to_numeric(m.Date, errors='coerce'), unit='D', origin='1899-12-30')
 m = m[m.dt.notna() & m['Ad Name'].notna()]

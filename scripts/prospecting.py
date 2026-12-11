@@ -14,7 +14,9 @@ ap.add_argument('--report', required=True)
 ap.add_argument('--out', default='public/prospecting.json')
 a = ap.parse_args()
 
-df = pd.read_excel(a.report, sheet_name='OTP GA4 Report', engine='pyxlsb')
+df = pd.read_excel(a.report, sheet_name='OTP GA4 Report', engine='pyxlsb' if a.report.lower().endswith('.xlsb') else 'calamine')
+if not a.report.lower().endswith('.xlsb'):  # .xlsx: dates arrive as datetimes; convert to Excel serials like .xlsb
+    df['Date'] = (pd.to_datetime(df['Date'], errors='coerce') - pd.Timestamp('1899-12-30')).dt.days
 p = df[df.Channel.isin(['Meta', 'Google']) & (df.Theme1 == 'Prospecting')].copy()
 p['dt'] = pd.to_datetime(pd.to_numeric(p.Date, errors='coerce'), unit='D', origin='1899-12-30')
 p = p[p.dt.notna()]

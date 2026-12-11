@@ -37,6 +37,7 @@ const SYNC_HOURS = [6, 18];   // 6 am and 6 pm, in the project's time zone (set 
 
 /** Scheduled entry point: counts first, then Reels / Statics. */
 function syncToGitHub() {
+  ScriptApp.requireAllScopes(ScriptApp.AuthMode.FULL);   // asks again if Drive access wasn't ticked
   syncCounts_();
   syncWeekly();
 }
@@ -301,6 +302,7 @@ function driveFiles_(id) {
 
 /** Manual check: lists what the script can see in one row's Drive folder. */
 function testDrive() {
+  ScriptApp.requireAllScopes(ScriptApp.AuthMode.FULL);
   const files = driveFiles_('1fwcWRfq_Ca9ZKQ1mp1snIdhCmPLi1ngq');
   Logger.log(files.length + ' files: ' + files.map(function (f) { return f.getName(); }).join(', '));
 }

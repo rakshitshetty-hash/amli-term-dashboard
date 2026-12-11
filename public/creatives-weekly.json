@@ -1,6 +1,6 @@
 {
  "updatedAt": "2026-12-11T13:30:00Z",
- "note": "Add each new week at the TOP of weeks[]. Only tracker rows (Term - Brand tab). videos[]: one vertical 9:16 file per row. statics[]: all image files in the row's folder. lang 'English' = English, everything else = Vernacular.",
+ "note": "Add each new week at the TOP of weeks[]. Only tracker rows (Term - Brand tab). videos[]: one vertical 9:16 file per row. statics[]: all image files in the row's folder. lang 'English' = English, everything else = Vernacular. New rows are added automatically by apps-script/creatives/Code.gs (syncWeekly) at 6 am and 6 pm IST; 'synced' lists the tracker rows already added.",
  "weeks": [
   {
    "id": "2026-12-w2",
@@ -683,7 +683,8 @@
       "thumb": "1LYyreNxuENXhYl1i4CDwPTtXWlo2E2ST"
      }
     ]
-   }
+   },
+   "from": "2026-12-04"
   },
   {
    "id": "2026-12-w1",
@@ -2367,5 +2368,6 @@
     "note": "Calibrated 7 Dec on 10 statics under ₹4k CPQQG and 67 statics that spent ₹3L+ since Jul. Weights: Hero number 30, Visual role 20, Hook 20, Face 15, Readability & safe zones 10, Brand system 5."
    }
   }
- ]
+ ],
+ "syncedThroughRow": 920
 }

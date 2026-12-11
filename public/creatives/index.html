@@ -30,6 +30,7 @@
   .tile .v{font-size:36px;font-weight:650;line-height:1.1;margin-top:4px;font-variant-numeric:tabular-nums}
   .tile.static{border-top:4px solid var(--brand)} .tile.video{border-top:4px solid var(--video)}
   .tile.total{border-top:4px solid var(--ink)}
+  .nofile{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;font-size:13px;color:var(--muted);background:#f1efe9}
   .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:28px}
   .panel{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:18px}
   .panel h2{font-size:15px;margin:0 0 14px;display:flex;justify-content:space-between}
@@ -364,14 +365,16 @@ setInterval(load, 30 * 60 * 1000);
       field: 'videos', unit: 'reel',
       card: (v, wid) => `<article>
         <div class="frame"><span class="lang">${esc(v.lang)}</span>
-          <button class="play" data-id="${esc(v.id)}" aria-label="Play ${esc(v.name)}"
-            style="background-image:url('${thumb(v.id,500)}')"></button></div>
+          ${v.id ? `<button class="play" data-id="${esc(v.id)}" aria-label="Play ${esc(v.name)}"
+            style="background-image:url('${thumb(v.id,500)}')"></button>` : '<div class="nofile">No file in Drive yet</div>'}</div>
         <div class="vcap"><h3>${esc(v.name)}</h3>${perf(wid, v.name)}</div></article>`,
       grid: 'vgrid'
     },
     statics: {
       field: 'statics', unit: 'static',
-      card: (v, wid) => `<article>
+      card: (v, wid) => !(v.files && v.files.length) ? `<article>
+        <div class="sframe"><span class="lang">${esc(v.lang)}</span><div class="nofile">No file in Drive yet</div></div>
+        <div class="vcap"><h3>${esc(v.name)}</h3>${perf(wid, v.name)}</div></article>` : `<article>
         <a class="sframe" href="${view(v.files[0])}" target="_blank" rel="noopener" aria-label="Open ${esc(v.name)} in Drive">
           <span class="lang">${esc(v.lang)}</span><img loading="lazy" alt="${esc(v.name)}" src="${thumb(v.files[0],700)}"></a>
         ${v.files.length > 1 ? `<div class="sizes" role="group" aria-label="Sizes">${v.files.map((f,i) =>

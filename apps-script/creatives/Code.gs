@@ -6,6 +6,10 @@
  *
  * Setup: add GITHUB_TOKEN in Project Settings > Script properties, run syncToGitHub once,
  * then run setupSchedule once (syncs daily at 6 am and 6 pm IST). The dashboard reads public/creatives.json.
+ *
+ * The same run also adds new "Term - Brand" rows to the Reels / Statics tabs (public/creatives-weekly.json):
+ * each new row's Drive folder is opened, the 9:16 file is used for videos and every image for statics.
+ * Feedback scores and Cost / CPQQG are not touched here.
  */
 
 const SHEET_ID = '1-CN2Aits9NzmOOY032SRjVQX_qfm62a2_L8KlA9bzVo';
@@ -31,8 +35,14 @@ const GH_PATH = 'public/creatives.json';
 const GH_BRANCH = 'main';
 const SYNC_HOURS = [6, 18];   // 6 am and 6 pm, in the project's time zone (set it to Asia/Kolkata)
 
-/** Reads the sheet and pushes counts to GitHub when they change (and once a day). */
+/** Scheduled entry point: counts first, then Reels / Statics. */
 function syncToGitHub() {
+  syncCounts_();
+  syncWeekly();
+}
+
+/** Reads the sheet and pushes counts to GitHub when they change (and once a day). */
+function syncCounts_() {
   const token = PropertiesService.getScriptProperties().getProperty('GITHUB_TOKEN');
   if (!token) throw new Error('Add GITHUB_TOKEN under Project Settings > Script properties');
   const data = buildData_();
@@ -152,4 +162,175 @@ function findTab_(ss) {
   const match = ss.getSheets().filter(function (s) { return norm_(s.getName()) === target; })[0];
   if (!match) throw new Error('Tab not found: ' + TAB_NAME);
   return match;
+}
+
+
+// =====================================================================================
+// Reels / Statics: add new "Term - Brand" rows to public/creatives-weekly.json
+// =====================================================================================
+const BRAND_TAB = 'Term - Brand';
+const WEEKLY_PATH = 'public/creatives-weekly.json';
+const BCOL = { owner: 0, type: 2, name: 3, arn: 5, lang: 7, link: 20 };   // A, C, D, F, H, U
+
+function syncWeekly() {
+  const token = PropertiesService.getScriptProperties().getProperty('GITHUB_TOKEN');
+  if (!token) throw new Error('Add GITHUB_TOKEN under Project Settings > Script properties');
+  const gh = ghGet_(WEEKLY_PATH, token);
+  const d = gh.json;
+  const sheet = findTabNamed_(SpreadsheetApp.openById(SHEET_ID), BRAND_TAB);
+  const last = sheet.getLastRow();
+  const rows = last >= FIRST_DATA_ROW ? sheet.getRange(FIRST_DATA_ROW, 1, last - FIRST_DATA_ROW + 1, 21).getDisplayValues() : [];
+
+  // First run: everything up to syncedThroughRow is already on the dashboard
+  let synced = d.synced;
+  if (!synced) {
+    synced = [];
+    rows.forEach(function (r, i) {
+      if (FIRST_DATA_ROW + i <= (d.syncedThroughRow || 0) && isRow_(r)) synced.push(rowKey_(r));
+    });
+  }
+  const seen = {}; synced.forEach(function (k) { seen[k] = 1; });
+
+  const now = new Date();
+  const today = Utilities.formatDate(now, 'Asia/Kolkata', 'yyyy-MM-dd');
+  const wk = weekOf_(today);
+  let week = d.weeks.filter(function (w) { return w.id === wk.id; })[0];
+  let changed = false;
+
+  rows.forEach(function (r, i) {
+    if (!isRow_(r)) return;
+    const key = rowKey_(r);
+    if (seen[key]) return;
+    if (!week) {
+      week = { id: wk.id, title: wk.title, from: today, range: '', videos: [], statics: [] };
+      d.weeks.unshift(week);
+    }
+    const isVideo = norm_(r[BCOL.type]) === 'video';
+    const item = buildItem_(r, FIRST_DATA_ROW + i, isVideo);
+    (isVideo ? week.videos : week.statics).unshift(item);
+    seen[key] = 1; synced.push(key); changed = true;
+  });
+
+  // Retry rows that had no file in Drive yet
+  d.weeks.forEach(function (w) {
+    (w.videos || []).concat(w.statics || []).forEach(function (it) {
+      const empty = it.files ? !it.files.length : !it.id;
+      if (it.src && empty) {
+        const f = driveFiles_(it.src);
+        if (it.files) { it.files = images_(f).map(function (x) { return x.getId(); }); if (it.files.length) changed = true; }
+        else { const v = pickVertical_(f); if (v) { it.id = v.getId(); it.file = v.getName(); it.at = v.getDateCreated().toISOString(); changed = true; } }
+      }
+    });
+  });
+
+  if (week && changed) {
+    if (!week.from) week.from = today;
+    week.range = 'Tracker rows added ' + dayRange_(week.from, today);
+  }
+  if (!changed && d.synced) { Logger.log('Reels / Statics: nothing new'); return; }
+  d.synced = synced;
+  delete d.syncedThroughRow;
+  d.updatedAt = now.toISOString();
+  ghPut_(WEEKLY_PATH, d, gh.sha, 'Reels / Statics: add new tracker rows', token);
+  Logger.log('Reels / Statics updated');
+}
+
+function isRow_(r) { return String(r[BCOL.type]).trim() !== '' || String(r[BCOL.name]).trim() !== ''; }
+
+function linkId_(s) { const m = String(s || '').match(/[-\w]{25,}/); return m ? m[0] : ''; }
+
+function rowKey_(r) {
+  return (linkId_(r[BCOL.link]) || 'nolink') + '|' + norm_(r[BCOL.type]) + '|' + norm_(r[BCOL.name]) + '|' + norm_(r[BCOL.lang]);
+}
+
+function buildItem_(r, rowNum, isVideo) {
+  const name = String(r[BCOL.name]).trim() || ((String(r[BCOL.lang]).trim() || 'Untitled') + ' ' + (isVideo ? 'video' : 'static') + ' (no name, row ' + rowNum + ')');
+  const src = linkId_(r[BCOL.link]);
+  const files = src ? driveFiles_(src) : [];
+  const base = { name: name, lang: String(r[BCOL.lang]).trim() || 'Unknown', owner: String(r[BCOL.owner]).trim(),
+                 arn: String(r[BCOL.arn]).trim(), src: src };
+  if (isVideo) {
+    const v = pickVertical_(files);
+    base.id = v ? v.getId() : '';
+    base.file = v ? v.getName() : '';
+    base.at = (v ? v.getDateCreated() : new Date()).toISOString();
+  } else {
+    const imgs = images_(files);
+    base.at = (imgs[0] ? imgs[0].getDateCreated() : new Date()).toISOString();
+    base.files = imgs.map(function (x) { return x.getId(); });
+  }
+  return base;
+}
+
+/** Files in a Drive folder (and its subfolders), or the file itself if the link is a file. */
+function driveFiles_(id) {
+  try { return collect_(DriveApp.getFolderById(id), ''); } catch (e) {}
+  try { const f = DriveApp.getFileById(id); f.getName(); f.path_ = ''; return [f]; } catch (e) {}
+  return [];
+}
+
+function collect_(folder, path) {
+  const out = [];
+  const fs = folder.getFiles();
+  while (fs.hasNext()) { const f = fs.next(); f.path_ = path; out.push(f); }
+  const sub = folder.getFolders();
+  while (sub.hasNext()) { const s = sub.next(); collect_(s, path + '/' + s.getName()).forEach(function (f) { out.push(f); }); }
+  return out;
+}
+
+const VERTICAL = /(^|[^0-9])0?9\s*[x\-*×_ ]\s*16([^0-9]|$)/i;
+
+function pickVertical_(files) {
+  const media = files.filter(function (f) { const m = f.getMimeType(); return m.indexOf('video/') === 0 || m === 'image/gif'; });
+  const pool = media.length ? media : files;
+  return pool.filter(function (f) { return VERTICAL.test(f.getName()) || VERTICAL.test(f.path_ || ''); })[0] || pool[0] || null;
+}
+
+function images_(files) {
+  return files.filter(function (f) { return f.getMimeType().indexOf('image/') === 0; })
+    .sort(function (a, b) { return a.getName() < b.getName() ? -1 : 1; });
+}
+
+// Week N of the month, weeks starting Monday (week 1 = the week holding the 1st)
+function weekOf_(iso) {
+  const p = iso.split('-').map(Number);
+  const first = new Date(Date.UTC(p[0], p[1] - 1, 1));
+  const offset = (first.getUTCDay() + 6) % 7;
+  const n = Math.ceil((p[2] + offset) / 7);
+  return { id: p[0] + '-' + String(p[1]).padStart(2, '0') + '-w' + n, title: 'Week ' + n + ' · ' + MONTH_NAMES[p[1] - 1] };
+}
+
+function dayRange_(a, b) {
+  const short = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const A = a.split('-').map(Number), B = b.split('-').map(Number);
+  if (a === b) return B[2] + ' ' + short[B[1] - 1];
+  if (A[1] === B[1]) return A[2] + '–' + B[2] + ' ' + short[B[1] - 1];
+  return A[2] + ' ' + short[A[1] - 1] + ' – ' + B[2] + ' ' + short[B[1] - 1];
+}
+
+function findTabNamed_(ss, name) {
+  const target = norm_(name);
+  const match = ss.getSheets().filter(function (s) { return norm_(s.getName()) === target; })[0];
+  if (!match) throw new Error('Tab not found: ' + name);
+  return match;
+}
+
+function ghGet_(path, token) {
+  const url = 'https://api.github.com/repos/' + GH_REPO + '/contents/' + path + '?ref=' + GH_BRANCH;
+  const res = UrlFetchApp.fetch(url, { headers: { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json' }, muteHttpExceptions: true });
+  if (res.getResponseCode() !== 200) throw new Error('GitHub ' + res.getResponseCode() + ': ' + res.getContentText());
+  const j = JSON.parse(res.getContentText());
+  let text;
+  if (j.content) text = Utilities.newBlob(Utilities.base64Decode(j.content.replace(/\n/g, ''))).getDataAsString('UTF-8');
+  else text = UrlFetchApp.fetch(j.download_url).getContentText('UTF-8');   // files over 1 MB
+  return { sha: j.sha, json: JSON.parse(text) };
+}
+
+function ghPut_(path, obj, sha, message, token) {
+  const url = 'https://api.github.com/repos/' + GH_REPO + '/contents/' + path;
+  const body = { message: message, branch: GH_BRANCH, sha: sha,
+                 content: Utilities.base64Encode(JSON.stringify(obj, null, 1), Utilities.Charset.UTF_8) };
+  const res = UrlFetchApp.fetch(url, { method: 'put', contentType: 'application/json', payload: JSON.stringify(body),
+                                       headers: { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json' }, muteHttpExceptions: true });
+  if (res.getResponseCode() >= 300) throw new Error('GitHub ' + res.getResponseCode() + ': ' + res.getContentText());
 }

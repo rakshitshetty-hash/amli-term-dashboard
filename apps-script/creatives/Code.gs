@@ -292,9 +292,17 @@ function buildItem_(r, rowNum, isVideo) {
 
 /** Files in a Drive folder (and its subfolders), or the file itself if the link is a file. */
 function driveFiles_(id) {
-  try { return collect_(DriveApp.getFolderById(id), ''); } catch (e) {}
-  try { const f = DriveApp.getFileById(id); f.getName(); f.path_ = ''; return [f]; } catch (e) {}
+  let err1 = '', err2 = '';
+  try { return collect_(DriveApp.getFolderById(id), ''); } catch (e) { err1 = e.message; }
+  try { const f = DriveApp.getFileById(id); f.getName(); f.path_ = ''; return [f]; } catch (e) { err2 = e.message; }
+  Logger.log('Drive link not readable: ' + id + ' | folder: ' + err1 + ' | file: ' + err2);
   return [];
+}
+
+/** Manual check: lists what the script can see in one row's Drive folder. */
+function testDrive() {
+  const files = driveFiles_('1fwcWRfq_Ca9ZKQ1mp1snIdhCmPLi1ngq');
+  Logger.log(files.length + ' files: ' + files.map(function (f) { return f.getName(); }).join(', '));
 }
 
 function collect_(folder, path) {

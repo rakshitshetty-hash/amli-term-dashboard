@@ -22,8 +22,8 @@ const ANNUAL_DEAL = ['kpbusiness', 'angelinvestment', 'moneypurse', 'marathibrot
 const NANO_FACE_TYPES = ['nano', 'hminfluencerugc', 'geoads'];
 const NON_BRANDED_STATIC_FACE_TYPES = ['hmai'];   // HmAIBrand counts as Branded
 
-// Column positions (0-based, A = 0)
-const COL = { owner: 0, type: 2, name: 3, face: 7, month: 14 };
+// Column positions (0-based, A = 0); buildData_ re-finds them by header each run
+const COL = { owner: 0, type: 2, name: 3, face: 8, month: 15 };
 
 const MONTHS = ['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'];
 const MONTH_NAMES = ['January','February','March','April','May','June','July',
@@ -91,8 +91,23 @@ function setupSchedule() {
 function buildData_() {
   const sheet = findTab_(SpreadsheetApp.openById(SHEET_ID));
   const lastRow = sheet.getLastRow();
+  const lastCol = sheet.getLastColumn();
+
+  // Find columns by their header (row 2), so inserted columns don't break the sync
+  const header = sheet.getRange(2, 1, 1, lastCol).getDisplayValues()[0].map(norm_);
+  const find = function (label) {
+    const i = header.indexOf(norm_(label));
+    if (i < 0) throw new Error('Column not found: ' + label);
+    return i;
+  };
+  COL.owner = find('Owner');
+  COL.type  = find('Type of Creative');
+  COL.name  = find('Name of Actor');
+  COL.face  = find('Face Type');
+  COL.month = find('Month');
+
   const rows = lastRow >= FIRST_DATA_ROW
-    ? sheet.getRange(FIRST_DATA_ROW, 1, lastRow - FIRST_DATA_ROW + 1, 15).getDisplayValues()
+    ? sheet.getRange(FIRST_DATA_ROW, 1, lastRow - FIRST_DATA_ROW + 1, lastCol).getDisplayValues()
     : [];
   const result = aggregate_(rows);
   result.generatedAt = new Date().toISOString();
@@ -170,7 +185,19 @@ function findTab_(ss) {
 // =====================================================================================
 const BRAND_TAB = 'Term - Brand';
 const WEEKLY_PATH = 'public/creatives-weekly.json';
-const BCOL = { owner: 0, type: 2, name: 3, arn: 5, lang: 7, link: 20 };   // A, C, D, F, H, U
+const BCOL = { owner: 0, type: 2, name: 3, arn: 5, lang: 7, link: 20 };   // defaults; re-found by header each run
+
+/** Columns by row-2 header; the Drive link column has no header, so it's the column holding Drive links. */
+function findBrandCols_(headerRow, rows) {
+  const h = headerRow.map(norm_);
+  const at = function (label, def) { const i = h.indexOf(norm_(label)); return i < 0 ? def : i; };
+  BCOL.owner = at('Owner', BCOL.owner); BCOL.type = at('Type of Creative', BCOL.type);
+  BCOL.name = at('Name of Actor', BCOL.name); BCOL.arn = at('ARN', BCOL.arn); BCOL.lang = at('Language', BCOL.lang);
+  const hits = {};
+  rows.forEach(function (r) { r.forEach(function (v, i) { if (/\/(folders|file\/d)\//.test(v)) hits[i] = (hits[i] || 0) + 1; }); });
+  const best = Object.keys(hits).sort(function (a, b) { return hits[b] - hits[a]; })[0];
+  if (best !== undefined) BCOL.link = Number(best);
+}
 
 function syncWeekly() {
   const token = PropertiesService.getScriptProperties().getProperty('GITHUB_TOKEN');
@@ -178,8 +205,9 @@ function syncWeekly() {
   const gh = ghGet_(WEEKLY_PATH, token);
   const d = gh.json;
   const sheet = findTabNamed_(SpreadsheetApp.openById(SHEET_ID), BRAND_TAB);
-  const last = sheet.getLastRow();
-  const rows = last >= FIRST_DATA_ROW ? sheet.getRange(FIRST_DATA_ROW, 1, last - FIRST_DATA_ROW + 1, 21).getDisplayValues() : [];
+  const last = sheet.getLastRow(), lastCol = sheet.getLastColumn();
+  const rows = last >= FIRST_DATA_ROW ? sheet.getRange(FIRST_DATA_ROW, 1, last - FIRST_DATA_ROW + 1, lastCol).getDisplayValues() : [];
+  findBrandCols_(sheet.getRange(2, 1, 1, lastCol).getDisplayValues()[0], rows);
 
   // First run: everything up to syncedThroughRow is already on the dashboard
   let synced = d.synced;

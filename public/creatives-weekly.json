@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T14:04:30.806Z",
+ "updatedAt": "2026-12-11T14:11:30.675Z",
  "note": "Add each new week at the TOP of weeks[]. Only tracker rows (Term - Brand tab). videos[]: one vertical 9:16 file per row. statics[]: all image files in the row's folder. lang 'English' = English, everything else = Vernacular. New rows are added automatically by apps-script/creatives/Code.gs (syncWeekly) at 6 am and 6 pm IST; 'synced' lists the tracker rows already added.",
  "weeks": [
   {
@@ -13,9 +13,9 @@
      "owner": "TPM",
      "arn": "AMLI/11/12/26/TPM/C&G",
      "src": "1p4JYRtozPBeY-MTBQb_1Hyx_Bz2JqX1D",
-     "id": "",
-     "file": "",
-     "at": "2026-12-11T14:04:30.948Z"
+     "id": "152vIYSNew4LDsH_kpb-XPm7qvwMRFVUT",
+     "file": "AMLI_GIF5_Seasaw_9x16__HQ.GIF",
+     "at": "2026-12-11T13:54:32.971Z"
     },
     {
      "name": "AI_Special_exit_value",
@@ -125,7 +125,12 @@
      "arn": "19112026/AMLI/TERM/NOV26/V239",
      "src": "1HR9jziNoUTaLTDI3N6eTyIN8ab_UINk9",
      "at": "2026-12-11T14:04:30.942Z",
-     "files": []
+     "files": [
+      "1M35uioJQnTTY2ek01vKJGppWcZvsERf-",
+      "1wIv1VDaxUEl7_jqG9TpsQIDRSxkenUb8",
+      "1Z0YITs75DrzxxNn0qUWn3QYwLsgmIbWe",
+      "1SczXw4KszE_xkx3mpleMC-v0RFZ2imT_"
+     ]
     },
     {
      "name": "Family weaving",
@@ -134,7 +139,12 @@
      "arn": "19112026/AMLI/TERM/NOV26/V237",
      "src": "1plwjfYfwBk8fwhpRP6GsoZNi32D-7vEA",
      "at": "2026-12-11T14:04:30.938Z",
-     "files": []
+     "files": [
+      "1bx4V3O9SccutqesrMOW2MRjjUnaQqFqK",
+      "1pkjones_EJeSU9UJRTEWbOu3dE83bpdA",
+      "186EgWNiWvEZVAxnd5y_6h5qk8OFCykR0",
+      "15gOrl5hB2qXa7p4nu8t9TxbVYWk5AQ1U"
+     ]
     },
     {
      "name": "Morning coffee",
@@ -143,7 +153,12 @@
      "arn": "19112026/AMLI/TERM/NOV26/V236",
      "src": "1exsH--ItDFYA3G1SKy26MAhhES_idw3Y",
      "at": "2026-12-11T14:04:30.931Z",
-     "files": []
+     "files": [
+      "1L1NkXbH-OtKDVFqLpb3iOzxjhzqWfcao",
+      "136C1212w8vd3sFzBEwx2qoWt8OEGOYJC",
+      "1m9knS_zJugLZD8ZUE7d3AYnEh7jmVDmH",
+      "1gxJT8Uqvf3tE5FyH_cjZEsDMrOEMjpuF"
+     ]
     },
     {
      "name": "Family ship",
@@ -152,7 +167,12 @@
      "arn": "19112026/AMLI/TERM/NOV26/V235",
      "src": "1wHRdrxCJCYy1FaWR5tCEd4JQ77yi6hGQ",
      "at": "2026-12-11T14:04:30.927Z",
-     "files": []
+     "files": [
+      "1B9kR9a6O-shug6msfU1BFLQpLdowgbxQ",
+      "12LRkkJAhhly-ChKO3LmONgxoyUayap5L",
+      "1ZCD1PWthUS2Lr1E40TiNV2sG9POtcH0H",
+      "1qXxBxesAc20kaRxH3P1kSn9hYo4lZwEH"
+     ]
     },
     {
      "name": "Phone wife & daughter",
@@ -161,7 +181,12 @@
      "arn": "19112026/AMLI/TERM/NOV26/V102",
      "src": "13cPBtbVgVhJ0qtOgl21uHO6xbc6B2C8n",
      "at": "2026-12-11T14:04:30.908Z",
-     "files": []
+     "files": [
+      "1kZk1FAelBKRmmgn7g6DWzfFj-cn5rrJj",
+      "1h8IYDtY_ldCpuLPxk-uI3uJFE55qO729",
+      "14pMU18kFx6c7wQKSpUz3RH9YZjz68YIp",
+      "1K65PJ1Y2h1lpOv1CLFJzZFZnYzPucw2F"
+     ]
     },
     {
      "name": "Tiffin service",
@@ -170,7 +195,12 @@
      "arn": "19112026/AMLI/TERM/NOV26/V240",
      "src": "1nZEA4DZYJa8cn_8L5SmGdscNtRe5W28m",
      "at": "2026-12-11T14:04:30.898Z",
-     "files": []
+     "files": [
+      "1vJALSRbrzWyQ8NJe0woaqFOtWCWMeQc5",
+      "1ur2q3dYCXFmwp0HxIxCnSePtvEnLA3hF",
+      "16FBRvFuXiUTNVo78yaLElo20WPVJ8xj-",
+      "1AtVtAjeeJFryOGIBEobiLqeVlLhJcJof"
+     ]
     },
     {
      "name": "Family all 3 prices)",
@@ -179,7 +209,12 @@
      "arn": "19112026/AMLI/TERM/NOV26/V241",
      "src": "1KlFR4P4SwP9bvU69pF2RQtcqJaTH9z7a",
      "at": "2026-12-11T14:04:30.882Z",
-     "files": []
+     "files": [
+      "1skCY85D8ou6FM_PNil8cosUxRHiq1dPm",
+      "1tRna2dN1gpBUj-YGFR-Kv32b4okY6AJc",
+      "1zPNBCYArdaQK5oCY6hSjj5zWKdI6FeZ6",
+      "1bc-zRMtL2pv4-ppM-OIfEVAzX24M-qtL"
+     ]
     },
     {
      "name": "Family 3 price proposition",
@@ -188,7 +223,12 @@
      "arn": "19112026/AMLI/TERM/NOV26/V93",
      "src": "1S7OnzwiajNAa76of6XoywikLqSz53fds",
      "at": "2026-12-11T14:04:30.875Z",
-     "files": []
+     "files": [
+      "1V20EhhvxQp8q_gM_dsRINXyQRsZIQsAH",
+      "18MeF2MmLJDzKnoKEm1LVN6YXYKntF9af",
+      "1EEIZ2M6QtCAnkeNGQt-tXqUQgD-dQIG_",
+      "1JLkIXuBWuuIXJ7gL9UuLsX1UFFnpzoyN"
+     ]
     },
     {
      "name": "Father daughter cycle",
@@ -197,7 +237,12 @@
      "arn": "19112026/AMLI/TERM/NOV26/V85",
      "src": "18G6xC0Lo-hvYf6GGQfcAcxFRWnbcOYj9",
      "at": "2026-12-11T14:04:30.871Z",
-     "files": []
+     "files": [
+      "1MEJlut2NZFJhaQLsptISiidJhFrC3LOi",
+      "1YYCeVX7g4LiuJZW0MlIQhtKa__pegvMA",
+      "1txER5ri5v6rO2LVIvcEu4XQunyjtMzi5",
+      "1z7F0djORDsGXSmZEHsH2bSNQ2Xh3jS6g"
+     ]
     },
     {
      "name": "Family waterfall",
@@ -206,7 +251,12 @@
      "arn": "19112026/AMLI/TERM/NOV26/V100",
      "src": "1ePQsHenJM66_46aod20fe2w5K9kmgtwz",
      "at": "2026-12-11T14:04:30.868Z",
-     "files": []
+     "files": [
+      "1IjUV8Uj3CM0KEBX2bCiis37r2JvlPmKf",
+      "1eVPanTzqVMjgSYe7i7FMHmjlkm19MkiA",
+      "1vBq4_4a9lNXtFjmtP5RmNWiSI3B7i31e",
+      "1Lz89itcsoU2fSE9YO6K_5Q5Iw6QXcCrB"
+     ]
     },
     {
      "name": "Family umbrella",
@@ -215,7 +265,12 @@
      "arn": "19112026/AMLI/TERM/NOV26/V118",
      "src": "1_lOK6Zem7_vm3_JbGh5UfP6aPn2sFvln",
      "at": "2026-12-11T14:04:30.863Z",
-     "files": []
+     "files": [
+      "1u7JjSLhcPDJYIHx5K5WTJVVKeUywnbGP",
+      "1DvLh4gXCRl-qUf51qxqtBi-nqOyoOjbm",
+      "1FwFlfS_5rUewA2hH1IRKOFVoWzYk9n_R",
+      "1UMIOTBnNroyvYS1Mw1XM1IHmf92wi3uJ"
+     ]
     },
     {
      "name": "Bengali_theatre",
@@ -224,7 +279,12 @@
      "arn": "19112026/AMLI/TERM/NOV26/V107",
      "src": "1fwcWRfq_Ca9ZKQ1mp1snIdhCmPLi1ngq",
      "at": "2026-12-11T14:04:30.847Z",
-     "files": []
+     "files": [
+      "1ZBFODtvVj1ucrBwgw0X517OV8psYjr2X",
+      "1R7hrbtPQJKkD9KD_3Ggzb79x79UEhIV-",
+      "17j-p4ziX5OTCrWH33kIV7ipf802qIPZX",
+      "1LpwL22i6ojM_pNqyq2y9Y4JbYBr701PD"
+     ]
     },
     {
      "name": "Winter light blue",

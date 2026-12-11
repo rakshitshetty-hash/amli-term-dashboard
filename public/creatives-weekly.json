@@ -1,12 +1,93 @@
 {
- "updatedAt": "2026-12-09T13:50:00Z",
+ "updatedAt": "2026-12-11T13:30:00Z",
  "note": "Add each new week at the TOP of weeks[]. Only tracker rows (Term - Brand tab). videos[]: one vertical 9:16 file per row. statics[]: all image files in the row's folder. lang 'English' = English, everything else = Vernacular.",
  "weeks": [
   {
    "id": "2026-12-w2",
    "title": "Week 2 · December",
-   "range": "Tracker rows added 4–9 Dec",
+   "range": "Tracker rows added 4–11 Dec",
    "videos": [
+    {
+     "name": "AI_Special_exit_value",
+     "lang": "Hindi",
+     "owner": "Others",
+     "arn": "09122026/AMLI/TERM/Eqstrive/V1",
+     "id": "1AVAq5JwhXfI45_Q1WOfnxfynu0u_qNgU",
+     "file": "Return Policy 9-16 .mov",
+     "at": "2026-12-10T12:58:31Z"
+    },
+    {
+     "name": "Dr health bites",
+     "lang": "Hindi",
+     "owner": "TPM",
+     "arn": "AMLI/HINDI/TPM/25/11/2026/DR_HEALTHBITESV02",
+     "id": "1XvIj_T6emt1rek8P_Y-QCpMcyAsQ4gRf",
+     "file": "dr_healthbites Hindi_9x16.mp4",
+     "at": "2026-12-04T11:57:44Z"
+    },
+    {
+     "name": "5 minute economics",
+     "lang": "Hindi",
+     "owner": "TPM",
+     "arn": "AMLI/TPM/INFLUENCER/HINDI/5MINUTEECONOMICS/01",
+     "id": "1ly9KcoaMa82mOQNYljtBQO4EZ46JEWHg",
+     "file": "5_Minute_Eco_9X16.mp4",
+     "at": "2026-12-03T11:43:21Z"
+    },
+    {
+     "name": "Coin_falling_gif",
+     "lang": "English",
+     "owner": "TPM",
+     "arn": "AMLI/11/12/2026/TPM/LPBP",
+     "id": "1pdVNrw-S0ucfJrX7lCNgarlvtkxZJnrB",
+     "file": "AMLI_LPBP_9x16_HQ.GIF",
+     "at": "2026-12-11T09:19:42Z"
+    },
+    {
+     "name": "Life with Miss Rao",
+     "lang": "Kannada",
+     "owner": "TPM",
+     "arn": "TPM/KANNADA/LIFEWITHMISSRAO/01",
+     "id": "1_jupoPBfUZojcfZ0z8cjEB3nwsANjfsZ",
+     "file": "9X16_Life_With_Miss_Rao.mp4",
+     "at": "2026-12-07T16:48:54Z"
+    },
+    {
+     "name": "Fear_aju",
+     "lang": "Malayalam",
+     "owner": "TPM",
+     "arn": "AI/aju_thalsim_malayalam/07/12/2026",
+     "id": "1A_795TKhjb_5iWBcZiJaMoSoyOmTV1HX",
+     "file": "09X16.mp4",
+     "at": "2026-12-07T17:37:31Z"
+    },
+    {
+     "name": "Reality Specs",
+     "lang": "Telugu",
+     "owner": "TPM",
+     "arn": "TPM/INFLUENCER/REALITYSPEC/01",
+     "id": "1XN0fKRcNrV7_KiFr6qHL_6aybwakoJKY",
+     "file": "9X16.mp4",
+     "at": "2026-12-07T14:43:27Z"
+    },
+    {
+     "name": "Litty Loves",
+     "lang": "Malayalam",
+     "owner": "TPM",
+     "arn": "TPM/25/11/26/LITTYLOVES",
+     "id": "1BT4PgMG5R4i0DATmJ_DhBJyQBHXrstAS",
+     "file": "LittleLoves_9X16.mp4",
+     "at": "2026-12-03T17:03:04Z"
+    },
+    {
+     "name": "Viral with Raj",
+     "lang": "Telugu",
+     "owner": "TPM",
+     "arn": "TPM/25/11/26/RJ RAJ/TELUGU",
+     "id": "1JMugnPUa_kwc9D4V04dZCfeedqteOHHJ",
+     "file": "Raj Telugu 9X16.mp4",
+     "at": "2026-12-01T17:25:23Z"
+    },
     {
      "name": "Sameer_family · New Hook",
      "lang": "English",
@@ -26,7 +107,583 @@
      "at": "2026-12-08T09:51:38Z"
     }
    ],
-   "statics": []
+   "statics": [
+    {
+     "name": "Winter light blue",
+     "lang": "English",
+     "owner": "FCB",
+     "arn": "01122026/AMLI/TERM/C2/McCann",
+     "at": "2026-12-10T17:25:39Z",
+     "files": [
+      "1JgzfLZIWmYeblWMfE2EFlgpr-_pAUkaH",
+      "1GaLiLvA6g0W4NwCYXtWFmR0Rd4T-c1tD",
+      "1dx1lHkkF_Zw1H05nvBpWSMVlB6Qh9rFW",
+      "1AfnRSEPkPyqF9gcw19-8OUScPfBF8aYV"
+     ]
+    },
+    {
+     "name": "Winter RS",
+     "lang": "English",
+     "owner": "FCB",
+     "arn": "01122026/AMLI/TERM/C1/McCann",
+     "at": "2026-12-10T17:25:58Z",
+     "files": [
+      "1EWBLS4HOo2gCEgkfT9Duc07_ZpsN5KRp",
+      "1pt8z7P7KQ-8ilNt229U8K8HOVR0rAwwU",
+      "1Gt_dYz7nR8RkxRzEcye0mBz6sYhGKT-a",
+      "1bxyEH1gQmObqYJKIPXiZbIbiCJO5PoUd"
+     ]
+    },
+    {
+     "name": "Winter dark",
+     "lang": "English",
+     "owner": "FCB",
+     "arn": "01122026/AMLI/TERM/C3/McCann",
+     "at": "2026-12-10T17:26:14Z",
+     "files": [
+      "1rFzl1UA45JsyhpNi31JXwWbm5kacfPh2",
+      "10AXmlol1v-29BgQPGhV-Erk6htJNFm4-",
+      "1bVD3NUs-c6a_pOc7f9KOX4I3mBkoGubI",
+      "1O2aR7vbbvIuzfIUA4YFDu8B3896Q21ZB"
+     ]
+    },
+    {
+     "name": "Revamped_regional_family",
+     "lang": "English",
+     "owner": "FCB",
+     "arn": "10122026/AMLI/TERM/PU/C2/McCann",
+     "at": "2026-12-11T11:11:26Z",
+     "files": [
+      "12I09SrjCnS1l3fy5YWlc_DkVaaa0lZ7O",
+      "1Q7id5TWMfMoM2N4sNb4Ei_4FhdHvbcGx",
+      "1CxMFLcWleBjGL1g1ElukAmvQy7OfQpJP",
+      "1cWblq70TiQBkOVCpaY79lhgEzSu1cZsH"
+     ]
+    },
+    {
+     "name": "Revamped_0%_gst",
+     "lang": "English",
+     "owner": "FCB",
+     "arn": "10122026/AMLI/TERM/PU/C1/McCann",
+     "at": "2026-12-11T11:14:07Z",
+     "files": [
+      "1eiObU-fuhFNJGmeipT8-a8x6_m7MVH8D",
+      "1a0OtPsutSVQPMv7wqxkihdNQ75zjsNN_",
+      "1Ge_fhScCtUNGOzKc-QjNC_YiZB6gJkAi",
+      "1ttMT5zNSKwcYH2Ft-FHzezWzDdfsPueN"
+     ]
+    },
+    {
+     "name": "Bengali_figurine_light",
+     "lang": "Bengali",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V5/Vitra",
+     "at": "2026-12-01T11:00:57Z",
+     "files": [
+      "1UzeUZdVBAe8OPoPBSwhqQEtzUg-klcO3",
+      "1HunNgpTL2mebtM6D-IxY9t85dl4NqFam",
+      "1Txq_BU9Jye5Em-jTYJAH3xn7vZXwyP08",
+      "1dgou6CqrpBIrOqMe20znWlf92vgDhftM"
+     ]
+    },
+    {
+     "name": "Hindi (unnamed) · page curl",
+     "lang": "Hindi",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V4/Vitra",
+     "at": "2026-12-01T11:05:36Z",
+     "files": [
+      "1rUKQC1vA1IQLkfZr6nAFE5HsPJR1Je1m",
+      "1I_cQhvH59E9rI7J4jpLc6lycMnjmzMgI",
+      "1hfeYVfNmyHkLgOXZexzsSHuOn7-DTc8U",
+      "1SwcD7J9IkH4QY-0bQtbERcRX740jjd3R"
+     ]
+    },
+    {
+     "name": "Hindi_family · wallet",
+     "lang": "Hindi",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V5/Vitra",
+     "at": "2026-12-01T11:05:25Z",
+     "files": [
+      "1K0emCxDDKOf2M1zn1oLWqj3EjFZgx5IL",
+      "1FsUAjacWozevrck_TeqJllCwYaoSBKwG",
+      "1NLOP67MijZHZAJgkNmdah9GxhsvcvErY",
+      "1gPdGAaNw6cXXR_bS4_YucvRqorBvwwTJ"
+     ]
+    },
+    {
+     "name": "Pink_city",
+     "lang": "Hindi",
+     "owner": "Vitra.ai",
+     "arn": "",
+     "at": "2026-12-11T12:59:01Z",
+     "files": [
+      "1kneVYIO4e4lzZSS15px0hHCkD5qLdKN9",
+      "1K3d6BwASX3PKURl2p-hK-04_HFawVhpq",
+      "1wxbrxxol0adIpQ2UWgnEWEWyOsZwYQV_"
+     ]
+    },
+    {
+     "name": "Kannada_figurine",
+     "lang": "Kannada",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V5/Vitra",
+     "at": "2026-12-01T11:07:15Z",
+     "files": [
+      "1ThW12kdvKmEo4IGBg-kSAfStqi9sTdg1",
+      "1RpXYxTRDYzGuIH8po48AvGhqB7_326fa",
+      "1OC3f2Yx9yX62W9I2UMQ-BG3VNRKMIKhl",
+      "1TUlYb-2kdknBp2AtMmwPC8ty9hLpoxsq"
+     ]
+    },
+    {
+     "name": "Kannada_stitching",
+     "lang": "Kannada",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V4/Vitra",
+     "at": "2026-12-01T11:07:26Z",
+     "files": [
+      "1e8zAtA_qcwNJNmuLVtrx1QKndUNx1JQS",
+      "12eB2MwZdSNPPoGxmdTcaE2D5sDmqswJh",
+      "13MRL7y6lo5K6LFXSI_oTHm6Y-A7VILxl",
+      "1LYyreNxuENXhYl1i4CDwPTtXWlo2E2ST"
+     ]
+    },
+    {
+     "name": "Malayalam_figurine",
+     "lang": "Malayalam",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V5/Vitra",
+     "at": "2026-12-01T11:10:43Z",
+     "files": [
+      "1mo-Q-quPxue2tp2xq0WmjtN64mod3DUO",
+      "1ouh7Se4B7bXazLxbAxgq6kze1Ja7-tfH",
+      "1BJv7h_q4iZBvTb_NOHHPsTUQK8nF1LGB",
+      "1fo19zBqioQsE_Gs4aFkNNPZFcdO-n78T"
+     ]
+    },
+    {
+     "name": "Tamil_family · doorway",
+     "lang": "Tamil",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V4/Vitra",
+     "at": "2026-12-01T11:08:54Z",
+     "files": [
+      "1lPRN_wPYMhuPLRECRpiWbBmSNYbi2ELj",
+      "1kxQCkHoJisF2B3Bw7zlPZZCg78qJPm2Z",
+      "1RPbbgGagI8bBHSU1JaEkwxlRQcHrdso3",
+      "1IkXxdpeUOL733FiQFimgcZbA71VP1nMZ"
+     ]
+    },
+    {
+     "name": "Telugu_art",
+     "lang": "Telugu",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V5/Vitra",
+     "at": "2026-12-01T11:11:11Z",
+     "files": [
+      "1KLkh8dgOcScuvS9Puo-PEu_AakGtKGRI",
+      "1ctgdm_fnaBFzZtAchEWmeWpjK7slbNny",
+      "1M8OqJ_h0IwMvQMZbFOgQ_nDzX1uakfkN",
+      "1YnZgYlnfFb4JmwbYfVLqUykfF5iw0Gax"
+     ]
+    },
+    {
+     "name": "Telugu_figurine",
+     "lang": "Telugu",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/Term/QP/V4/Vitra",
+     "at": "2026-12-01T11:11:26Z",
+     "files": [
+      "1phm6HblRqwVtCvUFgMzb-A2QmlGssEtu",
+      "140ZUqWpMNcSyOg96TukVA23VFT_95UFd",
+      "1px2na2YV9z-MHF26ecw04Lu8kqPuEHgZ",
+      "1qv5mTd7fhqLp1SfT_g_1e0VWWPwZ5F1h"
+     ]
+    }
+   ],
+   "feedback": {
+    "scoredAt": "2026-12-11T13:30:00Z",
+    "note": "Scored on the 7 Dec calibration. Weights: Hero number 30, Visual role 20, Hook 20, Face 15, Readability & safe zones 10, Brand system 5.",
+    "items": [
+     {
+      "name": "Revamped_0%_gst",
+      "lang": "English",
+      "track": "English",
+      "total": 78,
+      "groups": {
+       "H": 85,
+       "K": 90,
+       "V": 85,
+       "F": 30,
+       "R": 80,
+       "B": 90
+      },
+      "weights": {
+       "H": 30,
+       "K": 20,
+       "V": 20,
+       "F": 15,
+       "R": 10,
+       "B": 5
+      },
+      "remark": "0% GST hook and ₹2 Cr on a clean blue backdrop — closest to the winners this week. No person.",
+      "improve": "Add Rohit, as in the Rohit 0% GST winner",
+      "thumb": "1eiObU-fuhFNJGmeipT8-a8x6_m7MVH8D"
+     },
+     {
+      "name": "Revamped_regional_family",
+      "lang": "English",
+      "track": "English",
+      "total": 76,
+      "groups": {
+       "H": 85,
+       "K": 80,
+       "V": 55,
+       "F": 75,
+       "R": 75,
+       "B": 85
+      },
+      "weights": {
+       "H": 30,
+       "K": 20,
+       "V": 20,
+       "F": 15,
+       "R": 10,
+       "B": 5
+      },
+      "remark": "Bold ₹2 Cr and a 15% salaried discount hook. The temple-and-sea scene competes with the number.",
+      "improve": "Put the lockup and discount on a plain blue backdrop and keep the family",
+      "thumb": "12I09SrjCnS1l3fy5YWlc_DkVaaa0lZ7O"
+     },
+     {
+      "name": "Winter RS",
+      "lang": "English",
+      "track": "English",
+      "total": 73,
+      "groups": {
+       "H": 75,
+       "K": 45,
+       "V": 75,
+       "F": 95,
+       "R": 75,
+       "B": 90
+      },
+      "weights": {
+       "H": 30,
+       "K": 20,
+       "V": 20,
+       "F": 15,
+       "R": 10,
+       "B": 5
+      },
+      "remark": "Rohit with family on a blue set, but the 1/2/3 Cr rate card splits attention three ways.",
+      "improve": "Make ₹2 Cr the single hero and add a payday or new-price hook",
+      "thumb": "1EWBLS4HOo2gCEgkfT9Duc07_ZpsN5KRp"
+     },
+     {
+      "name": "Winter dark",
+      "lang": "English",
+      "track": "English",
+      "total": 70,
+      "groups": {
+       "H": 80,
+       "K": 45,
+       "V": 85,
+       "F": 50,
+       "R": 85,
+       "B": 85
+      },
+      "weights": {
+       "H": 30,
+       "K": 20,
+       "V": 20,
+       "F": 15,
+       "R": 10,
+       "B": 5
+      },
+      "remark": "Clean winter backdrop with large, readable numbers. Three covers and no reason to act now.",
+      "improve": "Lead with one ₹2 Cr lockup and a payday or new-price hook",
+      "thumb": "1rFzl1UA45JsyhpNi31JXwWbm5kacfPh2"
+     },
+     {
+      "name": "Winter light blue",
+      "lang": "English",
+      "track": "English",
+      "total": 67,
+      "groups": {
+       "H": 75,
+       "K": 45,
+       "V": 80,
+       "F": 50,
+       "R": 80,
+       "B": 85
+      },
+      "weights": {
+       "H": 30,
+       "K": 20,
+       "V": 20,
+       "F": 15,
+       "R": 10,
+       "B": 5
+      },
+      "remark": "Cosy winter scene and a clear rate card. Light-on-light numbers read weaker than Winter dark.",
+      "improve": "Lead with one ₹2 Cr lockup and a payday or new-price hook",
+      "thumb": "1JgzfLZIWmYeblWMfE2EFlgpr-_pAUkaH"
+     },
+     {
+      "name": "Pink_city",
+      "lang": "Hindi",
+      "track": "Vernacular-native",
+      "total": 66,
+      "groups": {
+       "H": 90,
+       "K": 40,
+       "V": 50,
+       "F": 70,
+       "R": 75,
+       "B": 60
+      },
+      "weights": {
+       "H": 30,
+       "K": 20,
+       "V": 20,
+       "F": 15,
+       "R": 10,
+       "B": 5
+      },
+      "remark": "Huge ₹2 Cr framed in a Jaipur window — strong number, distinctive local cue. Busy scene, off-brand pink and no hook.",
+      "improve": "Add a payday or festive hook and pull the palette back to navy and maroon",
+      "thumb": "1wxbrxxol0adIpQ2UWgnEWEWyOsZwYQV_"
+     },
+     {
+      "name": "Malayalam_figurine",
+      "lang": "Malayalam",
+      "track": "Vernacular-native",
+      "total": 65,
+      "groups": {
+       "H": 85,
+       "K": 50,
+       "V": 60,
+       "F": 40,
+       "R": 75,
+       "B": 80
+      },
+      "weights": {
+       "H": 30,
+       "K": 20,
+       "V": 20,
+       "F": 15,
+       "R": 10,
+       "B": 5
+      },
+      "remark": "Kerala-mural mother and daughter with a big ₹2 Cr on navy. Hook is still \"premiums revise every 3 months\".",
+      "improve": "Lead with a payday, new-price or festive hook",
+      "thumb": "1fo19zBqioQsE_Gs4aFkNNPZFcdO-n78T"
+     },
+     {
+      "name": "Tamil_family · doorway",
+      "lang": "Tamil",
+      "track": "Vernacular-native",
+      "total": 65,
+      "groups": {
+       "H": 75,
+       "K": 50,
+       "V": 50,
+       "F": 75,
+       "R": 70,
+       "B": 80
+      },
+      "weights": {
+       "H": 30,
+       "K": 20,
+       "V": 20,
+       "F": 15,
+       "R": 10,
+       "B": 5
+      },
+      "remark": "Chettinad doorway and a real-looking family give a clear Tamil persona. The scene takes space from ₹2 Cr.",
+      "improve": "Make \"₹2 Cr Life Cover\" the biggest element",
+      "thumb": "1IkXxdpeUOL733FiQFimgcZbA71VP1nMZ"
+     },
+     {
+      "name": "Kannada_figurine",
+      "lang": "Kannada",
+      "track": "Vernacular-native",
+      "total": 64,
+      "groups": {
+       "H": 85,
+       "K": 50,
+       "V": 55,
+       "F": 40,
+       "R": 75,
+       "B": 80
+      },
+      "weights": {
+       "H": 30,
+       "K": 20,
+       "V": 20,
+       "F": 15,
+       "R": 10,
+       "B": 5
+      },
+      "remark": "Folk-art family in a house frame, with ₹2 Cr as the hero. Same 3-month revision hook.",
+      "improve": "Lead with a payday, new-price or festive hook",
+      "thumb": "1TUlYb-2kdknBp2AtMmwPC8ty9hLpoxsq"
+     },
+     {
+      "name": "Bengali_figurine_light",
+      "lang": "Bengali",
+      "track": "Vernacular-native",
+      "total": 63,
+      "groups": {
+       "H": 85,
+       "K": 50,
+       "V": 55,
+       "F": 40,
+       "R": 70,
+       "B": 75
+      },
+      "weights": {
+       "H": 30,
+       "K": 20,
+       "V": 20,
+       "F": 15,
+       "R": 10,
+       "B": 5
+      },
+      "remark": "Pat-scroll family is a distinctive Bengali cue and ₹2 Cr is large. The calendar adds a second thing to decode.",
+      "improve": "Drop the calendar and lead with a payday or festive hook",
+      "thumb": "1dgou6CqrpBIrOqMe20znWlf92vgDhftM"
+     },
+     {
+      "name": "Telugu_figurine",
+      "lang": "Telugu",
+      "track": "Vernacular-native",
+      "total": 60,
+      "groups": {
+       "H": 75,
+       "K": 50,
+       "V": 55,
+       "F": 40,
+       "R": 70,
+       "B": 80
+      },
+      "weights": {
+       "H": 30,
+       "K": 20,
+       "V": 20,
+       "F": 15,
+       "R": 10,
+       "B": 5
+      },
+      "remark": "Kalamkari-style family under a tree feels native and warm. ₹2 Cr sits smaller inside the navy arc.",
+      "improve": "Make \"₹2 Cr Life Cover\" the biggest element",
+      "thumb": "1qv5mTd7fhqLp1SfT_g_1e0VWWPwZ5F1h"
+     },
+     {
+      "name": "Telugu_art",
+      "lang": "Telugu",
+      "track": "Vernacular-native",
+      "total": 60,
+      "groups": {
+       "H": 80,
+       "K": 50,
+       "V": 50,
+       "F": 40,
+       "R": 65,
+       "B": 75
+      },
+      "weights": {
+       "H": 30,
+       "K": 20,
+       "V": 20,
+       "F": 15,
+       "R": 10,
+       "B": 5
+      },
+      "remark": "Cheriyal-style agent and couple is distinctive, but the scene needs reading and the headline is small.",
+      "improve": "Swap the agent scene for a plain backdrop behind the ₹2 Cr lockup",
+      "thumb": "1YnZgYlnfFb4JmwbYfVLqUykfF5iw0Gax"
+     },
+     {
+      "name": "Hindi (unnamed) · page curl",
+      "lang": "Hindi",
+      "track": "Vernacular-adapted",
+      "total": 60,
+      "groups": {
+       "H": 85,
+       "K": 50,
+       "V": 60,
+       "F": 10,
+       "R": 75,
+       "B": 75
+      },
+      "weights": {
+       "H": 30,
+       "K": 20,
+       "V": 20,
+       "F": 15,
+       "R": 10,
+       "B": 5
+      },
+      "remark": "Big ₹2 Cr on a curled page reads instantly. No person and no reason to act now.",
+      "improve": "Add Rohit or one adult facing the camera",
+      "thumb": "1SwcD7J9IkH4QY-0bQtbERcRX740jjd3R"
+     },
+     {
+      "name": "Hindi_family · wallet",
+      "lang": "Hindi",
+      "track": "Vernacular-adapted",
+      "total": 60,
+      "groups": {
+       "H": 65,
+       "K": 50,
+       "V": 50,
+       "F": 65,
+       "R": 70,
+       "B": 75
+      },
+      "weights": {
+       "H": 30,
+       "K": 20,
+       "V": 20,
+       "F": 15,
+       "R": 10,
+       "B": 5
+      },
+      "remark": "Sketched family in a wallet is a warm metaphor, but ₹2 Cr is mid-sized and the price is small.",
+      "improve": "Make \"₹2 Cr Life Cover\" the biggest element, with the price in a maroon pill",
+      "thumb": "1gPdGAaNw6cXXR_bS4_YucvRqorBvwwTJ"
+     },
+     {
+      "name": "Kannada_stitching",
+      "lang": "Kannada",
+      "track": "Vernacular-native",
+      "total": 50,
+      "groups": {
+       "H": 65,
+       "K": 50,
+       "V": 45,
+       "F": 10,
+       "R": 60,
+       "B": 75
+      },
+      "weights": {
+       "H": 30,
+       "K": 20,
+       "V": 20,
+       "F": 15,
+       "R": 10,
+       "B": 5
+      },
+      "remark": "Handloom shuttle on navy weave is a nice Karnataka cue, but the metaphor is abstract and ₹2 Cr is modest.",
+      "improve": "Put the ₹2 Cr lockup on a plain blue backdrop and add a person",
+      "thumb": "1LYyreNxuENXhYl1i4CDwPTtXWlo2E2ST"
+     }
+    ]
+   }
   },
   {
    "id": "2026-12-w1",

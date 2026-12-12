@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-11T14:11:30.675Z",
+ "updatedAt": "2026-12-12T00:32:34.254Z",
  "note": "Add each new week at the TOP of weeks[]. Only tracker rows (Term - Brand tab). videos[]: one vertical 9:16 file per row. statics[]: all image files in the row's folder. lang 'English' = English, everything else = Vernacular. New rows are added automatically by apps-script/creatives/Code.gs (syncWeekly) at 6 am and 6 pm IST; 'synced' lists the tracker rows already added.",
  "weeks": [
   {
    "id": "2026-12-w2",
    "title": "Week 2 · December",
-   "range": "Tracker rows added 4–11 Dec",
+   "range": "Tracker rows added 4–12 Dec",
    "videos": [
     {
      "name": "GIF balance",
@@ -118,6 +118,62 @@
     }
    ],
    "statics": [
+    {
+     "name": "Mother son ship",
+     "lang": "Telugu",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/TERM/NOV26/V238",
+     "src": "1iCGpXDvjsoBkdFOKdONyTXZYPn5VkuNJ",
+     "at": "2026-12-11T18:23:10.924Z",
+     "files": [
+      "1p0RRXg5UK_ZXOSc-dGsD0vQnwXA2MpZa",
+      "1mfK1DE02EsHVXYmf61wxGiWQb8eGaf4F",
+      "1KuswSHb53ecOswiL2kRPxc_MPZaVBX3e",
+      "1aFAC8PGCWBvI3GyUdntD6H4AU_SsmIOd"
+     ]
+    },
+    {
+     "name": "3 price market",
+     "lang": "Tamil",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/TERM/NOV26/V234",
+     "src": "1Gi-3rgMdDwoUPlSw3DW-0ZCki7cCQF1O",
+     "at": "2026-12-11T16:41:07.746Z",
+     "files": [
+      "1FzoDhlYcWA654fdMuh7E_vU_GWq7eXKk",
+      "1r_qNstISDrwymy-USm4_TuVPToJmeyMX",
+      "1G1s7sllrt3NtCVegUh7HlG-Ivl4mWn6-",
+      "1V_-sbz6WMuNyLUeCY3ClGRltG-uDYjj8"
+     ]
+    },
+    {
+     "name": "Baby hands",
+     "lang": "Malayalam",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/TERM/NOV26/V99",
+     "src": "1_GoIdTwcvXStmQdPlq_d-edTbWg7_ZBd",
+     "at": "2026-12-11T18:19:33.996Z",
+     "files": [
+      "1qLohSihMqazXh9TF_Iro83JxhLa5yuMQ",
+      "1wIzir9ZU6noBChFfWL7zuVD_X-wqiyHb",
+      "1HkPik1gFzILWN2oUw0g6Nf1SrOf3g9b2",
+      "1A-W-kdMFTeC0YwiRdmnSARnS7Q_cytip"
+     ]
+    },
+    {
+     "name": "Family book",
+     "lang": "Hindi",
+     "owner": "Vitra.ai",
+     "arn": "19112026/AMLI/TERM/NOV26/V243",
+     "src": "1FvN4-6wKK9h1raF5-tulPyX8K5r-X9sR",
+     "at": "2026-12-11T17:56:44.617Z",
+     "files": [
+      "1pLWRN1eC6hlh9nlC-jYiQZHE4dOtdIjh",
+      "1bOC7O7n1frQKve2fzUbFZSHbQHrxRRXV",
+      "1J659s3qATqkR2fl17tUXdbLww6uXXgo0",
+      "1zC5LJ_4xBDfI_IGt2QUo7zLXprBsyWb9"
+     ]
+    },
     {
      "name": "Family painting",
      "lang": "Telugu",
@@ -3475,6 +3531,10 @@
   "1exsH--ItDFYA3G1SKy26MAhhES_idw3Y|static|morningcoffee|tamil",
   "1plwjfYfwBk8fwhpRP6GsoZNi32D-7vEA|static|familyweaving|telugu",
   "1HR9jziNoUTaLTDI3N6eTyIN8ab_UINk9|static|familypainting|telugu",
-  "1p4JYRtozPBeY-MTBQb_1Hyx_Bz2JqX1D|video|gifbalance|english"
+  "1p4JYRtozPBeY-MTBQb_1Hyx_Bz2JqX1D|video|gifbalance|english",
+  "1FvN4-6wKK9h1raF5-tulPyX8K5r-X9sR|static|familybook|hindi",
+  "1_GoIdTwcvXStmQdPlq_d-edTbWg7_ZBd|static|babyhands|malayalam",
+  "1Gi-3rgMdDwoUPlSw3DW-0ZCki7cCQF1O|static|3pricemarket|tamil",
+  "1iCGpXDvjsoBkdFOKdONyTXZYPn5VkuNJ|static|mothersonship|telugu"
  ]
 }

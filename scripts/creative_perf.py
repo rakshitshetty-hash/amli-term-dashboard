@@ -36,7 +36,7 @@ last = m.dt.max()
 
 norm = lambda s: re.sub(r'[^a-z0-9]', '', str(s).lower())
 def launch(ad):
-    t = re.search(r'(\d{8})(?:-Copy)?\s*$', ad)
+    t = re.search(r'(\d{8})\D*$', ad)  # tolerates '-Copy', '– Copy', mojibake dashes
     d = pd.to_datetime(t.group(1), format='%d%m%Y', errors='coerce') if t else pd.NaT
     return d
 ads = pd.DataFrame({'ad': m['Ad Name'].unique()})
@@ -47,6 +47,8 @@ ads['launch'] = ads.ad.map(launch)
 manual = json.load(open(a.map)) if os.path.exists(a.map) else {}
 weekly = json.load(open(a.weekly))
 
+GENERIC = {'family', 'revamped', 'winter', 'phone', 'mother', 'father', 'morning'}
+
 def match(row):
     since = pd.Timestamp(row['at']).tz_localize(None).normalize() - pd.Timedelta(days=7)
     cand = ads[ads.launch.isna() | (ads.launch >= since)]
@@ -54,11 +56,13 @@ def match(row):
         keys = [norm(k) for k in manual[row['name']]]
         return cand[cand.n.map(lambda n: any(k in n for k in keys))].ad.tolist()
     full = norm(row['name'])
+    lang = norm(row['lang'])
     hit = cand[cand.n.str.contains(full, regex=False)] if len(full) >= 4 else cand.iloc[0:0]
+    if lang and not hit.empty:  # an ad must be in the creative's language (stops English ads matching a regional cut)
+        hit = hit[hit.parts.map(lambda p: lang in p)]
     if hit.empty:
         first = norm(re.split(r'[\s_]', row['name'].strip())[0])
-        lang = norm(row['lang'])
-        if len(first) >= 4 and first != lang:
+        if len(first) >= 4 and first != lang and first not in GENERIC:
             hit = cand[cand.parts.map(lambda p: first in p and lang in p)]
     return hit.ad.tolist()
 

@@ -1,7 +1,26 @@
 {
- "updatedAt": "2026-12-12T00:32:34.254Z",
+ "updatedAt": "2026-12-15T12:35:40.614Z",
  "note": "Add each new week at the TOP of weeks[]. Only tracker rows (Term - Brand tab). videos[]: one vertical 9:16 file per row. statics[]: all image files in the row's folder. lang 'English' = English, everything else = Vernacular. New rows are added automatically by apps-script/creatives/Code.gs (syncWeekly) at 6 am and 6 pm IST; 'synced' lists the tracker rows already added.",
  "weeks": [
+  {
+   "id": "2026-12-w3",
+   "title": "Week 3 · December",
+   "from": "2026-12-15",
+   "range": "Tracker rows added 15 Dec",
+   "videos": [
+    {
+     "name": "Sip&Sips_influencer",
+     "lang": "Malayalam",
+     "owner": "TPM",
+     "arn": "TPM/25/11/26/SIP&SIP",
+     "src": "1w4yEfW6iEoQYmSSCMrCc2xQdsOKNbdV6",
+     "id": "1ly9KcoaMa82mOQNYljtBQO4EZ46JEWHg",
+     "file": "5_Minute_Eco_9X16.mp4",
+     "at": "2026-12-03T11:43:21.362Z"
+    }
+   ],
+   "statics": []
+  },
   {
    "id": "2026-12-w2",
    "title": "Week 2 · December",
@@ -3535,6 +3554,7 @@
   "1FvN4-6wKK9h1raF5-tulPyX8K5r-X9sR|static|familybook|hindi",
   "1_GoIdTwcvXStmQdPlq_d-edTbWg7_ZBd|static|babyhands|malayalam",
   "1Gi-3rgMdDwoUPlSw3DW-0ZCki7cCQF1O|static|3pricemarket|tamil",
-  "1iCGpXDvjsoBkdFOKdONyTXZYPn5VkuNJ|static|mothersonship|telugu"
+  "1iCGpXDvjsoBkdFOKdONyTXZYPn5VkuNJ|static|mothersonship|telugu",
+  "1w4yEfW6iEoQYmSSCMrCc2xQdsOKNbdV6|video|sipsipsinfluencer|malayalam"
  ]
 }

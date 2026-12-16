@@ -1,13 +1,23 @@
 {
- "updatedAt": "2026-12-15T12:35:40.614Z",
+ "updatedAt": "2026-12-16T00:32:37.672Z",
  "note": "Add each new week at the TOP of weeks[]. Only tracker rows (Term - Brand tab). videos[]: one vertical 9:16 file per row. statics[]: all image files in the row's folder. lang 'English' = English, everything else = Vernacular. New rows are added automatically by apps-script/creatives/Code.gs (syncWeekly) at 6 am and 6 pm IST; 'synced' lists the tracker rows already added.",
  "weeks": [
   {
    "id": "2026-12-w3",
    "title": "Week 3 · December",
    "from": "2026-12-15",
-   "range": "Tracker rows added 15 Dec",
+   "range": "Tracker rows added 15–16 Dec",
    "videos": [
+    {
+     "name": "Whiteboard_claim_rejection",
+     "lang": "Hindi",
+     "owner": "TPM",
+     "arn": "TPM/WHITEBOARD/01",
+     "src": "14AJn2Rah9zxiFVNlmCpSfxLBEtssJwdM",
+     "id": "16WsQAwdFP5lzz_lNVc-60Puzx_o186Y_",
+     "file": "WHITEBOARD_CPR_01_09X16.mp4",
+     "at": "2026-12-14T13:13:56.009Z"
+    },
     {
      "name": "Sip&Sips_influencer",
      "lang": "Malayalam",
@@ -3555,6 +3565,7 @@
   "1_GoIdTwcvXStmQdPlq_d-edTbWg7_ZBd|static|babyhands|malayalam",
   "1Gi-3rgMdDwoUPlSw3DW-0ZCki7cCQF1O|static|3pricemarket|tamil",
   "1iCGpXDvjsoBkdFOKdONyTXZYPn5VkuNJ|static|mothersonship|telugu",
-  "1w4yEfW6iEoQYmSSCMrCc2xQdsOKNbdV6|video|sipsipsinfluencer|malayalam"
+  "1w4yEfW6iEoQYmSSCMrCc2xQdsOKNbdV6|video|sipsipsinfluencer|malayalam",
+  "14AJn2Rah9zxiFVNlmCpSfxLBEtssJwdM|video|whiteboardclaimrejection|hindi"
  ]
 }

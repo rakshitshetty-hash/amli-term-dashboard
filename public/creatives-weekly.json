@@ -1,13 +1,63 @@
 {
- "updatedAt": "2026-12-16T00:32:37.672Z",
+ "updatedAt": "2026-12-18T12:36:09.179Z",
  "note": "Add each new week at the TOP of weeks[]. Only tracker rows (Term - Brand tab). videos[]: one vertical 9:16 file per row. statics[]: all image files in the row's folder. lang 'English' = English, everything else = Vernacular. New rows are added automatically by apps-script/creatives/Code.gs (syncWeekly) at 6 am and 6 pm IST; 'synced' lists the tracker rows already added.",
  "weeks": [
   {
    "id": "2026-12-w3",
    "title": "Week 3 · December",
    "from": "2026-12-15",
-   "range": "Tracker rows added 15–16 Dec",
+   "range": "Tracker rows added 15–18 Dec",
    "videos": [
+    {
+     "name": "Fear_Tejas",
+     "lang": "Marathi",
+     "owner": "Inhouse",
+     "arn": "14/12/26/AMLI/SM/TEJAS/TERM/2CR/V1",
+     "src": "18zDmNf5sWG0TCFqXkpHMsVOOfaS_bZtv",
+     "id": "1JT6UPDT9lOsIdZ1vzycTgRd1wZIiaN9d",
+     "file": "AMLI_S_SM_TEJAS_TP_V1_2.mp4",
+     "at": "2026-12-16T08:33:24.152Z"
+    },
+    {
+     "name": "Fear_husband_wife",
+     "lang": "Hindi",
+     "owner": "Others",
+     "arn": "09122026/AMLI/TERM/EQSTRIVE/V2",
+     "src": "1tvk5_zzf5d-XesAE3nmET0Mk_Y6_gztw",
+     "id": "1pVRUNfneVq8k6cV3HS1vqSt_YtWCbL7u",
+     "file": "axis final subt 19-6.mp4",
+     "at": "2026-12-11T13:34:16.417Z"
+    },
+    {
+     "name": "Three Clicks Process)",
+     "lang": "English",
+     "owner": "Others",
+     "arn": "09122026/AMLI/TERM/EQSTRIVE/V1",
+     "src": "19g8ZoQCuR5i1prRTL83N6ycOvu7O92VK",
+     "id": "15Nm_wTBx6aEZqXoUkT_H8QiNp4n8gyrR",
+     "file": "Three Clicks, Simple Claims Process 9-16.mov",
+     "at": "2026-12-14T12:57:43.432Z"
+    },
+    {
+     "name": "5 minute economics",
+     "lang": "Hindi",
+     "owner": "TPM",
+     "arn": "AMLI/TPM/INFLUENCER/HINDI/5MINUTEECONOMICS/01",
+     "src": "1w4yEfW6iEoQYmSSCMrCc2xQdsOKNbdV6",
+     "id": "1ly9KcoaMa82mOQNYljtBQO4EZ46JEWHg",
+     "file": "5_Minute_Eco_9X16.mp4",
+     "at": "2026-12-03T11:43:21.362Z"
+    },
+    {
+     "name": "GIF_cartoon_family_laughing",
+     "lang": "Tamil",
+     "owner": "TPM",
+     "arn": "AMLI_TPM_CHARACTERGIF",
+     "src": "1erqBSDEkcaJ0VfCtfPvzIolHtYcbe8yL",
+     "id": "1Zdnqsr3dsUNMtLZypuicF7k7zD5ykA35",
+     "file": "AMLI_Tamil_logo_GIF_9x16.gif",
+     "at": "2026-12-16T05:42:32.989Z"
+    },
     {
      "name": "Whiteboard_claim_rejection",
      "lang": "Hindi",
@@ -29,7 +79,148 @@
      "at": "2026-12-03T11:43:21.362Z"
     }
    ],
-   "statics": []
+   "statics": [
+    {
+     "name": "Father_daughter_cricket",
+     "lang": "Telugu",
+     "owner": "Vitra.ai",
+     "arn": "15122026/AMLI/TERM/DEC26/V22",
+     "src": "1iwqimz-p6YN_Rz3ctTPROZ9yfX-FFZ-p",
+     "at": "2026-12-18T04:20:47.423Z",
+     "files": [
+      "1879ybBC1NZXs4N6iwp5lRwh1UriTa2uK",
+      "1gIUlvCqK0FF0fTsbPc-9idLrkUkLR2sW",
+      "1g80vnBGqadzvvVu9VO4n640iyBGxoCcb",
+      "1ZqbMpULGetmNJVsjqVHq5e5iqzy6owO8"
+     ]
+    },
+    {
+     "name": "Christmas_family",
+     "lang": "Tamil",
+     "owner": "Vitra.ai",
+     "arn": "15122026/AMLI/TERM/DEC26/V25",
+     "src": "1zmrM9juORuw11HLl2UO11aJtXiVoAptl",
+     "at": "2026-12-18T04:23:31.879Z",
+     "files": [
+      "1ucHGijkoXG0DsnPAfAvCnaUu8kB68Q9h",
+      "1I8hRUy1GGV65ICF5MzBoU8LuKWjpFFlI",
+      "182ob86mPmXCRy2ZlprkvQM14gk96krKy",
+      "1r1cThHn1gLGJT2atiY_A8sT6bZ9SMdC_"
+     ]
+    },
+    {
+     "name": "Cartoon_family",
+     "lang": "Tamil",
+     "owner": "Vitra.ai",
+     "arn": "15122026/AMLI/TERM/DEC26/V21",
+     "src": "1AqyM8Qey1nj-qePKyEF4Og9IZgODe6Jh",
+     "at": "2026-12-18T04:23:00.358Z",
+     "files": [
+      "1C1hSz-KG4NNYDNEB7iGXDtMMsQJNYnEl",
+      "11xWurnQ-sUZVT1heyOVOOvvAReKNkJE2",
+      "1GVI5a0NWvLZMmiLzLHVI0i7sfeQpZ3Ct",
+      "1oUcXH8Dkl6r8j-8F79AGtIZ3ehFX-GbJ"
+     ]
+    },
+    {
+     "name": "Father_daughter_baking",
+     "lang": "Marathi",
+     "owner": "Vitra.ai",
+     "arn": "15122026/AMLI/TERM/DEC26/V23",
+     "src": "1ilhWxn_9z77nKs1Q-lqMONakt5KalGDc",
+     "at": "2026-12-18T04:19:03.282Z",
+     "files": [
+      "1y5XzcNhNo4bLqvjiKZD59KbNgNPB2qj4",
+      "1HiQsnYn7EiTKCi18zvXyomaYDpxswXmf",
+      "14s8O2Oc5o5guTcaff2_iIotJrv0Is14R",
+      "1MCk1N7KCd7KVh3tTjdEMSyXZByRniLVz"
+     ]
+    },
+    {
+     "name": "Family_top",
+     "lang": "Kannada",
+     "owner": "Vitra.ai",
+     "arn": "15122026/AMLI/TERM/DEC26/V24",
+     "src": "160UdUcKw5w1vGLvmgGYieyzeYk6r-vJ7",
+     "at": "2026-12-18T04:19:54.549Z",
+     "files": [
+      "1RO1ePTzkoWZ8I2ycKcgb5U7DO_yv18_K",
+      "16n04LbQoM1ehyIV8p3RNqTHYZC61aLNU",
+      "1JvIA_mzecEImqD-Jj9yYsWFKMCIBnJ-1",
+      "1IGRAnMbI7N3WnNJc8H0dFwc6B1WHRa3A"
+     ]
+    },
+    {
+     "name": "Family_painting",
+     "lang": "Hindi",
+     "owner": "Vitra.ai",
+     "arn": "15122026/AMLI/TERM/DEC26/V28",
+     "src": "1bTUGWb3Cq1ZCfpeWU7udqN8SFDjPj8LT",
+     "at": "2026-12-18T04:22:38.027Z",
+     "files": [
+      "1B65ai925zOPHKPQrVPQNxjYa-R6EK0Kr",
+      "1oZ54W9CRZs5JhW3o_MwwnzhTVM1U91z1",
+      "1dieZneAIJpqMfNuxceZMX90DB_lx6Tdq",
+      "1bEs6kaVaEsVihescozArK4qvilEAXH6C"
+     ]
+    },
+    {
+     "name": "Family_baby",
+     "lang": "Hindi",
+     "owner": "Vitra.ai",
+     "arn": "15122026/AMLI/TERM/DEC26/V29",
+     "src": "1Ngp3yDIgJuPlXy_U5Uhoaf1xUeRey8O_",
+     "at": "2026-12-18T04:22:22.972Z",
+     "files": [
+      "1lcm4NpODn_5L4Yr8kFKCgNmWhVSSA9FH",
+      "1x604Pm4QWlNhIQIGbSwFJoRDZTK2kwNa",
+      "13FNN6yXT7ArJsm3NfWgWIMbmoabDFS_Q",
+      "1KRCYItN2eDuS39BnNouFY7gO400WIBTJ"
+     ]
+    },
+    {
+     "name": "Holiday_sweater",
+     "lang": "English",
+     "owner": "FCB",
+     "arn": "26112026/AMLI/TERM/C2/McCann",
+     "src": "1nTheJQgFWRIZgVyZUSufSei2MBdwWaEP",
+     "at": "2026-12-17T15:45:45.599Z",
+     "files": [
+      "1VS3YMfXo447BSupf0QL5xMKbO3iRq1Uz",
+      "1vl5lizaSiz9lxkOaWSSEO4_yH_w7jApo",
+      "1jFxE0bVU1osABwqVowBM7XMvQQ7mwRXg",
+      "13_auOyo7QUx7F0FDG6NRTh5xLl5krWq-"
+     ]
+    },
+    {
+     "name": "Holiday_snow_globe",
+     "lang": "English",
+     "owner": "FCB",
+     "arn": "26112026/AMLI/TERM/C3/McCann",
+     "src": "1nOMbLm2DfhkSUVbGNs4H6l2d4g-K-Ma0",
+     "at": "2026-12-17T15:45:38.150Z",
+     "files": [
+      "1h4dQD8YNrdJrugWO4KqGd8N9_ELhvp8_",
+      "1q_WaEoth-4wSQwZNU8uv91fI-TmybC-g",
+      "1nrb-iU1FCjK-lYHK0wb4UOWJkSiXvZTW",
+      "112pw_masqMYr037ssMjunbnOLxqjdJxT"
+     ]
+    },
+    {
+     "name": "holiday_RS",
+     "lang": "English",
+     "owner": "FCB",
+     "arn": "26112026/AMLI/TERM/C1/McCann",
+     "src": "1ymERt2Sm9Nv7_CxJGPLCsOImuuAOI_L0",
+     "at": "2026-12-17T15:45:24.275Z",
+     "files": [
+      "1ZUPRsKeCJ2pl_u-tjK8CBwkAwR39aZ1Y",
+      "1NFYnt2GAuwsxLPud8_SwVTLp8NUJ99f_",
+      "1jvJMfHgrLvq-BIrO2cIXJXaMzvCc9IFk",
+      "1qYxmTUISAEO6YmEOwpxn0nN9r8WERqWz"
+     ]
+    }
+   ]
   },
   {
    "id": "2026-12-w2",
@@ -3566,6 +3757,21 @@
   "1Gi-3rgMdDwoUPlSw3DW-0ZCki7cCQF1O|static|3pricemarket|tamil",
   "1iCGpXDvjsoBkdFOKdONyTXZYPn5VkuNJ|static|mothersonship|telugu",
   "1w4yEfW6iEoQYmSSCMrCc2xQdsOKNbdV6|video|sipsipsinfluencer|malayalam",
-  "14AJn2Rah9zxiFVNlmCpSfxLBEtssJwdM|video|whiteboardclaimrejection|hindi"
+  "14AJn2Rah9zxiFVNlmCpSfxLBEtssJwdM|video|whiteboardclaimrejection|hindi",
+  "1ymERt2Sm9Nv7_CxJGPLCsOImuuAOI_L0|static|holidayrs|english",
+  "1nOMbLm2DfhkSUVbGNs4H6l2d4g-K-Ma0|static|holidaysnowglobe|english",
+  "1nTheJQgFWRIZgVyZUSufSei2MBdwWaEP|static|holidaysweater|english",
+  "1erqBSDEkcaJ0VfCtfPvzIolHtYcbe8yL|video|gifcartoonfamilylaughing|tamil",
+  "1w4yEfW6iEoQYmSSCMrCc2xQdsOKNbdV6|video|5minuteeconomics|hindi",
+  "19g8ZoQCuR5i1prRTL83N6ycOvu7O92VK|video|threeclicksprocess|english",
+  "1Ngp3yDIgJuPlXy_U5Uhoaf1xUeRey8O_|static|familybaby|hindi",
+  "1bTUGWb3Cq1ZCfpeWU7udqN8SFDjPj8LT|static|familypainting|hindi",
+  "160UdUcKw5w1vGLvmgGYieyzeYk6r-vJ7|static|familytop|kannada",
+  "1ilhWxn_9z77nKs1Q-lqMONakt5KalGDc|static|fatherdaughterbaking|marathi",
+  "1AqyM8Qey1nj-qePKyEF4Og9IZgODe6Jh|static|cartoonfamily|tamil",
+  "1zmrM9juORuw11HLl2UO11aJtXiVoAptl|static|christmasfamily|tamil",
+  "1iwqimz-p6YN_Rz3ctTPROZ9yfX-FFZ-p|static|fatherdaughtercricket|telugu",
+  "1tvk5_zzf5d-XesAE3nmET0Mk_Y6_gztw|video|fearhusbandwife|hindi",
+  "18zDmNf5sWG0TCFqXkpHMsVOOfaS_bZtv|video|feartejas|marathi"
  ]
 }

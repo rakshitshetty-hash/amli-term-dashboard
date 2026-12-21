@@ -1,0 +1,42 @@
+{
+ "version": "v1",
+ "date": "2026-12-21",
+ "weights": {
+  "photo": 20,
+  "trigger": 20,
+  "face": 15,
+  "offer": 15,
+  "clean": 15,
+  "distinct": 15
+ },
+ "features": {
+  "face": "Real people visible and engaging the viewer (0 none, 1 small/illustrated/away, 2 real and prominent)",
+  "offer": "₹2 Cr is the single dominant element and readable at feed size (2), shares attention or is a tier table (1), lost (0)",
+  "trigger": "Reason to act now shown in the picture (2), stated in copy only (1), none (0)",
+  "clean": "Offer is not competing with a scene or metaphor to decode (2), some competition (1), scene/metaphor leads (0)",
+  "photo": "Photo-real (2), stylised 3D or object render (1), illustration, silhouette or folk art (0)",
+  "distinct": "New idea vs everything live (2), similar to a live creative (1), copy or language version of one (0)",
+  "fmt": "Recorded only, not scored: 1:1 or 4:5 (2), 9:16 (1), landscape (0). Confounded with other traits in December data."
+ },
+ "calls": {
+  "scale": "Will reach ₹1L in some 7-day window within 14 days of going live. Called yes at score ≥ 70.",
+  "efficient": "Cost per QQ-G at or below its own campaigns by day 14. Called yes at score ≥ 60."
+ },
+ "thresholds": {
+  "scale": 70,
+  "efficient": 60
+ },
+ "calibration": {
+  "on": "22 December dashboard statics (in-sample)",
+  "spearman_score_vs_ctr": 0.5,
+  "spearman_score_vs_cost_vs_campaign": 0.42,
+  "note": "Fitted and tested on the same 22 statics, so these numbers flatter the model. Only out-of-sample predictions in predictions.json count."
+ },
+ "changelog": [
+  {
+   "date": "2026-12-21",
+   "version": "v1",
+   "change": "First weights, set by judgement from the December funnel analysis. Format dropped from the score because 9:16 vs 1:1 is confounded with the calendar winner."
+  }
+ ]
+}

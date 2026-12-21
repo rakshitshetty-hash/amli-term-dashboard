@@ -1,0 +1,44 @@
+[
+ {
+  "id": "H1",
+  "title": "Cheap placement means fake clicks",
+  "statement": "Statics bought at under half their campaign's CPM land under 80% of their campaign's click-to-site rate.",
+  "test": "placement",
+  "status": "open"
+ },
+ {
+  "id": "H2",
+  "title": "Copies don't get budget",
+  "statement": "Statics coded as copies of a live creative (distinct = 0) never reach ₹1L in a 7-day window.",
+  "test": "copies",
+  "status": "open"
+ },
+ {
+  "id": "H3",
+  "title": "Real faces stop the scroll",
+  "statement": "Statics with prominent real people (face = 2) have a higher median CTR relative to their campaign than statics with none (face = 0).",
+  "test": "faces",
+  "status": "open"
+ },
+ {
+  "id": "H4",
+  "title": "Showing the deadline beats stating it",
+  "statement": "Statics that show the reason to act (trigger = 2) have higher median CTR than those that only state it (trigger = 1).",
+  "test": "trigger",
+  "status": "open"
+ },
+ {
+  "id": "H5",
+  "title": "After the form, creative doesn't matter",
+  "statement": "Lead → qualified rate does not depend on placement quality: |correlation with CPM vs campaign| stays under 0.3.",
+  "test": "postform",
+  "status": "open"
+ },
+ {
+  "id": "H6",
+  "title": "The score predicts results",
+  "statement": "Pre-launch score ranks statics by cost vs campaign with Spearman ≥ 0.3, on statics with 15+ QQ-G.",
+  "test": "score",
+  "status": "open"
+ }
+]

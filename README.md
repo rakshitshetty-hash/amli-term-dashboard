@@ -83,3 +83,30 @@ A separate client-facing page, `public/creatives/index.html`, counting creatives
 - **Sync:** `apps-script/creatives/Code.gs` runs as a Google Apps Script under a HiveMinds login (public web apps are blocked on the Workspace). `syncToGitHub` reads the sheet and commits counts only (no ad names or links) to `public/creatives.json` when they change and at least once a day; `setupSchedule` runs it daily around 6 am and 6 pm IST. It needs a GitHub fine-grained token (this repo, Contents: read and write) saved as the `GITHUB_TOKEN` script property. Each commit redeploys Vercel.
 - The page reads `public/creatives.json`; Refresh reloads it. `API_URL` in the page stays empty unless the script is ever published as a public web app.
 - Classification rules (annual-deal list, Nano face types, HM AI tag) sit at the top of `Code.gs`.
+
+## Static insights (`/static-insights/`)
+
+A learning loop for statics: score every static before launch, record the call, grade it after launch, and re-test the hypotheses on every report. Data: Meta prospecting from the GA4 Term Consolidated Report, True to Value test campaigns (name contains `TTV`) excluded.
+
+**Daily routine** (attach the day's report in chat and say "daily static update"):
+
+```
+R=/mnt/user-data/uploads/<report>.xlsb
+python3 scripts/prospecting.py --report $R --out public/prospecting.json
+python3 scripts/creative_perf.py --report $R
+python3 scripts/static_insights.py --report $R
+git add public data && git commit -m "Daily static update" && git -c push.negotiate=true push origin main
+```
+
+Then:
+1. Code any statics the script lists as "needs coding": open the creative from Drive and add an entry to `data/static_model/features.json` (seven features, 0–2, plus a one-line note). Code them **before** looking at their results.
+2. Read the hypothesis results and the changes printed by the script, and report them.
+3. Only change `data/static_model/model.json` when graded predictions show a pattern, never to fit one static. Bump the version and add a changelog line. Old predictions keep the version they were made with.
+
+**Files**
+- `data/static_model/model.json`: weights, call thresholds, calibration, changelog.
+- `data/static_model/features.json`: feature codes per static (judgement, by eye).
+- `data/static_model/hypotheses.json`: hypotheses and their tests.
+- `data/static_model/predictions.json`: append-only log of calls. Never edit a call after it's made.
+- `data/static_model/history/<date>.json`: daily snapshot for day-to-day changes.
+- `public/static-insights.json`: everything the page shows.

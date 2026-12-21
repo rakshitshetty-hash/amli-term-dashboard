@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Static insights — Axis Max Life Term</title>
+<style>
+  :root{--ink:#1c1f24;--muted:#6b7079;--line:#e4e2dc;--bg:#f7f6f2;--card:#fff;--brand:#97144d;--brand-soft:#f3e3ea;--video:#1f5f8b;--video-soft:#e2edf5;
+        --good:#1e7b45;--good-soft:#e3f2e8;--warn:#9a6a00;--warn-soft:#fbf1d9;--bad:#b3261e;--bad-soft:#fbe6e3}
+  *{box-sizing:border-box;min-width:0}
+  body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif}
+  .wrap{max-width:1080px;margin:0 auto;padding:28px 20px 56px}
+  .top-tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:-8px 0 22px;overflow-x:auto}
+  .top-tab{color:var(--muted);text-decoration:none;font-weight:600;font-size:15px;padding:10px 16px;border-bottom:3px solid transparent;white-space:nowrap}
+  .top-tab[aria-current=page]{color:var(--ink);border-color:var(--brand)}
+  header{border-bottom:2px solid var(--ink);padding-bottom:14px;margin-bottom:8px}
+  .eyebrow{font-size:12px;color:var(--muted);margin:0 0 4px}
+  h1{font-size:26px;margin:0;font-weight:650}
+  h2{font-size:18px;margin:34px 0 4px}
+  .sub{color:var(--muted);font-size:14px;margin:0 0 14px}
+  .stamp{font-size:13px;color:var(--muted);margin:8px 0 18px}
+  .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
+  .tile{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 16px}
+  .tile .k{font-size:13px;color:var(--muted)}.tile .v{font-size:28px;font-weight:650;margin-top:2px;font-variant-numeric:tabular-nums}
+  .tile .n{font-size:12px;color:var(--muted)}
+  .hyp{display:grid;gap:8px}
+  .h{background:var(--card);border:1px solid var(--line);border-left-width:4px;border-radius:6px;padding:12px 14px;display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px}
+  .h.holding{border-left-color:var(--good)}.h.broken{border-left-color:var(--bad)}.h.testing{border-left-color:#b9b6ad}
+  .pill{display:inline-block;font-size:12px;font-weight:650;padding:3px 9px;border-radius:999px;white-space:nowrap}
+  .p-holding{background:var(--good-soft);color:var(--good)}.p-broken{background:var(--bad-soft);color:var(--bad)}.p-testing{background:#efeee9;color:var(--muted)}
+  .h b{display:block}.h p{margin:2px 0 0;font-size:14px}.h .ev{color:var(--muted)}
+  table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums;background:var(--card)}
+  th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}
+  th:first-child,td:first-child{text-align:left}
+  thead th{font-size:12px;color:var(--muted);font-weight:600;background:var(--bg);position:sticky;top:0}
+  td.l{text-align:left}
+  .scroll{overflow-x:auto;border:1px solid var(--line);border-radius:6px}
+  .sc{display:inline-block;min-width:38px;text-align:center;font-weight:650;border-radius:4px;padding:2px 6px}
+  .s-hi{background:var(--good-soft);color:var(--good)}.s-mid{background:var(--warn-soft);color:var(--warn)}.s-lo{background:var(--bad-soft);color:var(--bad)}
+  .dots{display:inline-flex;gap:3px}.dots i{width:9px;height:9px;border-radius:2px;background:#e4e2dc;display:inline-block}.dots i.d1{background:#c9a35a}.dots i.d2{background:var(--good)}
+  .note{color:var(--muted);font-size:13px;max-width:380px;text-align:left}
+  .yes{color:var(--good);font-weight:650}.no{color:var(--muted)}
+  .ok{color:var(--good)}.miss{color:var(--bad)}
+  .out{font-size:12px;font-weight:650;padding:3px 8px;border-radius:4px;white-space:nowrap}
+  .o-hit{background:var(--good-soft);color:var(--good)}.o-scaledexp{background:var(--warn-soft);color:var(--warn)}.o-starved{background:var(--video-soft);color:var(--video)}.o-expensive{background:var(--bad-soft);color:var(--bad)}.o-early{background:#efeee9;color:var(--muted)}
+  .filters{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+  .filters button{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:999px;cursor:pointer;min-height:34px}
+  .filters button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .chg{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:10px 14px;font-size:14px}
+  details{margin-top:10px}summary{cursor:pointer;font-weight:600;min-height:30px}
+  .model{font-size:14px}.model table{font-size:13px}
+  footer{margin-top:30px;font-size:12px;color:var(--muted)}
+  @media(max-width:600px){h1{font-size:21px}.h{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top-tabs" aria-label="Views">
+    <a class="top-tab" href="/creatives/#received">Creatives Received</a>
+    <a class="top-tab" href="/creatives/#reels">Reels</a>
+    <a class="top-tab" href="/creatives/#statics">Statics</a>
+    <a class="top-tab" href="/creatives/#feedback">Feedback</a>
+    <a class="top-tab" href="/static-insights/" aria-current="page">Static insights</a>
+  </nav>
+  <header>
+    <p class="eyebrow">Axis Max Life × HiveMinds · Term · Meta prospecting</p>
+    <h1>Static insights</h1>
+  </header>
+  <p class="stamp" id="stamp">Loading…</p>
+
+  <section class="tiles" id="tiles"></section>
+
+  <h2>What changed since the last report</h2>
+  <div class="chg" id="chg">—</div>
+
+  <h2>Hypotheses</h2>
+  <p class="sub">Each one is written before the data comes in and re-tested on every report. A broken hypothesis stays on the page.</p>
+  <div class="hyp" id="hyp"></div>
+
+  <h2>Pre-launch scores</h2>
+  <p class="sub">Statics in the tracker that haven't run yet, scored from the creative. Each call is recorded the day it's made and graded 14 days after launch.</p>
+  <div class="scroll"><table><thead><tr><th>Static</th><th>Score</th><th>Will scale?</th><th>Beats its campaign?</th><th style="text-align:left">Face · offer · trigger · clean · photo · new</th><th style="text-align:left">Read</th></tr></thead><tbody id="pre"></tbody></table></div>
+
+  <h2>Live statics</h2>
+  <p class="sub">Compared with the statics in the campaigns each one ran in. Your test: ₹1L in some 7 days in a row at ₹4,100 or less per QQ-G.</p>
+  <div class="filters" id="flt"></div>
+  <div class="scroll"><table><thead><tr><th>Static</th><th>Outcome</th><th>Score</th><th>Spend</th><th>QQ-G</th><th>Per QQ-G</th><th>Campaign</th><th>Best 7-day spend</th><th>CTR vs campaign</th><th>Click → site vs campaign</th><th>Confidence</th></tr></thead><tbody id="live"></tbody></table></div>
+
+  <h2>Prediction record</h2>
+  <p class="sub">Every call the model has made, and how it turned out. Only calls made before launch count toward accuracy.</p>
+  <div class="scroll"><table><thead><tr><th>Static</th><th>Called on</th><th>Model</th><th>Score</th><th>Scale call</th><th>Actual</th><th>Efficient call</th><th>Actual</th><th>State</th></tr></thead><tbody id="preds"></tbody></table></div>
+
+  <h2>How the score works</h2>
+  <div class="model" id="model"></div>
+
+  <footer id="foot"></footer>
+</div>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const inr=v=>v==null?'—':'₹'+Math.round(v).toLocaleString('en-IN');
+const OUT={hit:'Hit',scaledexp:'Scaled, too expensive',starved:'Efficient, no spend',expensive:'Expensive, small',early:'Too early'};
+const ST={waiting:'Not live yet',running:'Live, under 7 days',interim:'7–13 days (interim)',graded:'Graded at 14 days'};
+const sc=s=>s==null?'<span class="no">needs coding</span>':`<span class="sc ${s>=70?'s-hi':s>=55?'s-mid':'s-lo'}">${s}</span>`;
+const dots=f=>f?`<span class="dots" title="face ${f.face}, offer ${f.offer}, trigger ${f.trigger}, clean ${f.clean}, photo ${f.photo}, new ${f.distinct}">${['face','offer','trigger','clean','photo','distinct'].map(k=>`<i class="d${f[k]}"></i>`).join('')}</span>`:'';
+const rel=(r,k)=>r.bench&&r.bench[k]&&r.funnel[k]!=null?r.funnel[k]/r.bench[k]:null;
+const pct=x=>x==null?'—':((x>=1?'+':'')+Math.round((x-1)*100)+'%');
+const yn=(b,cls)=>b==null?'—':`<span class="${cls??(b?'yes':'no')}">${b?'Yes':'No'}</span>`;
+fetch('/static-insights.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(D=>{
+  const S=D.statics,live=S.filter(s=>s.live),pre=S.filter(s=>!s.live);
+  $('stamp').innerHTML=`Data to <b>${esc(D.as_of)}</b> from ${esc(D.source)} · model ${esc(D.model.version)} · ${live.length} live, ${pre.length} not yet live. True to Value test campaigns excluded.`;
+  const A=D.accuracy.graded,I=D.accuracy.interim;
+  const accTxt=a=>a.n?`${a.scale}/${a.n}`:'—';
+  $('tiles').innerHTML=[
+    ['Pre-launch calls on record',D.predictions.filter(p=>!p.live_at_call).length,'waiting to go live or be graded'],
+    ['Scale calls right',accTxt(A),A.n?'graded at 14 days':'none graded yet'],
+    ['Efficiency calls right',A.n?`${A.efficient}/${A.n}`:'—',I.n?`interim: ${I.efficient}/${I.n}`:'none graded yet'],
+    ['Hypotheses holding',`${D.hypotheses.filter(h=>h.status==='holding').length}/${D.hypotheses.length}`,`${D.hypotheses.filter(h=>h.status==='broken').length} broken, ${D.hypotheses.filter(h=>h.status==='testing').length} still testing`]
+  ].map(([k,v,n])=>`<div class="tile"><div class="k">${k}</div><div class="v">${esc(v)}</div><div class="n">${esc(n)}</div></div>`).join('');
+  $('chg').innerHTML=!D.previous?'First run. Changes will show from the next report.':(D.changes.length?D.changes.map(c=>`${esc(c.name)}: ${esc(OUT[c.was]||c.was)} → <b>${esc(OUT[c.now]||c.now)}</b>`).join('<br>'):`No outcome changes since ${esc(D.previous)}.`)+(D.hypotheses.filter(h=>h.was&&h.was!==h.status).map(h=>`<br>${h.id} moved from ${h.was} to <b>${h.status}</b>`).join(''));
+  $('hyp').innerHTML=D.hypotheses.map(h=>`<div class="h ${h.status}"><div><span class="pill p-${h.status}">${h.status==='holding'?'Holding':h.status==='broken'?'Broken':'Testing'}</span><div class="note" style="margin-top:6px">${h.id}</div></div><div><b>${esc(h.title)}</b><p>${esc(h.statement)}</p><p class="ev">${esc(h.evidence)}</p></div></div>`).join('');
+  const P=D.predictions.reduce((o,p)=>(o[p.key]=p,o),{});
+  $('pre').innerHTML=pre.sort((a,b)=>(b.score??-1)-(a.score??-1)).map(s=>{const p=P[s.key];return `<tr><td>${esc(s.name)}<div class="note">${esc(s.lang)} · ${esc(s.owner)}${s.fmt===0?' · landscape asset':''}</div></td><td>${sc(s.score)}</td><td>${yn(p?.scale)}</td><td>${yn(p?.efficient)}</td><td class="l">${dots(s.features)}</td><td class="note">${esc(s.note)}</td></tr>`}).join('');
+  const order=['hit','scaledexp','starved','expensive','early'];let f='all';
+  const drawLive=()=>{$('live').innerHTML=live.filter(s=>f==='all'||s.outcome===f).sort((a,b)=>order.indexOf(a.outcome)-order.indexOf(b.outcome)||b.spend-a.spend).map(s=>`<tr><td>${esc(s.name)}<div class="note">${esc(s.lang)} · ${s.days} days</div></td><td><span class="out o-${s.outcome}">${OUT[s.outcome]}</span></td><td>${sc(s.score)}</td><td>${inr(s.spend)}</td><td>${s.qqg}</td><td>${inr(s.funnel.cp)}</td><td>${inr(s.bench.cp)}</td><td>${inr(s.peak7)}</td><td class="${(rel(s,'ctr')??1)>=1?'ok':'miss'}">${pct(rel(s,'ctr'))}</td><td class="${(rel(s,'land')??1)>=1?'ok':'miss'}">${pct(rel(s,'land'))}</td><td>${s.conf} (${s.qqg})</td></tr>`).join('');
+    [...$('flt').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f))};
+  $('flt').innerHTML=[['all','All']].concat(order.filter(o=>live.some(s=>s.outcome===o)).map(o=>[o,OUT[o]])).map(([k,l])=>`<button data-f="${k}">${esc(l)} (${k==='all'?live.length:live.filter(s=>s.outcome===k).length})</button>`).join('');
+  $('flt').onclick=e=>{const b=e.target.closest('button');if(b){f=b.dataset.f;drawLive()}};drawLive();
+  $('preds').innerHTML=D.predictions.slice().sort((a,b)=>(a.state==='graded'?0:a.state==='interim'?1:a.state==='running'?2:3)-(b.state==='graded'?0:b.state==='interim'?1:b.state==='running'?2:3)).map(p=>{const a=p.actual,g=a&&p.state!=='running';const m=(x,y)=>!g?'—':`<span class="${x===y?'ok':'miss'}">${y?'Yes':'No'}</span>`;return `<tr><td>${esc(p.name)}${p.live_at_call?'<div class="note">called while already live; not counted</div>':''}</td><td>${esc(p.made)}</td><td>${esc(p.model)}</td><td>${p.score}</td><td>${yn(p.scale)}</td><td>${m(p.scale,a?.scale)}</td><td>${yn(p.efficient)}</td><td>${m(p.efficient,a?.efficient)}</td><td>${ST[p.state]}</td></tr>`}).join('');
+  const M=D.model;
+  $('model').innerHTML=`<p>Score out of 100 = ${Object.entries(M.weights).map(([k,v])=>`${esc(k)} ${v}`).join(' + ')} (each feature coded 0, 1 or 2 from the creative). ${esc(M.calls.scale)} ${esc(M.calls.efficient)}</p>
+   <p><b>How good is it?</b> ${esc(M.calibration.note)} In-sample on ${esc(M.calibration.on)}: Spearman ${M.calibration.spearman_score_vs_ctr} with CTR, ${M.calibration.spearman_score_vs_cost_vs_campaign} with cost vs campaign.</p>
+   <details><summary>Feature definitions</summary><div class="scroll"><table><tbody>${Object.entries(M.features).map(([k,v])=>`<tr><td>${esc(k)}</td><td class="l">${esc(v)}</td></tr>`).join('')}</tbody></table></div></details>
+   <details><summary>Model changes</summary><div class="scroll"><table><tbody>${M.changelog.map(c=>`<tr><td>${esc(c.date)}</td><td>${esc(c.version)}</td><td class="l">${esc(c.change)}</td></tr>`).join('')}</tbody></table></div></details>`;
+  $('foot').textContent=`Built ${D.generated} from the GA4 Term Consolidated Report. Feature codes are judgement, made by eye from each creative; the funnel numbers are not.`;
+}).catch(()=>{$('stamp').textContent='Could not load /static-insights.json.'});
+}
+</script>
+</body>
+</html>

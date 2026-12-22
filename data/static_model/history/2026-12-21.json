@@ -1,0 +1,719 @@
+{
+ "as_of": "2026-12-21",
+ "statics": [
+  {
+   "key": "2026-12-w3|Father_daughter_cricket",
+   "name": "Father_daughter_cricket",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 72,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w3|Christmas_family",
+   "name": "Christmas_family",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 65,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w3|Cartoon_family",
+   "name": "Cartoon_family",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 52,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w3|Father_daughter_baking",
+   "name": "Father_daughter_baking",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 65,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w3|Family_top",
+   "name": "Family_top",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 72,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w3|Family_painting",
+   "name": "Family_painting",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 65,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w3|Family_baby",
+   "name": "Family_baby",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 72,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w3|Holiday_sweater",
+   "name": "Holiday_sweater",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 32,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w3|Holiday_snow_globe",
+   "name": "Holiday_snow_globe",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 25,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w3|holiday_RS",
+   "name": "holiday_RS",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 58,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w2|Mother son ship",
+   "name": "Mother son ship",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 72,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w2|3 price market",
+   "name": "3 price market",
+   "live": true,
+   "spend": 83437,
+   "qqg": 16,
+   "outcome": "early",
+   "score": 42,
+   "cost_idx": 0.94,
+   "peak7": 83437
+  },
+  {
+   "key": "2026-12-w2|Baby hands",
+   "name": "Baby hands",
+   "live": true,
+   "spend": 19307,
+   "qqg": 4,
+   "outcome": "early",
+   "score": 65,
+   "cost_idx": 1.01,
+   "peak7": 19307
+  },
+  {
+   "key": "2026-12-w2|Family book",
+   "name": "Family book",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 72,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w2|Family painting",
+   "name": "Family painting",
+   "live": true,
+   "spend": 3224,
+   "qqg": 0,
+   "outcome": "early",
+   "score": 58,
+   "cost_idx": null,
+   "peak7": 3224
+  },
+  {
+   "key": "2026-12-w2|Family weaving",
+   "name": "Family weaving",
+   "live": true,
+   "spend": 82645,
+   "qqg": 23,
+   "outcome": "early",
+   "score": 58,
+   "cost_idx": 1.36,
+   "peak7": 82645
+  },
+  {
+   "key": "2026-12-w2|Morning coffee",
+   "name": "Morning coffee",
+   "live": true,
+   "spend": 490,
+   "qqg": 0,
+   "outcome": "early",
+   "score": 58,
+   "cost_idx": null,
+   "peak7": 490
+  },
+  {
+   "key": "2026-12-w2|Family ship",
+   "name": "Family ship",
+   "live": true,
+   "spend": 548,
+   "qqg": 0,
+   "outcome": "early",
+   "score": 72,
+   "cost_idx": null,
+   "peak7": 548
+  },
+  {
+   "key": "2026-12-w2|Phone wife & daughter",
+   "name": "Phone wife & daughter",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 80,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w2|Tiffin service",
+   "name": "Tiffin service",
+   "live": true,
+   "spend": 23418,
+   "qqg": 4,
+   "outcome": "early",
+   "score": 58,
+   "cost_idx": 0.83,
+   "peak7": 23418
+  },
+  {
+   "key": "2026-12-w2|Family all 3 prices)",
+   "name": "Family all 3 prices)",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 42,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w2|Family 3 price proposition",
+   "name": "Family 3 price proposition",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 58,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w2|Father daughter cycle",
+   "name": "Father daughter cycle",
+   "live": true,
+   "spend": 41437,
+   "qqg": 6,
+   "outcome": "early",
+   "score": 65,
+   "cost_idx": 0.71,
+   "peak7": 41437
+  },
+  {
+   "key": "2026-12-w2|Family waterfall",
+   "name": "Family waterfall",
+   "live": true,
+   "spend": 50792,
+   "qqg": 8,
+   "outcome": "early",
+   "score": 50,
+   "cost_idx": 0.77,
+   "peak7": 50792
+  },
+  {
+   "key": "2026-12-w2|Family umbrella",
+   "name": "Family umbrella",
+   "live": true,
+   "spend": 31781,
+   "qqg": 3,
+   "outcome": "expensive",
+   "score": 50,
+   "cost_idx": 0.62,
+   "peak7": 31781
+  },
+  {
+   "key": "2026-12-w2|Bengali_theatre",
+   "name": "Bengali_theatre",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 72,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w2|Winter light blue",
+   "name": "Winter light blue",
+   "live": true,
+   "spend": 625854,
+   "qqg": 132,
+   "outcome": "scaledexp",
+   "score": 40,
+   "cost_idx": 1.03,
+   "peak7": 606305
+  },
+  {
+   "key": "2026-12-w2|Winter RS",
+   "name": "Winter RS",
+   "live": true,
+   "spend": 10324,
+   "qqg": 1,
+   "outcome": "expensive",
+   "score": 42,
+   "cost_idx": 0.47,
+   "peak7": 10324
+  },
+  {
+   "key": "2026-12-w2|Winter dark",
+   "name": "Winter dark",
+   "live": true,
+   "spend": 506308,
+   "qqg": 113,
+   "outcome": "scaledexp",
+   "score": 40,
+   "cost_idx": 1.02,
+   "peak7": 486800
+  },
+  {
+   "key": "2026-12-w2|Revamped_regional_family",
+   "name": "Revamped_regional_family",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 82,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w2|Revamped_0%_gst",
+   "name": "Revamped_0%_gst",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 68,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w2|Bengali_figurine_light",
+   "name": "Bengali_figurine_light",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 58,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w2|Hindi (unnamed) · page curl",
+   "name": "Hindi (unnamed) · page curl",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 58,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w2|Hindi_family · wallet",
+   "name": "Hindi_family · wallet",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 72,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w2|Pink_city",
+   "name": "Pink_city",
+   "live": true,
+   "spend": 20117,
+   "qqg": 3,
+   "outcome": "early",
+   "score": 50,
+   "cost_idx": 0.68,
+   "peak7": 20117
+  },
+  {
+   "key": "2026-12-w2|Kannada_figurine",
+   "name": "Kannada_figurine",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 48,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w2|Kannada_stitching",
+   "name": "Kannada_stitching",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 65,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w2|Malayalam_figurine",
+   "name": "Malayalam_figurine",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 40,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w2|Tamil_family · doorway",
+   "name": "Tamil_family · doorway",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 82,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w2|Telugu_art",
+   "name": "Telugu_art",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 40,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w2|Telugu_figurine",
+   "name": "Telugu_figurine",
+   "live": true,
+   "spend": 75399,
+   "qqg": 7,
+   "outcome": "expensive",
+   "score": 48,
+   "cost_idx": 0.61,
+   "peak7": 75399
+  },
+  {
+   "key": "2026-12-w1|English_silhouette_1",
+   "name": "English_silhouette_1",
+   "live": true,
+   "spend": 24189,
+   "qqg": 7,
+   "outcome": "starved",
+   "score": 58,
+   "cost_idx": 1.43,
+   "peak7": 24189
+  },
+  {
+   "key": "2026-12-w1|English_stairs_2",
+   "name": "English_stairs_2",
+   "live": true,
+   "spend": 49,
+   "qqg": 0,
+   "outcome": "expensive",
+   "score": 65,
+   "cost_idx": null,
+   "peak7": 49
+  },
+  {
+   "key": "2026-12-w1|English_pricing_3",
+   "name": "English_pricing_3",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 58,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w1|English_bus_4",
+   "name": "English_bus_4",
+   "live": true,
+   "spend": 8315,
+   "qqg": 1,
+   "outcome": "expensive",
+   "score": 52,
+   "cost_idx": 0.59,
+   "peak7": 8300
+  },
+  {
+   "key": "2026-12-w1|English_domino_5",
+   "name": "English_domino_5",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 65,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w1|Telugu_calendar",
+   "name": "Telugu_calendar",
+   "live": true,
+   "spend": 99036,
+   "qqg": 19,
+   "outcome": "expensive",
+   "score": 60,
+   "cost_idx": 0.94,
+   "peak7": 60762
+  },
+  {
+   "key": "2026-12-w1|Tamil_ring_1",
+   "name": "Tamil_ring_1",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 58,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w1|Tamil_calendar_2",
+   "name": "Tamil_calendar_2",
+   "live": true,
+   "spend": 9857,
+   "qqg": 1,
+   "outcome": "expensive",
+   "score": 50,
+   "cost_idx": 0.5,
+   "peak7": 8630
+  },
+  {
+   "key": "2026-12-w1|Marathi_silhouette_1",
+   "name": "Marathi_silhouette_1",
+   "live": true,
+   "spend": 38105,
+   "qqg": 9,
+   "outcome": "starved",
+   "score": 48,
+   "cost_idx": 1.1,
+   "peak7": 38105
+  },
+  {
+   "key": "2026-12-w1|Marathi_cloth_2",
+   "name": "Marathi_cloth_2",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 58,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w1|Marathi_calendar_3",
+   "name": "Marathi_calendar_3",
+   "live": true,
+   "spend": 11331,
+   "qqg": 1,
+   "outcome": "expensive",
+   "score": 35,
+   "cost_idx": 0.43,
+   "peak7": 7184
+  },
+  {
+   "key": "2026-12-w1|Malayalam_family_2",
+   "name": "Malayalam_family_2",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 90,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w1|Malayalam_calendar_2",
+   "name": "Malayalam_calendar_2",
+   "live": true,
+   "spend": 44626,
+   "qqg": 8,
+   "outcome": "starved",
+   "score": 68,
+   "cost_idx": 1.18,
+   "peak7": 41800
+  },
+  {
+   "key": "2026-12-w1|Kannada_calendar_1",
+   "name": "Kannada_calendar_1",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 60,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w1|Kannada_2",
+   "name": "Kannada_2",
+   "live": true,
+   "spend": 5786,
+   "qqg": 1,
+   "outcome": "early",
+   "score": 72,
+   "cost_idx": 0.84,
+   "peak7": 5786
+  },
+  {
+   "key": "2026-12-w1|Kannada_bus",
+   "name": "Kannada_bus",
+   "live": false,
+   "spend": null,
+   "qqg": null,
+   "outcome": null,
+   "score": 52,
+   "cost_idx": null,
+   "peak7": null
+  },
+  {
+   "key": "2026-12-w1|Hindi_bus",
+   "name": "Hindi_bus",
+   "live": true,
+   "spend": 137249,
+   "qqg": 16,
+   "outcome": "scaledexp",
+   "score": 40,
+   "cost_idx": 0.53,
+   "peak7": 129246
+  },
+  {
+   "key": "2026-12-w1|Hindi_calendar",
+   "name": "Hindi_calendar",
+   "live": true,
+   "spend": 983499,
+   "qqg": 262,
+   "outcome": "hit",
+   "score": 92,
+   "cost_idx": 1.21,
+   "peak7": 808416
+  },
+  {
+   "key": "2026-12-w1|Hindi_family",
+   "name": "Hindi_family",
+   "live": true,
+   "spend": 33461,
+   "qqg": 7,
+   "outcome": "starved",
+   "score": 75,
+   "cost_idx": 1.03,
+   "peak7": 33461
+  },
+  {
+   "key": "2026-12-w1|Bengali_calendar",
+   "name": "Bengali_calendar",
+   "live": true,
+   "spend": 466,
+   "qqg": 0,
+   "outcome": "expensive",
+   "score": 60,
+   "cost_idx": null,
+   "peak7": 466
+  },
+  {
+   "key": "2026-12-w1|Bengali_family",
+   "name": "Bengali_family",
+   "live": true,
+   "spend": 4604,
+   "qqg": 0,
+   "outcome": "expensive",
+   "score": 55,
+   "cost_idx": null,
+   "peak7": 4604
+  }
+ ],
+ "hypotheses": [
+  {
+   "id": "H1",
+   "status": "broken",
+   "evidence": "4 of 6 cheap-placement statics land under 80% of their campaign (Family weaving, Family waterfall, Family umbrella, Hindi_bus). Not: Telugu_figurine, Marathi_silhouette_1."
+  },
+  {
+   "id": "H2",
+   "status": "holding",
+   "evidence": "None of 8 copies reached ₹1L in a week."
+  },
+  {
+   "id": "H3",
+   "status": "holding",
+   "evidence": "Median CTR vs campaign: 1.25× with real faces (3), 0.70× without (6)."
+  },
+  {
+   "id": "H4",
+   "status": "holding",
+   "evidence": "Median CTR 0.50% when the deadline is shown (3), 0.41% when only stated (5)."
+  },
+  {
+   "id": "H5",
+   "status": "broken",
+   "evidence": "Correlation between placement price and lead → qualified: -0.53 across 15 statics."
+  },
+  {
+   "id": "H6",
+   "status": "holding",
+   "evidence": "Spearman 0.37 between score and cost vs campaign across 7 statics."
+  }
+ ]
+}

@@ -694,5 +694,53 @@
   "note": "A Bengali actor in costume holding a chhau mask; \"many characters, one you the family trusts\". Strong face looking at the viewer, ₹2CR dominant.",
   "coded": "2026-12-21",
   "stage": "pre-launch"
+ },
+ "2026-12-w2|Family painting": {
+  "face": 1,
+  "offer": 2,
+  "trigger": 0,
+  "clean": 1,
+  "photo": 2,
+  "distinct": 1,
+  "fmt": 2,
+  "note": "A family painting wooden toys around a large ₹2 Cr and ₹892 medallion. The people look at their craft, the background is busy, and no reason to act now is given.",
+  "coded": "2026-12-22",
+  "stage": "live"
+ },
+ "2026-12-w1|English_stairs_2": {
+  "face": 1,
+  "offer": 2,
+  "trigger": 1,
+  "clean": 1,
+  "photo": 1,
+  "distinct": 2,
+  "fmt": 1,
+  "note": "A small figure on a staircase block carrying ₹2 Cr. The time cue is in the copy (buy earlier, quarterly revision), and the stairs need a moment to read.",
+  "coded": "2026-12-22",
+  "stage": "live"
+ },
+ "2026-12-w1|Bengali_calendar": {
+  "face": 0,
+  "offer": 2,
+  "trigger": 2,
+  "clean": 2,
+  "photo": 1,
+  "distinct": 0,
+  "fmt": 1,
+  "note": "The Bengali version of the calendar page: large ₹2 Cr, ₹892 a month and a page about to turn. No people.",
+  "coded": "2026-12-22",
+  "stage": "live"
+ },
+ "2026-12-w1|Bengali_family": {
+  "face": 1,
+  "offer": 2,
+  "trigger": 1,
+  "clean": 2,
+  "photo": 0,
+  "distinct": 1,
+  "fmt": 1,
+  "note": "An embroidered family and house above a large ₹2 Cr. The offer is clear, the art is stitched rather than photographic, and the time cue is copy only.",
+  "coded": "2026-12-22",
+  "stage": "live"
  }
 }

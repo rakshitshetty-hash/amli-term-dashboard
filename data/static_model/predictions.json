@@ -144,9 +144,9 @@
   "state": "running",
   "actual": {
    "scale": false,
-   "efficient": true,
-   "days": 3,
-   "qqg": 8
+   "efficient": false,
+   "days": 4,
+   "qqg": 16
   }
  },
  {
@@ -162,9 +162,9 @@
   "state": "running",
   "actual": {
    "scale": false,
-   "efficient": false,
-   "days": 3,
-   "qqg": 3
+   "efficient": true,
+   "days": 4,
+   "qqg": 4
   }
  },
  {
@@ -193,8 +193,8 @@
   "actual": {
    "scale": false,
    "efficient": true,
-   "days": 3,
-   "qqg": 12
+   "days": 4,
+   "qqg": 23
   }
  },
  {
@@ -207,7 +207,13 @@
   "efficient": false,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": false,
+   "days": 1,
+   "qqg": 0
+  }
  },
  {
   "key": "2026-12-w2|Family ship",
@@ -219,7 +225,13 @@
   "efficient": true,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": false,
+   "days": 1,
+   "qqg": 0
+  }
  },
  {
   "key": "2026-12-w2|Phone wife & daughter",
@@ -247,7 +259,7 @@
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 5,
+   "days": 6,
    "qqg": 4
   }
  },
@@ -289,7 +301,7 @@
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 5,
+   "days": 6,
    "qqg": 6
   }
  },
@@ -307,7 +319,7 @@
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 5,
+   "days": 6,
    "qqg": 8
   }
  },
@@ -321,11 +333,11 @@
   "efficient": false,
   "live_at_call": true,
   "days_at_call": 6,
-  "state": "running",
+  "state": "interim",
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 6,
+   "days": 7,
    "qqg": 3
   }
  },
@@ -415,7 +427,7 @@
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 5,
+   "days": 6,
    "qqg": 3
   }
  },
@@ -561,7 +573,13 @@
   "efficient": true,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": false,
+   "days": 1,
+   "qqg": 1
+  }
  },
  {
   "key": "2026-12-w1|Kannada_bus",
@@ -574,5 +592,23 @@
   "live_at_call": false,
   "days_at_call": 0,
   "state": "waiting"
+ },
+ {
+  "key": "2026-12-w2|Family painting",
+  "name": "Family painting",
+  "made": "2026-12-21",
+  "model": "v1",
+  "score": 58,
+  "scale": false,
+  "efficient": false,
+  "live_at_call": true,
+  "days_at_call": 4,
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": false,
+   "days": 4,
+   "qqg": 0
+  }
  }
 ]

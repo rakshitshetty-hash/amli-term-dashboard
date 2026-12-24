@@ -34,7 +34,7 @@ for c in ['Cost', 'Leads', 'QL', 'QQ-G']:
     m[c] = pd.to_numeric(m[c], errors='coerce').fillna(0)
 last = m.dt.max()
 
-norm = lambda s: re.sub(r'[^a-z0-9]', '', str(s).lower())
+norm = lambda s: re.sub(r'[^a-z0-9]', '', str(s).lower().replace('&', 'and'))
 def launch(ad):
     t = re.search(r'(\d{8})\D*$', ad)  # tolerates '-Copy', '– Copy', mojibake dashes
     d = pd.to_datetime(t.group(1), format='%d%m%Y', errors='coerce') if t else pd.NaT
@@ -43,15 +43,19 @@ ads = pd.DataFrame({'ad': m['Ad Name'].unique()})
 ads['n'] = ads.ad.map(norm)
 ads['parts'] = ads.ad.map(lambda s: {norm(x) for x in re.split(r'[_ ]', s) if x})
 ads['launch'] = ads.ad.map(launch)
+ads['moving'] = ads.parts.map(lambda p: bool(p & {'video', 'gif'}))
 
 manual = json.load(open(a.map)) if os.path.exists(a.map) else {}
 weekly = json.load(open(a.weekly))
 
-GENERIC = {'family', 'revamped', 'winter', 'phone', 'mother', 'father', 'morning'}
+GENERIC = {'family', 'revamped', 'winter', 'phone', 'mother', 'father', 'morning',
+           'light', 'dark', 'whiteboard', 'cartoon'}
 
-def match(row):
+def match(row, kind):
     since = pd.Timestamp(row['at']).tz_localize(None).normalize() - pd.Timedelta(days=7)
     cand = ads[ads.launch.isna() | (ads.launch >= since)]
+    if kind == 'statics':  # a static never takes a video or GIF ad's numbers
+        cand = cand[~cand.moving]
     if row['name'] in manual:
         keys = [norm(k) for k in manual[row['name']]]
         return cand[cand.n.map(lambda n: any(k in n for k in keys))].ad.tolist()
@@ -72,11 +76,34 @@ def totals(d):
 
 out = {'as_of': last.strftime('%Y-%m-%d'), 'source': a.report.split('/')[-1], 'creatives': {}, 'unmatched': []}
 start = None
+
+# Same creative logged twice (same name, language and kind): each ad counts once, on the row
+# logged last before the ad launched (or the earliest row if all were logged after launch).
+found_by, groups = {}, {}
 for wk in weekly['weeks']:
     for kind in ('videos', 'statics'):
         for row in wk.get(kind, []):
-            found = match(row)
             key = f"{wk['id']}|{row['name']}"
+            found_by[key] = match(row, kind)
+            groups.setdefault((kind, norm(row['name']), norm(row['lang'])), []).append((pd.Timestamp(row['at']).tz_localize(None).normalize(), key))
+launched = dict(zip(ads.ad, ads.launch))
+for g in groups.values():
+    if len(g) < 2:
+        continue
+    g.sort()
+    for ad in {x for _, k in g for x in found_by[k]}:
+        owners = [(t, k) for t, k in g if ad in found_by[k]]
+        before = [k for t, k in owners if pd.notna(launched[ad]) and t <= launched[ad]]
+        keep = before[-1] if before else owners[0][1]
+        for _, k in owners:
+            if k != keep:
+                found_by[k].remove(ad)
+
+for wk in weekly['weeks']:
+    for kind in ('videos', 'statics'):
+        for row in wk.get(kind, []):
+            key = f"{wk['id']}|{row['name']}"
+            found = found_by[key]
             if not found:
                 out['unmatched'].append(key); continue
             d = m[m['Ad Name'].isin(found)]

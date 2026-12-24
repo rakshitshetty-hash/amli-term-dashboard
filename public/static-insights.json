@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-21",
- "source": "AMLI_GA4_Term_Consolidated_Report_22nd_Dec_2026.xlsx",
- "generated": "2026-12-22 12:06",
+ "as_of": "2026-12-22",
+ "source": "AMLI_GA4_Term_Consolidated_Report_23rd_Dec_2026.xlsx",
+ "generated": "2026-12-24 12:02",
  "model": {
   "version": "v1",
   "date": "2026-12-21",
@@ -45,16 +45,434 @@
   ]
  },
  "benchmark": {
-  "cpm": 234.62,
+  "cpm": 231.52,
   "ctr": 0.61,
-  "land": 59.43,
-  "s2l": 15.85,
-  "l2ql": 64.48,
-  "ql2q": 25.52,
-  "q2g": 49.97,
-  "cp": 4955.68
+  "land": 59.78,
+  "s2l": 16.0,
+  "l2ql": 64.47,
+  "ql2q": 25.41,
+  "q2g": 50.05,
+  "cp": 4879.98
  },
  "statics": [
+  {
+   "key": "2026-12-w4|Horse_toy",
+   "name": "Horse_toy",
+   "lang": "Kannada",
+   "owner": "Vitra.ai",
+   "week": "2026-12-w4",
+   "score": 55,
+   "features": {
+    "photo": 1,
+    "trigger": 0,
+    "face": 0,
+    "offer": 2,
+    "clean": 2,
+    "distinct": 2
+   },
+   "fmt": 1,
+   "note": "A striped Channapatna rocking horse under a large ₹2CR and ₹892. The offer reads first; a toy stands in for the child, with no person and no reason to act now.",
+   "live": false
+  },
+  {
+   "key": "2026-12-w4|Coorg",
+   "name": "Coorg",
+   "lang": "Kannada",
+   "owner": "Vitra.ai",
+   "week": "2026-12-w4",
+   "score": 58,
+   "features": {
+    "photo": 2,
+    "trigger": 0,
+    "face": 0,
+    "offer": 2,
+    "clean": 1,
+    "distinct": 2
+   },
+   "fmt": 2,
+   "note": "A coffee sapling at sunrise over Coorg hills, ₹2CR and ₹892 across the sky. The offer is large; the plant is a growth metaphor to decode, with no person.",
+   "live": false
+  },
+  {
+   "key": "2026-12-w4|Shield",
+   "name": "Shield",
+   "lang": "Marathi",
+   "owner": "Vitra.ai",
+   "week": "2026-12-w4",
+   "score": 48,
+   "features": {
+    "photo": 1,
+    "trigger": 0,
+    "face": 0,
+    "offer": 2,
+    "clean": 1,
+    "distinct": 2
+   },
+   "fmt": 2,
+   "note": "A Maratha shield on a rock beside ₹2CR and ₹892. Protection shown as an object; the shield is as big as the offer, with no person.",
+   "live": false
+  },
+  {
+   "key": "2026-12-w4|Train_3_price",
+   "name": "Train_3_price",
+   "lang": "Tamil",
+   "owner": "Vitra.ai",
+   "week": "2026-12-w4",
+   "score": 42,
+   "features": {
+    "photo": 2,
+    "trigger": 0,
+    "face": 0,
+    "offer": 1,
+    "clean": 1,
+    "distinct": 1
+   },
+   "fmt": 2,
+   "note": "The Nilgiri toy train below three equal price tiers. Six numbers share the space, no single offer and no person.",
+   "live": false
+  },
+  {
+   "key": "2026-12-w4|Coffee_dabra",
+   "name": "Coffee_dabra",
+   "lang": "Tamil",
+   "owner": "Vitra.ai",
+   "week": "2026-12-w4",
+   "score": 48,
+   "features": {
+    "photo": 1,
+    "trigger": 0,
+    "face": 0,
+    "offer": 2,
+    "clean": 2,
+    "distinct": 1
+   },
+   "fmt": 1,
+   "note": "Filter coffee in a steel tumbler under a large ₹2CR and ₹892. Clear offer and a familiar object; close to Morning coffee, with no person.",
+   "live": false
+  },
+  {
+   "key": "2026-12-w4|Light_blue_home",
+   "name": "Light_blue_home",
+   "lang": "Tamil",
+   "owner": "Vitra.ai",
+   "week": "2026-12-w4",
+   "score": 48,
+   "features": {
+    "photo": 1,
+    "trigger": 0,
+    "face": 0,
+    "offer": 2,
+    "clean": 1,
+    "distinct": 2
+   },
+   "fmt": 1,
+   "note": "A Tamil house under a glass dome in the rain, ₹2CR and ₹892 above. Protection as a metaphor; the offer is readable, with no person.",
+   "live": false
+  },
+  {
+   "key": "2026-12-w4|Bridge_3_price",
+   "name": "Bridge_3_price",
+   "lang": "Telugu",
+   "owner": "Vitra.ai",
+   "week": "2026-12-w4",
+   "score": 42,
+   "features": {
+    "photo": 2,
+    "trigger": 0,
+    "face": 0,
+    "offer": 1,
+    "clean": 1,
+    "distinct": 1
+   },
+   "fmt": 2,
+   "note": "A Hyderabad cable bridge below three price clouds. Same three-tier structure as Train_3_price, with no person.",
+   "live": false
+  },
+  {
+   "key": "2026-12-w4|Cheriyal_painting",
+   "name": "Cheriyal_painting",
+   "lang": "Telugu",
+   "owner": "Vitra.ai",
+   "week": "2026-12-w4",
+   "score": 55,
+   "features": {
+    "photo": 1,
+    "trigger": 0,
+    "face": 0,
+    "offer": 2,
+    "clean": 2,
+    "distinct": 2
+   },
+   "fmt": 0,
+   "note": "A Cheriyal scroll, paint bowls and brushes either side of ₹2CR and ₹892. The offer leads; the lead file is landscape, with no real person.",
+   "live": false
+  },
+  {
+   "key": "2026-12-w4|Metro_line",
+   "name": "Metro_line",
+   "lang": "Telugu",
+   "owner": "Vitra.ai",
+   "week": "2026-12-w4",
+   "score": 58,
+   "features": {
+    "photo": 2,
+    "trigger": 0,
+    "face": 0,
+    "offer": 2,
+    "clean": 1,
+    "distinct": 2
+   },
+   "fmt": 0,
+   "note": "Hyderabad Metro passing a patterned building, ₹2CR and ₹892 on the left. The building takes more space than the offer; the lead file is landscape.",
+   "live": false
+  },
+  {
+   "key": "2026-12-w4|Hindi_bombay",
+   "name": "Hindi_bombay",
+   "lang": "Hindi",
+   "owner": "Vitra.ai",
+   "week": "2026-12-w4",
+   "score": 58,
+   "features": {
+    "photo": 2,
+    "trigger": 0,
+    "face": 0,
+    "offer": 2,
+    "clean": 1,
+    "distinct": 2
+   },
+   "fmt": 1,
+   "note": "Marine Drive at dusk under ₹2 Cr and \"only ₹892 a month\". Clear offer over a busy skyline, with no person.",
+   "live": false
+  },
+  {
+   "key": "2026-12-w4|Wedding_knot",
+   "name": "Wedding_knot",
+   "lang": "English",
+   "owner": "Vitra.ai",
+   "week": "2026-12-w4",
+   "score": 65,
+   "features": {
+    "photo": 2,
+    "trigger": 0,
+    "face": 0,
+    "offer": 2,
+    "clean": 2,
+    "distinct": 2
+   },
+   "fmt": 2,
+   "note": "Two hands tying a wedding knot under a very large ₹2CR and ₹892. The offer dominates; the wedding gives relevance but no deadline, and no faces show.",
+   "live": false
+  },
+  {
+   "key": "2026-12-w4|Wedding_list",
+   "name": "Wedding_list",
+   "lang": "English",
+   "owner": "Vitra.ai",
+   "week": "2026-12-w4",
+   "score": 58,
+   "features": {
+    "photo": 1,
+    "trigger": 1,
+    "face": 0,
+    "offer": 2,
+    "clean": 1,
+    "distinct": 2
+   },
+   "fmt": 2,
+   "note": "A wedding checklist with term insurance left unticked, beside ₹2CR and ₹892. The gap prompts action without a deadline; the list and the offer share attention.",
+   "live": false
+  },
+  {
+   "key": "2026-12-w4|Malayalam_winter_dark",
+   "name": "Malayalam_winter_dark",
+   "lang": "Malayalam",
+   "owner": "FCB",
+   "week": "2026-12-w4",
+   "score": 32,
+   "features": {
+    "photo": 1,
+    "trigger": 0,
+    "face": 0,
+    "offer": 1,
+    "clean": 2,
+    "distinct": 0
+   },
+   "fmt": 2,
+   "note": "The Malayalam version of Winter dark: the three-tier rate card on navy paper-cut snow. No person and no reason to act now.",
+   "live": false
+  },
+  {
+   "key": "2026-12-w4|Malayalam_winter_light",
+   "name": "Malayalam_winter_light",
+   "lang": "Malayalam",
+   "owner": "FCB",
+   "week": "2026-12-w4",
+   "score": 32,
+   "features": {
+    "photo": 1,
+    "trigger": 0,
+    "face": 0,
+    "offer": 1,
+    "clean": 2,
+    "distinct": 0
+   },
+   "fmt": 2,
+   "note": "The Malayalam version of Winter light blue: the three-tier rate card by a frosted window. No person and no reason to act now.",
+   "live": false
+  },
+  {
+   "key": "2026-12-w4|Tamil_winter_dark",
+   "name": "Tamil_winter_dark",
+   "lang": "Tamil",
+   "owner": "FCB",
+   "week": "2026-12-w4",
+   "score": 32,
+   "features": {
+    "photo": 1,
+    "trigger": 0,
+    "face": 0,
+    "offer": 1,
+    "clean": 2,
+    "distinct": 0
+   },
+   "fmt": 1,
+   "note": "The Tamil version of Winter dark: the three-tier rate card on navy paper-cut snow. No person and no reason to act now.",
+   "live": false
+  },
+  {
+   "key": "2026-12-w4|Tamil_winter_light",
+   "name": "Tamil_winter_light",
+   "lang": "Tamil",
+   "owner": "FCB",
+   "week": "2026-12-w4",
+   "score": 32,
+   "features": {
+    "photo": 1,
+    "trigger": 0,
+    "face": 0,
+    "offer": 1,
+    "clean": 2,
+    "distinct": 0
+   },
+   "fmt": 1,
+   "note": "The Tamil version of Winter light blue: the three-tier rate card by a frosted window. No person and no reason to act now.",
+   "live": false
+  },
+  {
+   "key": "2026-12-w4|Telugu_winter_dark",
+   "name": "Telugu_winter_dark",
+   "lang": "Telugu",
+   "owner": "FCB",
+   "week": "2026-12-w4",
+   "score": 32,
+   "features": {
+    "photo": 1,
+    "trigger": 0,
+    "face": 0,
+    "offer": 1,
+    "clean": 2,
+    "distinct": 0
+   },
+   "fmt": 2,
+   "note": "The Telugu version of Winter dark: the three-tier rate card on navy paper-cut snow. No person and no reason to act now.",
+   "live": false
+  },
+  {
+   "key": "2026-12-w4|Telugu_winter_light",
+   "name": "Telugu_winter_light",
+   "lang": "Telugu",
+   "owner": "FCB",
+   "week": "2026-12-w4",
+   "score": 32,
+   "features": {
+    "photo": 1,
+    "trigger": 0,
+    "face": 0,
+    "offer": 1,
+    "clean": 2,
+    "distinct": 0
+   },
+   "fmt": 2,
+   "note": "The Telugu version of Winter light blue: the three-tier rate card by a frosted window. No person and no reason to act now.",
+   "live": false
+  },
+  {
+   "key": "2026-12-w4|New Year_2CR",
+   "name": "New Year_2CR",
+   "lang": "English",
+   "owner": "bhAI",
+   "week": "2026-12-w4",
+   "score": 55,
+   "features": {
+    "photo": 1,
+    "trigger": 0,
+    "face": 0,
+    "offer": 2,
+    "clean": 2,
+    "distinct": 2
+   },
+   "fmt": 2,
+   "note": "A 3D ₹2CR at the centre of fireworks, with a silhouetted crowd. The offer dominates; New Year is an occasion, not a stated reason to act.",
+   "live": false
+  },
+  {
+   "key": "2026-12-w4|New year_RS_3 Price",
+   "name": "New year_RS_3 Price",
+   "lang": "English",
+   "owner": "bhAI",
+   "week": "2026-12-w4",
+   "score": 58,
+   "features": {
+    "photo": 2,
+    "trigger": 0,
+    "face": 2,
+    "offer": 1,
+    "clean": 1,
+    "distinct": 1
+   },
+   "fmt": 2,
+   "note": "Rohit pointing up at three price tiers against fireworks. A large face looking at the viewer; the offer is split three ways.",
+   "live": false
+  },
+  {
+   "key": "2026-12-w4|New year _RS family _3 Price",
+   "name": "New year _RS family _3 Price",
+   "lang": "English",
+   "owner": "bhAI",
+   "week": "2026-12-w4",
+   "score": 58,
+   "features": {
+    "photo": 2,
+    "trigger": 0,
+    "face": 2,
+    "offer": 1,
+    "clean": 1,
+    "distinct": 1
+   },
+   "fmt": 2,
+   "note": "Rohit, wife and daughter beside a three-tier price column, with fireworks behind. Same structure as holiday_RS with larger faces.",
+   "live": false
+  },
+  {
+   "key": "2026-12-w4|New year_1CR",
+   "name": "New year_1CR",
+   "lang": "English",
+   "owner": "bhAI",
+   "week": "2026-12-w4",
+   "score": 48,
+   "features": {
+    "photo": 1,
+    "trigger": 0,
+    "face": 0,
+    "offer": 2,
+    "clean": 2,
+    "distinct": 1
+   },
+   "fmt": 2,
+   "note": "A 3D ₹1CR at ₹590 over a fireworks skyline. One dominant offer, at ₹1 Cr rather than ₹2 Cr; same layout as New Year_2CR, with no person.",
+   "live": false
+  },
   {
    "key": "2026-12-w3|Father_daughter_cricket",
    "name": "Father_daughter_cricket",
@@ -72,7 +490,66 @@
    },
    "fmt": 0,
    "note": "Dad coaching daughter at cricket outside a Telugu home; ₹2 Cr on a scoreboard. 1200×630 landscape file is the main asset — wrong shape for feed and Reels.",
-   "live": false
+   "live": true,
+   "first": "2026-12-22",
+   "days": 1,
+   "spend": 1201,
+   "qqg": 1,
+   "leads": 3,
+   "funnel": {
+    "cpm": 286.0,
+    "ctr": 0.33,
+    "land": 64.29,
+    "s2l": 33.33,
+    "l2ql": 66.67,
+    "ql2q": 50.0,
+    "q2g": 100.0,
+    "cp": 1201.48
+   },
+   "bench": {
+    "cpm": 271.4,
+    "ctr": 0.47,
+    "land": 68.73,
+    "s2l": 19.8,
+    "l2ql": 62.59,
+    "ql2q": 26.76,
+    "q2g": 51.79,
+    "cp": 4856.17
+   },
+   "cost_idx": 4.04,
+   "peak7": 1201,
+   "best7": null,
+   "outcome": "early",
+   "conf": "Low",
+   "daily": {
+    "d": [
+     "22 Dec",
+     "23 Dec",
+     "24 Dec",
+     "25 Dec",
+     "26 Dec",
+     "27 Dec",
+     "28 Dec"
+    ],
+    "spend": [
+     1201,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "qqg": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
   },
   {
    "key": "2026-12-w3|Christmas_family",
@@ -91,7 +568,66 @@
    },
    "fmt": 2,
    "note": "Tamil family decorating a Christmas tree under a huge 3D ₹2 Cr. Strong faces and offer; Christmas is a weak reason to act for a Tamil audience, and December Christmas statics ran at ₹6.9–7.9k.",
-   "live": false
+   "live": true,
+   "first": "2026-12-22",
+   "days": 1,
+   "spend": 5664,
+   "qqg": 1,
+   "leads": 8,
+   "funnel": {
+    "cpm": 360.26,
+    "ctr": 0.5,
+    "land": 53.85,
+    "s2l": 19.05,
+    "l2ql": 50.0,
+    "ql2q": 50.0,
+    "q2g": 50.0,
+    "cp": 5663.93
+   },
+   "bench": {
+    "cpm": 271.4,
+    "ctr": 0.47,
+    "land": 68.73,
+    "s2l": 19.8,
+    "l2ql": 62.59,
+    "ql2q": 26.76,
+    "q2g": 51.79,
+    "cp": 4856.17
+   },
+   "cost_idx": 0.86,
+   "peak7": 5664,
+   "best7": null,
+   "outcome": "early",
+   "conf": "Low",
+   "daily": {
+    "d": [
+     "22 Dec",
+     "23 Dec",
+     "24 Dec",
+     "25 Dec",
+     "26 Dec",
+     "27 Dec",
+     "28 Dec"
+    ],
+    "spend": [
+     5664,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "qqg": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
   },
   {
    "key": "2026-12-w3|Cartoon_family",
@@ -205,7 +741,66 @@
    },
    "fmt": 2,
    "note": "The Winter three-tier rate card knitted into a sweater. Same structure as Winter light/dark, which took ₹9.7L at ₹4.8–5k; no person, no reason to act.",
-   "live": false
+   "live": true,
+   "first": "2026-12-22",
+   "days": 1,
+   "spend": 4982,
+   "qqg": 3,
+   "leads": 11,
+   "funnel": {
+    "cpm": 119.52,
+    "ctr": 0.29,
+    "land": 65.55,
+    "s2l": 14.1,
+    "l2ql": 72.73,
+    "ql2q": 50.0,
+    "q2g": 75.0,
+    "cp": 1660.67
+   },
+   "bench": {
+    "cpm": 271.4,
+    "ctr": 0.47,
+    "land": 68.73,
+    "s2l": 19.8,
+    "l2ql": 62.59,
+    "ql2q": 26.76,
+    "q2g": 51.79,
+    "cp": 4856.17
+   },
+   "cost_idx": 2.92,
+   "peak7": 4982,
+   "best7": null,
+   "outcome": "early",
+   "conf": "Low",
+   "daily": {
+    "d": [
+     "22 Dec",
+     "23 Dec",
+     "24 Dec",
+     "25 Dec",
+     "26 Dec",
+     "27 Dec",
+     "28 Dec"
+    ],
+    "spend": [
+     4982,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "qqg": [
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
   },
   {
    "key": "2026-12-w3|Holiday_snow_globe",
@@ -224,7 +819,66 @@
    },
    "fmt": 2,
    "note": "The same three-tier rate card inside a snow globe. A near-copy of the Winter cards and of Holiday_sweater.",
-   "live": false
+   "live": true,
+   "first": "2026-12-22",
+   "days": 1,
+   "spend": 8707,
+   "qqg": 0,
+   "leads": 10,
+   "funnel": {
+    "cpm": 568.74,
+    "ctr": 0.69,
+    "land": 74.29,
+    "s2l": 12.82,
+    "l2ql": 70.0,
+    "ql2q": 14.29,
+    "q2g": 0.0,
+    "cp": null
+   },
+   "bench": {
+    "cpm": 271.4,
+    "ctr": 0.47,
+    "land": 68.73,
+    "s2l": 19.8,
+    "l2ql": 62.59,
+    "ql2q": 26.76,
+    "q2g": 51.79,
+    "cp": 4856.17
+   },
+   "cost_idx": null,
+   "peak7": 8707,
+   "best7": null,
+   "outcome": "early",
+   "conf": "Low",
+   "daily": {
+    "d": [
+     "22 Dec",
+     "23 Dec",
+     "24 Dec",
+     "25 Dec",
+     "26 Dec",
+     "27 Dec",
+     "28 Dec"
+    ],
+    "spend": [
+     8707,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "qqg": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
   },
   {
    "key": "2026-12-w3|holiday_RS",
@@ -243,7 +897,66 @@
    },
    "fmt": 2,
    "note": "Rohit, Ritika and daughter beside the three-tier rate card, \"gift of protection\". Rohit is larger than in Winter RS, but the table still dominates and there is no single offer.",
-   "live": false
+   "live": true,
+   "first": "2026-12-22",
+   "days": 1,
+   "spend": 1639,
+   "qqg": 0,
+   "leads": 1,
+   "funnel": {
+    "cpm": 156.14,
+    "ctr": 0.21,
+    "land": 63.64,
+    "s2l": 7.14,
+    "l2ql": 0.0,
+    "ql2q": null,
+    "q2g": null,
+    "cp": null
+   },
+   "bench": {
+    "cpm": 271.4,
+    "ctr": 0.47,
+    "land": 68.73,
+    "s2l": 19.8,
+    "l2ql": 62.59,
+    "ql2q": 26.76,
+    "q2g": 51.79,
+    "cp": 4856.17
+   },
+   "cost_idx": null,
+   "peak7": 1639,
+   "best7": null,
+   "outcome": "early",
+   "conf": "Low",
+   "daily": {
+    "d": [
+     "22 Dec",
+     "23 Dec",
+     "24 Dec",
+     "25 Dec",
+     "26 Dec",
+     "27 Dec",
+     "28 Dec"
+    ],
+    "spend": [
+     1639,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "qqg": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
   },
   {
    "key": "2026-12-w2|Mother son ship",
@@ -283,31 +996,31 @@
    "note": "A Tamil family at a market with three price tiers. Placement price about half its campaign's, other steps near average, ₹3,575 per QQ-G on 8 QQ-G in 3 days.",
    "live": true,
    "first": "2026-12-18",
-   "days": 4,
+   "days": 5,
    "spend": 83437,
    "qqg": 16,
-   "leads": 218,
+   "leads": 224,
    "funnel": {
     "cpm": 213.61,
     "ctr": 0.55,
-    "land": 57.39,
-    "s2l": 17.59,
-    "l2ql": 64.68,
-    "ql2q": 22.7,
-    "q2g": 50.0,
+    "land": 59.94,
+    "s2l": 17.31,
+    "l2ql": 63.84,
+    "ql2q": 23.08,
+    "q2g": 48.48,
     "cp": 5214.8
    },
    "bench": {
-    "cpm": 299.98,
-    "ctr": 0.48,
-    "land": 70.75,
-    "s2l": 20.57,
-    "l2ql": 62.56,
-    "ql2q": 26.69,
-    "q2g": 52.17,
-    "cp": 4885.27
+    "cpm": 271.4,
+    "ctr": 0.47,
+    "land": 68.73,
+    "s2l": 19.8,
+    "l2ql": 62.59,
+    "ql2q": 26.76,
+    "q2g": 51.79,
+    "cp": 4856.17
    },
-   "cost_idx": 0.94,
+   "cost_idx": 0.93,
    "peak7": 83437,
    "best7": null,
    "outcome": "early",
@@ -361,32 +1074,32 @@
    "note": "A baby holding a parent's finger, with ₹2CR on a ribbon. Placement price above its campaign, other steps near average. 3 QQ-G in 3 days.",
    "live": true,
    "first": "2026-12-18",
-   "days": 4,
-   "spend": 19307,
-   "qqg": 4,
-   "leads": 38,
+   "days": 5,
+   "spend": 24618,
+   "qqg": 6,
+   "leads": 55,
    "funnel": {
-    "cpm": 310.94,
-    "ctr": 0.48,
-    "land": 70.85,
-    "s2l": 18.18,
-    "l2ql": 73.68,
-    "ql2q": 17.86,
-    "q2g": 80.0,
-    "cp": 4826.84
+    "cpm": 232.81,
+    "ctr": 0.47,
+    "land": 66.0,
+    "s2l": 16.77,
+    "l2ql": 76.36,
+    "ql2q": 19.05,
+    "q2g": 75.0,
+    "cp": 4103.02
    },
    "bench": {
-    "cpm": 299.98,
-    "ctr": 0.48,
-    "land": 70.75,
-    "s2l": 20.57,
-    "l2ql": 62.56,
-    "ql2q": 26.69,
-    "q2g": 52.17,
-    "cp": 4885.27
+    "cpm": 271.4,
+    "ctr": 0.47,
+    "land": 68.73,
+    "s2l": 19.8,
+    "l2ql": 62.59,
+    "ql2q": 26.76,
+    "q2g": 51.79,
+    "cp": 4856.17
    },
-   "cost_idx": 1.01,
-   "peak7": 19307,
+   "cost_idx": 1.18,
+   "peak7": 24618,
    "best7": null,
    "outcome": "early",
    "conf": "Low",
@@ -405,7 +1118,7 @@
      2968,
      10575,
      4078,
-     0,
+     5311,
      0,
      0
     ],
@@ -414,7 +1127,7 @@
      0,
      3,
      1,
-     0,
+     2,
      0,
      0
     ]
@@ -458,32 +1171,32 @@
    "note": "A family painting wooden toys around a large ₹2 Cr and ₹892 medallion. The people look at their craft, the background is busy, and no reason to act now is given.",
    "live": true,
    "first": "2026-12-18",
-   "days": 4,
-   "spend": 3224,
+   "days": 5,
+   "spend": 4457,
    "qqg": 0,
-   "leads": 5,
+   "leads": 9,
    "funnel": {
-    "cpm": 259.14,
-    "ctr": 0.73,
-    "land": 52.75,
-    "s2l": 10.42,
-    "l2ql": 40.0,
-    "ql2q": 50.0,
+    "cpm": 204.65,
+    "ctr": 0.66,
+    "land": 52.08,
+    "s2l": 12.0,
+    "l2ql": 44.44,
+    "ql2q": 25.0,
     "q2g": 0.0,
     "cp": null
    },
    "bench": {
-    "cpm": 299.98,
-    "ctr": 0.48,
-    "land": 70.75,
-    "s2l": 20.57,
-    "l2ql": 62.56,
-    "ql2q": 26.69,
-    "q2g": 52.17,
-    "cp": 4885.27
+    "cpm": 271.4,
+    "ctr": 0.47,
+    "land": 68.73,
+    "s2l": 19.8,
+    "l2ql": 62.59,
+    "ql2q": 26.76,
+    "q2g": 51.79,
+    "cp": 4856.17
    },
    "cost_idx": null,
-   "peak7": 3224,
+   "peak7": 4457,
    "best7": null,
    "outcome": "early",
    "conf": "Low",
@@ -502,7 +1215,7 @@
      1161,
      820,
      721,
-     0,
+     1233,
      0,
      0
     ],
@@ -536,34 +1249,34 @@
    "note": "A Telugu family at a loom, with the ₹1/2/3 Cr prices woven into the cloth. Cheap placements and below-campaign click-to-site, but ₹2,566 per QQ-G in 3 days on 12 QQ-G.",
    "live": true,
    "first": "2026-12-18",
-   "days": 4,
-   "spend": 82645,
-   "qqg": 23,
-   "leads": 275,
+   "days": 5,
+   "spend": 146279,
+   "qqg": 42,
+   "leads": 450,
    "funnel": {
-    "cpm": 69.43,
-    "ctr": 0.43,
-    "land": 46.6,
-    "s2l": 11.54,
-    "l2ql": 66.55,
-    "ql2q": 25.68,
-    "q2g": 48.94,
-    "cp": 3593.27
+    "cpm": 59.77,
+    "ctr": 0.39,
+    "land": 47.15,
+    "s2l": 10.06,
+    "l2ql": 65.11,
+    "ql2q": 28.33,
+    "q2g": 50.6,
+    "cp": 3482.83
    },
    "bench": {
-    "cpm": 299.98,
-    "ctr": 0.48,
-    "land": 70.75,
-    "s2l": 20.57,
-    "l2ql": 62.56,
-    "ql2q": 26.69,
-    "q2g": 52.17,
-    "cp": 4885.27
+    "cpm": 271.4,
+    "ctr": 0.47,
+    "land": 68.73,
+    "s2l": 19.8,
+    "l2ql": 62.59,
+    "ql2q": 26.76,
+    "q2g": 51.79,
+    "cp": 4856.17
    },
-   "cost_idx": 1.36,
-   "peak7": 82645,
-   "best7": null,
-   "outcome": "early",
+   "cost_idx": 1.39,
+   "peak7": 146279,
+   "best7": 3482,
+   "outcome": "hit",
    "conf": "Medium",
    "daily": {
     "d": [
@@ -580,7 +1293,7 @@
      7718,
      20372,
      51857,
-     0,
+     63634,
      0,
      0
     ],
@@ -589,7 +1302,7 @@
      1,
      9,
      11,
-     0,
+     19,
      0,
      0
     ]
@@ -614,32 +1327,32 @@
    "note": "Two hands sharing filter coffee on a wooden table, ₹2CR huge in bright blue. Faces cropped out; warm and local, offer dominant, no reason to act now.",
    "live": true,
    "first": "2026-12-21",
-   "days": 1,
-   "spend": 490,
+   "days": 2,
+   "spend": 1108,
    "qqg": 0,
    "leads": 2,
    "funnel": {
-    "cpm": 128.3,
+    "cpm": 121.13,
     "ctr": 0.34,
-    "land": 123.08,
-    "s2l": 12.5,
+    "land": 61.29,
+    "s2l": 10.53,
     "l2ql": 100.0,
     "ql2q": 0.0,
     "q2g": null,
     "cp": null
    },
    "bench": {
-    "cpm": 299.98,
-    "ctr": 0.48,
-    "land": 70.75,
-    "s2l": 20.57,
-    "l2ql": 62.56,
-    "ql2q": 26.69,
-    "q2g": 52.17,
-    "cp": 4885.27
+    "cpm": 271.4,
+    "ctr": 0.47,
+    "land": 68.73,
+    "s2l": 19.8,
+    "l2ql": 62.59,
+    "ql2q": 26.76,
+    "q2g": 51.79,
+    "cp": 4856.17
    },
    "cost_idx": null,
-   "peak7": 490,
+   "peak7": 1108,
    "best7": null,
    "outcome": "early",
    "conf": "Low",
@@ -655,7 +1368,7 @@
     ],
     "spend": [
      490,
-     0,
+     619,
      0,
      0,
      0,
@@ -692,32 +1405,32 @@
    "note": "Tamil family on a boat, ₹2CR on the sail. Offer dominant, real faces but small and looking away; no reason to act.",
    "live": true,
    "first": "2026-12-21",
-   "days": 1,
-   "spend": 548,
-   "qqg": 0,
-   "leads": 2,
+   "days": 2,
+   "spend": 3582,
+   "qqg": 2,
+   "leads": 8,
    "funnel": {
-    "cpm": 132.93,
-    "ctr": 0.46,
-    "land": 68.42,
-    "s2l": 15.38,
-    "l2ql": 50.0,
-    "ql2q": 0.0,
-    "q2g": null,
-    "cp": null
+    "cpm": 108.54,
+    "ctr": 0.55,
+    "land": 51.65,
+    "s2l": 8.51,
+    "l2ql": 62.5,
+    "ql2q": 60.0,
+    "q2g": 66.67,
+    "cp": 1791.14
    },
    "bench": {
-    "cpm": 299.98,
-    "ctr": 0.48,
-    "land": 70.75,
-    "s2l": 20.57,
-    "l2ql": 62.56,
-    "ql2q": 26.69,
-    "q2g": 52.17,
-    "cp": 4885.27
+    "cpm": 271.4,
+    "ctr": 0.47,
+    "land": 68.73,
+    "s2l": 19.8,
+    "l2ql": 62.59,
+    "ql2q": 26.76,
+    "q2g": 51.79,
+    "cp": 4856.17
    },
-   "cost_idx": null,
-   "peak7": 548,
+   "cost_idx": 2.71,
+   "peak7": 3582,
    "best7": null,
    "outcome": "early",
    "conf": "Low",
@@ -733,7 +1446,7 @@
     ],
     "spend": [
      548,
-     0,
+     3034,
      0,
      0,
      0,
@@ -742,7 +1455,7 @@
     ],
     "qqg": [
      0,
-     0,
+     2,
      0,
      0,
      0,
@@ -768,7 +1481,66 @@
    },
    "fmt": 2,
    "note": "A man's hand holding a phone showing his wife and daughter smiling at the viewer; ₹2CR and ₹892 large beside it. The \"who this protects\" idea in one look.",
-   "live": false
+   "live": true,
+   "first": "2026-12-21",
+   "days": 2,
+   "spend": 849,
+   "qqg": 0,
+   "leads": 1,
+   "funnel": {
+    "cpm": 421.68,
+    "ctr": 0.45,
+    "land": 166.67,
+    "s2l": 6.67,
+    "l2ql": 100.0,
+    "ql2q": 0.0,
+    "q2g": null,
+    "cp": null
+   },
+   "bench": {
+    "cpm": 271.4,
+    "ctr": 0.47,
+    "land": 68.73,
+    "s2l": 19.8,
+    "l2ql": 62.59,
+    "ql2q": 26.76,
+    "q2g": 51.79,
+    "cp": 4856.17
+   },
+   "cost_idx": null,
+   "peak7": 849,
+   "best7": null,
+   "outcome": "early",
+   "conf": "Low",
+   "daily": {
+    "d": [
+     "21 Dec",
+     "22 Dec",
+     "23 Dec",
+     "24 Dec",
+     "25 Dec",
+     "26 Dec",
+     "27 Dec"
+    ],
+    "spend": [
+     696,
+     153,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "qqg": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
   },
   {
    "key": "2026-12-w2|Tiffin service",
@@ -789,34 +1561,34 @@
    "note": "A Mumbai dabbawala at a station with ₹2CR on a tiffin. Placement price 1.6× its campaign, other steps near average. 4 QQ-G at ₹5,520 in 5 days.",
    "live": true,
    "first": "2026-12-16",
-   "days": 6,
-   "spend": 23418,
+   "days": 7,
+   "spend": 24213,
    "qqg": 4,
-   "leads": 51,
+   "leads": 52,
    "funnel": {
-    "cpm": 447.26,
-    "ctr": 0.76,
-    "land": 68.5,
-    "s2l": 18.61,
-    "l2ql": 56.86,
-    "ql2q": 34.48,
-    "q2g": 40.0,
-    "cp": 5854.38
+    "cpm": 419.74,
+    "ctr": 0.75,
+    "land": 69.59,
+    "s2l": 17.22,
+    "l2ql": 55.77,
+    "ql2q": 37.93,
+    "q2g": 36.36,
+    "cp": 6053.18
    },
    "bench": {
-    "cpm": 299.98,
-    "ctr": 0.48,
-    "land": 70.75,
-    "s2l": 20.57,
-    "l2ql": 62.56,
-    "ql2q": 26.69,
-    "q2g": 52.17,
-    "cp": 4885.27
+    "cpm": 271.4,
+    "ctr": 0.47,
+    "land": 68.73,
+    "s2l": 19.8,
+    "l2ql": 62.59,
+    "ql2q": 26.76,
+    "q2g": 51.79,
+    "cp": 4856.17
    },
-   "cost_idx": 0.83,
-   "peak7": 23418,
+   "cost_idx": 0.8,
+   "peak7": 24213,
    "best7": null,
-   "outcome": "early",
+   "outcome": "expensive",
    "conf": "Low",
    "daily": {
     "d": [
@@ -835,7 +1607,7 @@
      3299,
      1805,
      1338,
-     0
+     795
     ],
     "qqg": [
      1,
@@ -905,34 +1677,34 @@
    "note": "A father in a Kerala home watching his daughter ride a bicycle, with ₹2CR and ₹892/month in boxes on the left. After 5 days: placement price and CTR above its campaign, click-to-site and visitor-to-lead slightly below. 6 QQ-G at ₹6,706, against ₹4,938 for its campaign.",
    "live": true,
    "first": "2026-12-16",
-   "days": 6,
-   "spend": 41437,
+   "days": 7,
+   "spend": 42754,
    "qqg": 6,
-   "leads": 67,
+   "leads": 69,
    "funnel": {
-    "cpm": 451.6,
-    "ctr": 0.6,
-    "land": 67.58,
-    "s2l": 18.16,
-    "l2ql": 73.13,
-    "ql2q": 18.37,
+    "cpm": 427.96,
+    "ctr": 0.58,
+    "land": 67.59,
+    "s2l": 17.69,
+    "l2ql": 73.91,
+    "ql2q": 17.65,
     "q2g": 66.67,
-    "cp": 6906.11
+    "cp": 7125.6
    },
    "bench": {
-    "cpm": 299.98,
-    "ctr": 0.48,
-    "land": 70.75,
-    "s2l": 20.57,
-    "l2ql": 62.56,
-    "ql2q": 26.69,
-    "q2g": 52.17,
-    "cp": 4885.27
+    "cpm": 271.4,
+    "ctr": 0.47,
+    "land": 68.73,
+    "s2l": 19.8,
+    "l2ql": 62.59,
+    "ql2q": 26.76,
+    "q2g": 51.79,
+    "cp": 4856.17
    },
-   "cost_idx": 0.71,
-   "peak7": 41437,
+   "cost_idx": 0.68,
+   "peak7": 42754,
    "best7": null,
-   "outcome": "early",
+   "outcome": "expensive",
    "conf": "Low",
    "daily": {
     "d": [
@@ -951,7 +1723,7 @@
      5052,
      1731,
      1203,
-     0
+     1317
     ],
     "qqg": [
      1,
@@ -983,34 +1755,34 @@
    "note": "A family at Jog Falls with three price tiers. Its placement price was a third of its campaign's, click-to-site was well below its campaign, and the quote → QQ-G step was weak. 5 days, 8 QQ-G.",
    "live": true,
    "first": "2026-12-16",
-   "days": 6,
+   "days": 7,
    "spend": 50792,
    "qqg": 8,
    "leads": 164,
    "funnel": {
     "cpm": 100.66,
     "ctr": 0.5,
-    "land": 51.13,
-    "s2l": 12.75,
+    "land": 51.17,
+    "s2l": 12.74,
     "l2ql": 67.07,
     "ql2q": 19.09,
     "q2g": 38.1,
     "cp": 6348.98
    },
    "bench": {
-    "cpm": 299.98,
-    "ctr": 0.48,
-    "land": 70.75,
-    "s2l": 20.57,
-    "l2ql": 62.56,
-    "ql2q": 26.69,
-    "q2g": 52.17,
-    "cp": 4885.27
+    "cpm": 271.4,
+    "ctr": 0.47,
+    "land": 68.73,
+    "s2l": 19.8,
+    "l2ql": 62.59,
+    "ql2q": 26.76,
+    "q2g": 51.79,
+    "cp": 4856.17
    },
-   "cost_idx": 0.77,
+   "cost_idx": 0.76,
    "peak7": 50792,
    "best7": null,
-   "outcome": "early",
+   "outcome": "expensive",
    "conf": "Low",
    "daily": {
     "d": [
@@ -1061,14 +1833,14 @@
    "note": "A family under an umbrella with ₹2CR printed on it. Placement price was a quarter of its campaign's and most clicks never reached the site. 3 QQ-G at ₹10,594.",
    "live": true,
    "first": "2026-12-15",
-   "days": 7,
+   "days": 8,
    "spend": 31781,
    "qqg": 3,
    "leads": 46,
    "funnel": {
     "cpm": 59.56,
     "ctr": 0.69,
-    "land": 28.39,
+    "land": 28.42,
     "s2l": 4.41,
     "l2ql": 63.04,
     "ql2q": 17.24,
@@ -1078,10 +1850,10 @@
    "bench": {
     "cpm": 257.12,
     "ctr": 0.59,
-    "land": 46.08,
+    "land": 46.12,
     "s2l": 15.78,
-    "l2ql": 61.35,
-    "ql2q": 28.45,
+    "l2ql": 61.34,
+    "ql2q": 28.43,
     "q2g": 51.99,
     "cp": 6606.83
    },
@@ -1098,7 +1870,8 @@
      "18 Dec",
      "19 Dec",
      "20 Dec",
-     "21 Dec"
+     "21 Dec",
+     "22 Dec"
     ],
     "spend": [
      368,
@@ -1107,11 +1880,13 @@
      0,
      0,
      0,
+     0,
      0
     ],
     "qqg": [
      0,
      3,
+     0,
      0,
      0,
      0,
@@ -1158,32 +1933,32 @@
    "note": "A three-tier rate card (₹1/2/3 Cr) on a winter scene, with no person and no reason to act now. CTR is below its campaign. Clicks land a little worse than its campaign and visitors convert at par, so price-shoppers click.",
    "live": true,
    "first": "2026-12-14",
-   "days": 8,
-   "spend": 625854,
-   "qqg": 132,
-   "leads": 1374,
+   "days": 9,
+   "spend": 683248,
+   "qqg": 141,
+   "leads": 1540,
    "funnel": {
-    "cpm": 253.93,
+    "cpm": 255.29,
     "ctr": 0.43,
-    "land": 64.18,
-    "s2l": 20.38,
-    "l2ql": 63.39,
-    "ql2q": 27.1,
-    "q2g": 55.93,
-    "cp": 4741.32
+    "land": 65.19,
+    "s2l": 20.59,
+    "l2ql": 62.47,
+    "ql2q": 27.44,
+    "q2g": 53.41,
+    "cp": 4845.73
    },
    "bench": {
-    "cpm": 299.98,
-    "ctr": 0.48,
-    "land": 70.75,
-    "s2l": 20.57,
-    "l2ql": 62.56,
-    "ql2q": 26.69,
-    "q2g": 52.17,
-    "cp": 4885.27
+    "cpm": 271.4,
+    "ctr": 0.47,
+    "land": 68.73,
+    "s2l": 19.8,
+    "l2ql": 62.59,
+    "ql2q": 26.76,
+    "q2g": 51.79,
+    "cp": 4856.17
    },
-   "cost_idx": 1.03,
-   "peak7": 606305,
+   "cost_idx": 1.0,
+   "peak7": 624041,
    "best7": 4929,
    "outcome": "scaledexp",
    "conf": "High",
@@ -1196,7 +1971,8 @@
      "18 Dec",
      "19 Dec",
      "20 Dec",
-     "21 Dec"
+     "21 Dec",
+     "22 Dec"
     ],
     "spend": [
      19549,
@@ -1206,7 +1982,8 @@
      70031,
      89127,
      98103,
-     108698
+     108698,
+     57394
     ],
     "qqg": [
      9,
@@ -1216,7 +1993,8 @@
      15,
      15,
      14,
-     29
+     29,
+     9
     ]
    }
   },
@@ -1239,29 +2017,29 @@
    "note": "Rohit's family above the three-tier winter table. Rohit is small and the table dominates. ₹10k, 1 QQ-G.",
    "live": true,
    "first": "2026-12-14",
-   "days": 8,
+   "days": 9,
    "spend": 10324,
    "qqg": 1,
    "leads": 16,
    "funnel": {
     "cpm": 301.77,
     "ctr": 0.43,
-    "land": 72.6,
-    "s2l": 15.09,
+    "land": 73.29,
+    "s2l": 14.95,
     "l2ql": 62.5,
     "ql2q": 30.0,
     "q2g": 33.33,
     "cp": 10324.0
    },
    "bench": {
-    "cpm": 299.98,
-    "ctr": 0.48,
-    "land": 70.75,
-    "s2l": 20.57,
-    "l2ql": 62.56,
-    "ql2q": 26.69,
-    "q2g": 52.17,
-    "cp": 4885.27
+    "cpm": 271.4,
+    "ctr": 0.47,
+    "land": 68.73,
+    "s2l": 19.8,
+    "l2ql": 62.59,
+    "ql2q": 26.76,
+    "q2g": 51.79,
+    "cp": 4856.17
    },
    "cost_idx": 0.47,
    "peak7": 10324,
@@ -1277,7 +2055,8 @@
      "18 Dec",
      "19 Dec",
      "20 Dec",
-     "21 Dec"
+     "21 Dec",
+     "22 Dec"
     ],
     "spend": [
      3827,
@@ -1287,10 +2066,12 @@
      0,
      0,
      0,
+     0,
      0
     ],
     "qqg": [
      1,
+     0,
      0,
      0,
      0,
@@ -1320,33 +2101,33 @@
    "note": "The same rate card on a darker, higher-contrast background. Same pattern as the light version: low CTR, normal-ish behaviour after the click, cost per QQ-G at par with its campaign.",
    "live": true,
    "first": "2026-12-14",
-   "days": 8,
-   "spend": 506308,
-   "qqg": 113,
-   "leads": 1188,
+   "days": 9,
+   "spend": 596841,
+   "qqg": 134,
+   "leads": 1372,
    "funnel": {
-    "cpm": 179.01,
-    "ctr": 0.41,
-    "land": 60.62,
-    "s2l": 17.08,
-    "l2ql": 69.61,
-    "ql2q": 23.7,
-    "q2g": 57.65,
-    "cp": 4480.6
+    "cpm": 157.7,
+    "ctr": 0.38,
+    "land": 58.38,
+    "s2l": 16.14,
+    "l2ql": 70.12,
+    "ql2q": 23.28,
+    "q2g": 59.82,
+    "cp": 4454.04
    },
    "bench": {
-    "cpm": 351.24,
+    "cpm": 346.63,
     "ctr": 0.62,
-    "land": 74.83,
-    "s2l": 21.42,
-    "l2ql": 63.52,
-    "ql2q": 25.34,
-    "q2g": 47.98,
-    "cp": 4551.78
+    "land": 75.17,
+    "s2l": 21.65,
+    "l2ql": 63.65,
+    "ql2q": 25.02,
+    "q2g": 48.34,
+    "cp": 4442.05
    },
-   "cost_idx": 1.02,
-   "peak7": 486800,
-   "best7": 4786,
+   "cost_idx": 1.0,
+   "peak7": 530778,
+   "best7": 4697,
    "outcome": "scaledexp",
    "conf": "High",
    "daily": {
@@ -1358,7 +2139,8 @@
      "18 Dec",
      "19 Dec",
      "20 Dec",
-     "21 Dec"
+     "21 Dec",
+     "22 Dec"
     ],
     "spend": [
      19508,
@@ -1368,7 +2150,8 @@
      84099,
      50398,
      54527,
-     51573
+     51573,
+     90533
     ],
     "qqg": [
      12,
@@ -1378,7 +2161,8 @@
      16,
      9,
      15,
-     18
+     18,
+     21
     ]
    }
   },
@@ -1496,34 +2280,34 @@
    "note": "A family in a pink Jaipur street with ₹2CR in a window. Busy, off-brand colours, the weakest text contrast in the batch. Visitor-to-lead well below its campaign. 3 QQ-G at ₹6,363.",
    "live": true,
    "first": "2026-12-16",
-   "days": 6,
-   "spend": 20117,
+   "days": 7,
+   "spend": 21595,
    "qqg": 3,
-   "leads": 28,
+   "leads": 29,
    "funnel": {
-    "cpm": 293.27,
-    "ctr": 0.67,
-    "land": 54.8,
-    "s2l": 11.16,
-    "l2ql": 64.29,
-    "ql2q": 33.33,
-    "q2g": 50.0,
-    "cp": 6705.69
+    "cpm": 282.48,
+    "ctr": 0.66,
+    "land": 53.68,
+    "s2l": 10.74,
+    "l2ql": 62.07,
+    "ql2q": 38.89,
+    "q2g": 42.86,
+    "cp": 7198.28
    },
    "bench": {
-    "cpm": 351.24,
+    "cpm": 346.63,
     "ctr": 0.62,
-    "land": 74.83,
-    "s2l": 21.42,
-    "l2ql": 63.52,
-    "ql2q": 25.34,
-    "q2g": 47.98,
-    "cp": 4551.78
+    "land": 75.17,
+    "s2l": 21.65,
+    "l2ql": 63.65,
+    "ql2q": 25.02,
+    "q2g": 48.34,
+    "cp": 4442.05
    },
-   "cost_idx": 0.68,
-   "peak7": 20117,
+   "cost_idx": 0.62,
+   "peak7": 21595,
    "best7": null,
-   "outcome": "early",
+   "outcome": "expensive",
    "conf": "Low",
    "daily": {
     "d": [
@@ -1542,7 +2326,7 @@
      1563,
      1585,
      1028,
-     0
+     1478
     ],
     "qqg": [
      1,
@@ -1669,27 +2453,27 @@
    "note": "Kalamkari-style art of a family, with the offer to one side. It ran in the brand-eligibility campaign, which is cheaper and weaker on its own, and it still fell below that campaign on placement price, click-to-site and visitor-to-lead.",
    "live": true,
    "first": "2026-12-11",
-   "days": 11,
+   "days": 12,
    "spend": 75399,
    "qqg": 7,
-   "leads": 56,
+   "leads": 57,
    "funnel": {
     "cpm": 111.26,
     "ctr": 0.41,
-    "land": 40.38,
-    "s2l": 4.99,
-    "l2ql": 71.43,
-    "ql2q": 32.5,
+    "land": 40.45,
+    "s2l": 5.07,
+    "l2ql": 71.93,
+    "ql2q": 31.71,
     "q2g": 53.85,
     "cp": 10771.23
    },
    "bench": {
     "cpm": 257.12,
     "ctr": 0.59,
-    "land": 46.08,
+    "land": 46.12,
     "s2l": 15.78,
-    "l2ql": 61.35,
-    "ql2q": 28.45,
+    "l2ql": 61.34,
+    "ql2q": 28.43,
     "q2g": 51.99,
     "cp": 6606.83
    },
@@ -1710,7 +2494,8 @@
      "18 Dec",
      "19 Dec",
      "20 Dec",
-     "21 Dec"
+     "21 Dec",
+     "22 Dec"
     ],
     "spend": [
      1936,
@@ -1723,6 +2508,7 @@
      0,
      0,
      0,
+     0,
      0
     ],
     "qqg": [
@@ -1732,6 +2518,7 @@
      0,
      5,
      2,
+     0,
      0,
      0,
      0,
@@ -1759,7 +2546,7 @@
    "note": "\"Get covered before prices change.\" beside a silhouette family under a roof, ₹2 Cr and ₹892. Placement price matches its campaign and CTR is below it. The leads it got were the best-qualifying of the batch (92%). ₹3,456 per QQ-G on 7 QQ-G.",
    "live": true,
    "first": "2026-12-04",
-   "days": 18,
+   "days": 19,
    "spend": 24189,
    "qqg": 7,
    "leads": 38,
@@ -1807,13 +2594,15 @@
      "18 Dec",
      "19 Dec",
      "20 Dec",
-     "21 Dec"
+     "21 Dec",
+     "22 Dec"
     ],
     "spend": [
      4327,
      7232,
      9112,
      3518,
+     0,
      0,
      0,
      0,
@@ -1834,6 +2623,7 @@
      1,
      3,
      1,
+     0,
      0,
      0,
      0,
@@ -1870,7 +2660,7 @@
    "note": "A small figure on a staircase block carrying ₹2 Cr. The time cue is in the copy (buy earlier, quarterly revision), and the stairs need a moment to read.",
    "live": true,
    "first": "2026-12-08",
-   "days": 14,
+   "days": 15,
    "spend": 49,
    "qqg": 0,
    "leads": 0,
@@ -1885,14 +2675,14 @@
     "cp": null
    },
    "bench": {
-    "cpm": 351.24,
+    "cpm": 346.63,
     "ctr": 0.62,
-    "land": 74.83,
-    "s2l": 21.42,
-    "l2ql": 63.52,
-    "ql2q": 25.34,
-    "q2g": 47.98,
-    "cp": 4551.78
+    "land": 75.17,
+    "s2l": 21.65,
+    "l2ql": 63.65,
+    "ql2q": 25.02,
+    "q2g": 48.34,
+    "cp": 4442.05
    },
    "cost_idx": null,
    "peak7": 49,
@@ -1914,7 +2704,8 @@
      "18 Dec",
      "19 Dec",
      "20 Dec",
-     "21 Dec"
+     "21 Dec",
+     "22 Dec"
     ],
     "spend": [
      49,
@@ -1930,9 +2721,11 @@
      0,
      0,
      0,
+     0,
      0
     ],
     "qqg": [
+     0,
      0,
      0,
      0,
@@ -1988,31 +2781,31 @@
    "note": "A man boarding a bus, back to the camera, under \"Why wait for the next price change?\". ₹8k, 1 QQ-G.",
    "live": true,
    "first": "2026-12-11",
-   "days": 11,
-   "spend": 8315,
+   "days": 12,
+   "spend": 8321,
    "qqg": 1,
    "leads": 21,
    "funnel": {
-    "cpm": 427.55,
-    "ctr": 0.74,
-    "land": 70.83,
-    "s2l": 20.59,
+    "cpm": 427.14,
+    "ctr": 0.75,
+    "land": 70.55,
+    "s2l": 20.39,
     "l2ql": 66.67,
     "ql2q": 14.29,
     "q2g": 50.0,
-    "cp": 8315.46
+    "cp": 8321.02
    },
    "bench": {
-    "cpm": 299.98,
-    "ctr": 0.48,
-    "land": 70.75,
-    "s2l": 20.57,
-    "l2ql": 62.56,
-    "ql2q": 26.69,
-    "q2g": 52.17,
-    "cp": 4885.27
+    "cpm": 271.4,
+    "ctr": 0.47,
+    "land": 68.73,
+    "s2l": 19.8,
+    "l2ql": 62.59,
+    "ql2q": 26.76,
+    "q2g": 51.79,
+    "cp": 4856.17
    },
-   "cost_idx": 0.59,
+   "cost_idx": 0.58,
    "peak7": 8300,
    "best7": null,
    "outcome": "expensive",
@@ -2029,7 +2822,8 @@
      "18 Dec",
      "19 Dec",
      "20 Dec",
-     "21 Dec"
+     "21 Dec",
+     "22 Dec"
     ],
     "spend": [
      5981,
@@ -2042,7 +2836,8 @@
      9,
      3,
      2,
-     2
+     2,
+     6
     ],
     "qqg": [
      0,
@@ -2050,6 +2845,7 @@
      0,
      0,
      1,
+     0,
      0,
      0,
      0,
@@ -2097,7 +2893,7 @@
    "note": "A Telugu version of the calendar layout, all navy, without the warm light and family photo of the Hindi version. CTR, placement price and click-to-site are all below its campaign.",
    "live": true,
    "first": "2026-12-04",
-   "days": 18,
+   "days": 19,
    "spend": 99036,
    "qqg": 19,
    "leads": 162,
@@ -2112,16 +2908,16 @@
     "cp": 5212.42
    },
    "bench": {
-    "cpm": 299.98,
-    "ctr": 0.48,
-    "land": 70.75,
-    "s2l": 20.57,
-    "l2ql": 62.56,
-    "ql2q": 26.69,
-    "q2g": 52.17,
-    "cp": 4885.27
+    "cpm": 271.4,
+    "ctr": 0.47,
+    "land": 68.73,
+    "s2l": 19.8,
+    "l2ql": 62.59,
+    "ql2q": 26.76,
+    "q2g": 51.79,
+    "cp": 4856.17
    },
-   "cost_idx": 0.94,
+   "cost_idx": 0.93,
    "peak7": 60762,
    "best7": null,
    "outcome": "expensive",
@@ -2145,7 +2941,8 @@
      "18 Dec",
      "19 Dec",
      "20 Dec",
-     "21 Dec"
+     "21 Dec",
+     "22 Dec"
     ],
     "spend": [
      17675,
@@ -2160,6 +2957,7 @@
      13405,
      11923,
      7560,
+     0,
      0,
      0,
      0,
@@ -2181,6 +2979,7 @@
      3,
      1,
      1,
+     0,
      0,
      0,
      0,
@@ -2227,31 +3026,31 @@
    "note": "A Tamil calendar copy on a wooden door. Only 39% of clicks reached the site. ₹10k, 1 QQ-G.",
    "live": true,
    "first": "2026-12-07",
-   "days": 15,
-   "spend": 9857,
+   "days": 16,
+   "spend": 9901,
    "qqg": 1,
    "leads": 13,
    "funnel": {
-    "cpm": 109.75,
+    "cpm": 109.74,
     "ctr": 0.38,
     "land": 38.94,
     "s2l": 9.85,
     "l2ql": 69.23,
     "ql2q": 22.22,
     "q2g": 50.0,
-    "cp": 9856.58
+    "cp": 9900.92
    },
    "bench": {
-    "cpm": 299.98,
-    "ctr": 0.48,
-    "land": 70.75,
-    "s2l": 20.57,
-    "l2ql": 62.56,
-    "ql2q": 26.69,
-    "q2g": 52.17,
-    "cp": 4885.27
+    "cpm": 271.4,
+    "ctr": 0.47,
+    "land": 68.73,
+    "s2l": 19.8,
+    "l2ql": 62.59,
+    "ql2q": 26.76,
+    "q2g": 51.79,
+    "cp": 4856.17
    },
-   "cost_idx": 0.5,
+   "cost_idx": 0.49,
    "peak7": 8630,
    "best7": null,
    "outcome": "expensive",
@@ -2272,7 +3071,8 @@
      "18 Dec",
      "19 Dec",
      "20 Dec",
-     "21 Dec"
+     "21 Dec",
+     "22 Dec"
     ],
     "spend": [
      2168,
@@ -2289,11 +3089,13 @@
      75,
      67,
      57,
-     29
+     29,
+     44
     ],
     "qqg": [
      0,
      1,
+     0,
      0,
      0,
      0,
@@ -2329,31 +3131,31 @@
    "note": "A navy card with a white silhouette family under a roof line, ₹2 Cr and ₹892. The lowest CTR of the December statics and a quarter of the placement price, but cheaper per QQ-G than its campaign (₹4,234 vs ₹4,761): the few who click are already in the market.",
    "live": true,
    "first": "2026-12-03",
-   "days": 19,
+   "days": 20,
    "spend": 38105,
    "qqg": 9,
    "leads": 59,
    "funnel": {
     "cpm": 93.87,
     "ctr": 0.33,
-    "land": 61.77,
-    "s2l": 7.12,
+    "land": 61.85,
+    "s2l": 7.11,
     "l2ql": 89.83,
     "ql2q": 28.3,
     "q2g": 60.0,
     "cp": 4233.89
    },
    "bench": {
-    "cpm": 333.17,
+    "cpm": 329.57,
     "ctr": 0.61,
-    "land": 76.34,
-    "s2l": 19.43,
-    "l2ql": 68.29,
-    "ql2q": 24.19,
-    "q2g": 50.01,
-    "cp": 4637.12
+    "land": 76.6,
+    "s2l": 19.6,
+    "l2ql": 68.39,
+    "ql2q": 23.95,
+    "q2g": 50.3,
+    "cp": 4551.34
    },
-   "cost_idx": 1.1,
+   "cost_idx": 1.07,
    "peak7": 38105,
    "best7": null,
    "outcome": "starved",
@@ -2378,11 +3180,13 @@
      "18 Dec",
      "19 Dec",
      "20 Dec",
-     "21 Dec"
+     "21 Dec",
+     "22 Dec"
     ],
     "spend": [
      8793,
      29312,
+     0,
      0,
      0,
      0,
@@ -2404,6 +3208,7 @@
     "qqg": [
      5,
      4,
+     0,
      0,
      0,
      0,
@@ -2462,31 +3267,31 @@
    "note": "A third calendar copy, in Marathi, with the headline split across two corners, a shrunken ₹892 and a black-and-white couple photo. ₹11k, 1 QQ-G.",
    "live": true,
    "first": "2026-12-07",
-   "days": 15,
-   "spend": 11331,
+   "days": 16,
+   "spend": 11580,
    "qqg": 1,
    "leads": 31,
    "funnel": {
-    "cpm": 691.86,
+    "cpm": 699.94,
     "ctr": 0.79,
-    "land": 78.46,
+    "land": 77.86,
     "s2l": 30.39,
     "l2ql": 67.74,
     "ql2q": 14.29,
     "q2g": 33.33,
-    "cp": 11330.53
+    "cp": 11579.86
    },
    "bench": {
-    "cpm": 299.98,
-    "ctr": 0.48,
-    "land": 70.75,
-    "s2l": 20.57,
-    "l2ql": 62.56,
-    "ql2q": 26.69,
-    "q2g": 52.17,
-    "cp": 4885.27
+    "cpm": 271.4,
+    "ctr": 0.47,
+    "land": 68.73,
+    "s2l": 19.8,
+    "l2ql": 62.59,
+    "ql2q": 26.76,
+    "q2g": 51.79,
+    "cp": 4856.17
    },
-   "cost_idx": 0.43,
+   "cost_idx": 0.42,
    "peak7": 7184,
    "best7": null,
    "outcome": "expensive",
@@ -2507,7 +3312,8 @@
      "18 Dec",
      "19 Dec",
      "20 Dec",
-     "21 Dec"
+     "21 Dec",
+     "22 Dec"
     ],
     "spend": [
      4049,
@@ -2524,10 +3330,12 @@
      229,
      208,
      99,
-     261
+     261,
+     249
     ],
     "qqg": [
      1,
+     0,
      0,
      0,
      0,
@@ -2583,15 +3391,15 @@
    "note": "A Malayalam version of the calendar in cream and wood. It ran in the brand-eligibility campaign and beat that campaign on cost per QQ-G (₹5,578 vs ₹6,607), but never got more than ₹42k in a week.",
    "live": true,
    "first": "2026-12-10",
-   "days": 12,
+   "days": 13,
    "spend": 44626,
    "qqg": 8,
    "leads": 122,
    "funnel": {
     "cpm": 255.63,
     "ctr": 0.68,
-    "land": 60.07,
-    "s2l": 17.11,
+    "land": 60.24,
+    "s2l": 17.06,
     "l2ql": 66.39,
     "ql2q": 24.69,
     "q2g": 40.0,
@@ -2600,10 +3408,10 @@
    "bench": {
     "cpm": 257.12,
     "ctr": 0.59,
-    "land": 46.08,
+    "land": 46.12,
     "s2l": 15.78,
-    "l2ql": 61.35,
-    "ql2q": 28.45,
+    "l2ql": 61.34,
+    "ql2q": 28.43,
     "q2g": 51.99,
     "cp": 6606.83
    },
@@ -2625,7 +3433,8 @@
      "18 Dec",
      "19 Dec",
      "20 Dec",
-     "21 Dec"
+     "21 Dec",
+     "22 Dec"
     ],
     "spend": [
      2826,
@@ -2639,6 +3448,7 @@
      0,
      0,
      0,
+     0,
      0
     ],
     "qqg": [
@@ -2648,6 +3458,7 @@
      0,
      2,
      3,
+     0,
      0,
      0,
      0,
@@ -2695,32 +3506,32 @@
    "note": "Channapatna wooden-doll family in a ring; ₹2 Cr large. Charming and local, but dolls not people.",
    "live": true,
    "first": "2026-12-21",
-   "days": 1,
-   "spend": 5786,
-   "qqg": 1,
-   "leads": 12,
+   "days": 2,
+   "spend": 25435,
+   "qqg": 6,
+   "leads": 48,
    "funnel": {
-    "cpm": 333.88,
-    "ctr": 0.61,
-    "land": 68.57,
-    "s2l": 16.67,
-    "l2ql": 58.33,
-    "ql2q": 71.43,
-    "q2g": 20.0,
-    "cp": 5786.09
+    "cpm": 221.48,
+    "ctr": 0.41,
+    "land": 60.38,
+    "s2l": 16.84,
+    "l2ql": 64.58,
+    "ql2q": 45.16,
+    "q2g": 42.86,
+    "cp": 4239.13
    },
    "bench": {
-    "cpm": 299.98,
-    "ctr": 0.48,
-    "land": 70.75,
-    "s2l": 20.57,
-    "l2ql": 62.56,
-    "ql2q": 26.69,
-    "q2g": 52.17,
-    "cp": 4885.27
+    "cpm": 271.4,
+    "ctr": 0.47,
+    "land": 68.73,
+    "s2l": 19.8,
+    "l2ql": 62.59,
+    "ql2q": 26.76,
+    "q2g": 51.79,
+    "cp": 4856.17
    },
-   "cost_idx": 0.84,
-   "peak7": 5786,
+   "cost_idx": 1.15,
+   "peak7": 25435,
    "best7": null,
    "outcome": "early",
    "conf": "Low",
@@ -2736,7 +3547,7 @@
     ],
     "spend": [
      5786,
-     0,
+     19649,
      0,
      0,
      0,
@@ -2745,7 +3556,7 @@
     ],
     "qqg": [
      1,
-     0,
+     5,
      0,
      0,
      0,
@@ -2792,14 +3603,14 @@
    "note": "The same headline and offer as Hindi_calendar, drawn as a flat illustration of a bus and road. It sat at a quarter of its campaign's placement price, and clicks reached the site far less often than its campaign.",
    "live": true,
    "first": "2026-11-30",
-   "days": 22,
+   "days": 23,
    "spend": 137249,
    "qqg": 16,
    "leads": 163,
    "funnel": {
     "cpm": 91.76,
     "ctr": 0.32,
-    "land": 42.3,
+    "land": 42.32,
     "s2l": 7.94,
     "l2ql": 80.37,
     "ql2q": 23.66,
@@ -2807,16 +3618,16 @@
     "cp": 8578.06
    },
    "bench": {
-    "cpm": 345.08,
+    "cpm": 340.81,
     "ctr": 0.62,
-    "land": 75.35,
-    "s2l": 20.74,
-    "l2ql": 65.15,
-    "ql2q": 24.95,
-    "q2g": 48.67,
-    "cp": 4580.89
+    "land": 75.66,
+    "s2l": 20.95,
+    "l2ql": 65.26,
+    "ql2q": 24.66,
+    "q2g": 49.01,
+    "cp": 4479.32
    },
-   "cost_idx": 0.53,
+   "cost_idx": 0.52,
    "peak7": 129246,
    "best7": 7873,
    "outcome": "scaledexp",
@@ -2844,7 +3655,8 @@
      "18 Dec",
      "19 Dec",
      "20 Dec",
-     "21 Dec"
+     "21 Dec",
+     "22 Dec"
     ],
     "spend": [
      8003,
@@ -2868,6 +3680,7 @@
      0,
      0,
      0,
+     0,
      0
     ],
     "qqg": [
@@ -2878,6 +3691,7 @@
      3,
      9,
      3,
+     0,
      0,
      0,
      0,
@@ -2915,31 +3729,31 @@
    "note": "A calendar page marked \"3\" next to ₹2 Cr and ₹892/month, with \"why wait for the next premium change?\" as the headline. The time cue is a picture, not just copy. It beat its campaign at every step the creative controls.",
    "live": true,
    "first": "2026-12-04",
-   "days": 18,
+   "days": 19,
    "spend": 983499,
    "qqg": 262,
-   "leads": 3531,
+   "leads": 3542,
    "funnel": {
     "cpm": 637.72,
     "ctr": 1.04,
-    "land": 93.66,
-    "s2l": 23.46,
-    "l2ql": 63.07,
+    "land": 94.01,
+    "s2l": 23.45,
+    "l2ql": 63.02,
     "ql2q": 23.84,
-    "q2g": 49.34,
+    "q2g": 49.25,
     "cp": 3753.81
    },
    "bench": {
-    "cpm": 350.8,
+    "cpm": 346.22,
     "ctr": 0.62,
-    "land": 74.87,
-    "s2l": 21.38,
-    "l2ql": 63.63,
-    "ql2q": 25.31,
-    "q2g": 48.03,
-    "cp": 4553.84
+    "land": 75.2,
+    "s2l": 21.6,
+    "l2ql": 63.76,
+    "ql2q": 25.0,
+    "q2g": 48.39,
+    "cp": 4444.67
    },
-   "cost_idx": 1.21,
+   "cost_idx": 1.18,
    "peak7": 808416,
    "best7": 2996,
    "outcome": "hit",
@@ -2963,7 +3777,8 @@
      "18 Dec",
      "19 Dec",
      "20 Dec",
-     "21 Dec"
+     "21 Dec",
+     "22 Dec"
     ],
     "spend": [
      13772,
@@ -2979,6 +3794,7 @@
      73195,
      102260,
      45438,
+     0,
      0,
      0,
      0,
@@ -2999,6 +3815,7 @@
      21,
      16,
      9,
+     0,
      0,
      0,
      0,
@@ -3026,7 +3843,7 @@
    "note": "A real Hindi-speaking family photo on a torn-paper layout with ₹2 Cr and ₹892. Highest CTR of the batch (1.37%) and 2.5× its campaign's placement price, cost per QQ-G slightly better than its campaign. 7 QQ-G, so low confidence.",
    "live": true,
    "first": "2026-12-02",
-   "days": 20,
+   "days": 21,
    "spend": 33461,
    "qqg": 7,
    "leads": 106,
@@ -3076,7 +3893,8 @@
      "18 Dec",
      "19 Dec",
      "20 Dec",
-     "21 Dec"
+     "21 Dec",
+     "22 Dec"
     ],
     "spend": [
      2042,
@@ -3098,6 +3916,7 @@
      0,
      0,
      0,
+     0,
      0
     ],
     "qqg": [
@@ -3106,6 +3925,7 @@
      0,
      2,
      1,
+     0,
      0,
      0,
      0,
@@ -3143,7 +3963,7 @@
    "note": "The Bengali version of the calendar page: large ₹2 Cr, ₹892 a month and a page about to turn. No people.",
    "live": true,
    "first": "2026-12-08",
-   "days": 14,
+   "days": 15,
    "spend": 466,
    "qqg": 0,
    "leads": 2,
@@ -3158,14 +3978,14 @@
     "cp": null
    },
    "bench": {
-    "cpm": 351.24,
+    "cpm": 346.63,
     "ctr": 0.62,
-    "land": 74.83,
-    "s2l": 21.42,
-    "l2ql": 63.52,
-    "ql2q": 25.34,
-    "q2g": 47.98,
-    "cp": 4551.78
+    "land": 75.17,
+    "s2l": 21.65,
+    "l2ql": 63.65,
+    "ql2q": 25.02,
+    "q2g": 48.34,
+    "cp": 4442.05
    },
    "cost_idx": null,
    "peak7": 466,
@@ -3187,7 +4007,8 @@
      "18 Dec",
      "19 Dec",
      "20 Dec",
-     "21 Dec"
+     "21 Dec",
+     "22 Dec"
     ],
     "spend": [
      466,
@@ -3203,9 +4024,11 @@
      0,
      0,
      0,
+     0,
      0
     ],
     "qqg": [
+     0,
      0,
      0,
      0,
@@ -3242,7 +4065,7 @@
    "note": "An embroidered family and house above a large ₹2 Cr. The offer is clear, the art is stitched rather than photographic, and the time cue is copy only.",
    "live": true,
    "first": "2026-12-02",
-   "days": 20,
+   "days": 21,
    "spend": 4604,
    "qqg": 0,
    "leads": 6,
@@ -3257,14 +4080,14 @@
     "cp": null
    },
    "bench": {
-    "cpm": 289.31,
+    "cpm": 288.15,
     "ctr": 0.57,
-    "land": 80.0,
-    "s2l": 14.58,
-    "l2ql": 79.88,
-    "ql2q": 21.42,
-    "q2g": 54.94,
-    "cp": 4844.27
+    "land": 80.09,
+    "s2l": 14.63,
+    "l2ql": 79.91,
+    "ql2q": 21.34,
+    "q2g": 55.03,
+    "cp": 4816.65
    },
    "cost_idx": null,
    "peak7": 4604,
@@ -3292,7 +4115,8 @@
      "18 Dec",
      "19 Dec",
      "20 Dec",
-     "21 Dec"
+     "21 Dec",
+     "22 Dec"
     ],
     "spend": [
      2914,
@@ -3314,9 +4138,11 @@
      0,
      0,
      0,
+     0,
      0
     ],
     "qqg": [
+     0,
      0,
      0,
      0,
@@ -3352,7 +4178,13 @@
    "efficient": true,
    "live_at_call": false,
    "days_at_call": 0,
-   "state": "waiting"
+   "state": "running",
+   "actual": {
+    "scale": false,
+    "efficient": true,
+    "days": 1,
+    "qqg": 1
+   }
   },
   {
    "key": "2026-12-w3|Christmas_family",
@@ -3364,7 +4196,13 @@
    "efficient": true,
    "live_at_call": false,
    "days_at_call": 0,
-   "state": "waiting"
+   "state": "running",
+   "actual": {
+    "scale": false,
+    "efficient": false,
+    "days": 1,
+    "qqg": 1
+   }
   },
   {
    "key": "2026-12-w3|Cartoon_family",
@@ -3436,7 +4274,13 @@
    "efficient": false,
    "live_at_call": false,
    "days_at_call": 0,
-   "state": "waiting"
+   "state": "running",
+   "actual": {
+    "scale": false,
+    "efficient": true,
+    "days": 1,
+    "qqg": 3
+   }
   },
   {
    "key": "2026-12-w3|Holiday_snow_globe",
@@ -3448,7 +4292,13 @@
    "efficient": false,
    "live_at_call": false,
    "days_at_call": 0,
-   "state": "waiting"
+   "state": "running",
+   "actual": {
+    "scale": false,
+    "efficient": false,
+    "days": 1,
+    "qqg": 0
+   }
   },
   {
    "key": "2026-12-w3|holiday_RS",
@@ -3460,7 +4310,13 @@
    "efficient": false,
    "live_at_call": false,
    "days_at_call": 0,
-   "state": "waiting"
+   "state": "running",
+   "actual": {
+    "scale": false,
+    "efficient": false,
+    "days": 1,
+    "qqg": 0
+   }
   },
   {
    "key": "2026-12-w2|Mother son ship",
@@ -3488,7 +4344,7 @@
    "actual": {
     "scale": false,
     "efficient": false,
-    "days": 4,
+    "days": 5,
     "qqg": 16
    }
   },
@@ -3506,8 +4362,8 @@
    "actual": {
     "scale": false,
     "efficient": true,
-    "days": 4,
-    "qqg": 4
+    "days": 5,
+    "qqg": 6
    }
   },
   {
@@ -3534,10 +4390,10 @@
    "days_at_call": 3,
    "state": "running",
    "actual": {
-    "scale": false,
+    "scale": true,
     "efficient": true,
-    "days": 4,
-    "qqg": 23
+    "days": 5,
+    "qqg": 42
    }
   },
   {
@@ -3554,7 +4410,7 @@
    "actual": {
     "scale": false,
     "efficient": false,
-    "days": 1,
+    "days": 2,
     "qqg": 0
    }
   },
@@ -3571,9 +4427,9 @@
    "state": "running",
    "actual": {
     "scale": false,
-    "efficient": false,
-    "days": 1,
-    "qqg": 0
+    "efficient": true,
+    "days": 2,
+    "qqg": 2
    }
   },
   {
@@ -3586,7 +4442,13 @@
    "efficient": true,
    "live_at_call": false,
    "days_at_call": 0,
-   "state": "waiting"
+   "state": "running",
+   "actual": {
+    "scale": false,
+    "efficient": false,
+    "days": 2,
+    "qqg": 0
+   }
   },
   {
    "key": "2026-12-w2|Tiffin service",
@@ -3598,11 +4460,11 @@
    "efficient": false,
    "live_at_call": true,
    "days_at_call": 5,
-   "state": "running",
+   "state": "interim",
    "actual": {
     "scale": false,
     "efficient": false,
-    "days": 6,
+    "days": 7,
     "qqg": 4
    }
   },
@@ -3640,11 +4502,11 @@
    "efficient": true,
    "live_at_call": true,
    "days_at_call": 5,
-   "state": "running",
+   "state": "interim",
    "actual": {
     "scale": false,
     "efficient": false,
-    "days": 6,
+    "days": 7,
     "qqg": 6
    }
   },
@@ -3658,11 +4520,11 @@
    "efficient": false,
    "live_at_call": true,
    "days_at_call": 5,
-   "state": "running",
+   "state": "interim",
    "actual": {
     "scale": false,
     "efficient": false,
-    "days": 6,
+    "days": 7,
     "qqg": 8
    }
   },
@@ -3680,7 +4542,7 @@
    "actual": {
     "scale": false,
     "efficient": false,
-    "days": 7,
+    "days": 8,
     "qqg": 3
    }
   },
@@ -3766,11 +4628,11 @@
    "efficient": false,
    "live_at_call": true,
    "days_at_call": 5,
-   "state": "running",
+   "state": "interim",
    "actual": {
     "scale": false,
     "efficient": false,
-    "days": 6,
+    "days": 7,
     "qqg": 3
    }
   },
@@ -3919,9 +4781,9 @@
    "state": "running",
    "actual": {
     "scale": false,
-    "efficient": false,
-    "days": 1,
-    "qqg": 1
+    "efficient": true,
+    "days": 2,
+    "qqg": 6
    }
   },
   {
@@ -3950,9 +4812,273 @@
    "actual": {
     "scale": false,
     "efficient": false,
-    "days": 4,
+    "days": 5,
     "qqg": 0
    }
+  },
+  {
+   "key": "2026-12-w4|Horse_toy",
+   "name": "Horse_toy",
+   "made": "2026-12-22",
+   "model": "v1",
+   "score": 55,
+   "scale": false,
+   "efficient": false,
+   "live_at_call": false,
+   "days_at_call": 0,
+   "state": "waiting"
+  },
+  {
+   "key": "2026-12-w4|Coorg",
+   "name": "Coorg",
+   "made": "2026-12-22",
+   "model": "v1",
+   "score": 58,
+   "scale": false,
+   "efficient": false,
+   "live_at_call": false,
+   "days_at_call": 0,
+   "state": "waiting"
+  },
+  {
+   "key": "2026-12-w4|Shield",
+   "name": "Shield",
+   "made": "2026-12-22",
+   "model": "v1",
+   "score": 48,
+   "scale": false,
+   "efficient": false,
+   "live_at_call": false,
+   "days_at_call": 0,
+   "state": "waiting"
+  },
+  {
+   "key": "2026-12-w4|Train_3_price",
+   "name": "Train_3_price",
+   "made": "2026-12-22",
+   "model": "v1",
+   "score": 42,
+   "scale": false,
+   "efficient": false,
+   "live_at_call": false,
+   "days_at_call": 0,
+   "state": "waiting"
+  },
+  {
+   "key": "2026-12-w4|Coffee_dabra",
+   "name": "Coffee_dabra",
+   "made": "2026-12-22",
+   "model": "v1",
+   "score": 48,
+   "scale": false,
+   "efficient": false,
+   "live_at_call": false,
+   "days_at_call": 0,
+   "state": "waiting"
+  },
+  {
+   "key": "2026-12-w4|Light_blue_home",
+   "name": "Light_blue_home",
+   "made": "2026-12-22",
+   "model": "v1",
+   "score": 48,
+   "scale": false,
+   "efficient": false,
+   "live_at_call": false,
+   "days_at_call": 0,
+   "state": "waiting"
+  },
+  {
+   "key": "2026-12-w4|Bridge_3_price",
+   "name": "Bridge_3_price",
+   "made": "2026-12-22",
+   "model": "v1",
+   "score": 42,
+   "scale": false,
+   "efficient": false,
+   "live_at_call": false,
+   "days_at_call": 0,
+   "state": "waiting"
+  },
+  {
+   "key": "2026-12-w4|Cheriyal_painting",
+   "name": "Cheriyal_painting",
+   "made": "2026-12-22",
+   "model": "v1",
+   "score": 55,
+   "scale": false,
+   "efficient": false,
+   "live_at_call": false,
+   "days_at_call": 0,
+   "state": "waiting"
+  },
+  {
+   "key": "2026-12-w4|Metro_line",
+   "name": "Metro_line",
+   "made": "2026-12-22",
+   "model": "v1",
+   "score": 58,
+   "scale": false,
+   "efficient": false,
+   "live_at_call": false,
+   "days_at_call": 0,
+   "state": "waiting"
+  },
+  {
+   "key": "2026-12-w4|Hindi_bombay",
+   "name": "Hindi_bombay",
+   "made": "2026-12-22",
+   "model": "v1",
+   "score": 58,
+   "scale": false,
+   "efficient": false,
+   "live_at_call": false,
+   "days_at_call": 0,
+   "state": "waiting"
+  },
+  {
+   "key": "2026-12-w4|Wedding_knot",
+   "name": "Wedding_knot",
+   "made": "2026-12-22",
+   "model": "v1",
+   "score": 65,
+   "scale": false,
+   "efficient": true,
+   "live_at_call": false,
+   "days_at_call": 0,
+   "state": "waiting"
+  },
+  {
+   "key": "2026-12-w4|Wedding_list",
+   "name": "Wedding_list",
+   "made": "2026-12-22",
+   "model": "v1",
+   "score": 58,
+   "scale": false,
+   "efficient": false,
+   "live_at_call": false,
+   "days_at_call": 0,
+   "state": "waiting"
+  },
+  {
+   "key": "2026-12-w4|Malayalam_winter_dark",
+   "name": "Malayalam_winter_dark",
+   "made": "2026-12-22",
+   "model": "v1",
+   "score": 32,
+   "scale": false,
+   "efficient": false,
+   "live_at_call": false,
+   "days_at_call": 0,
+   "state": "waiting"
+  },
+  {
+   "key": "2026-12-w4|Malayalam_winter_light",
+   "name": "Malayalam_winter_light",
+   "made": "2026-12-22",
+   "model": "v1",
+   "score": 32,
+   "scale": false,
+   "efficient": false,
+   "live_at_call": false,
+   "days_at_call": 0,
+   "state": "waiting"
+  },
+  {
+   "key": "2026-12-w4|Tamil_winter_dark",
+   "name": "Tamil_winter_dark",
+   "made": "2026-12-22",
+   "model": "v1",
+   "score": 32,
+   "scale": false,
+   "efficient": false,
+   "live_at_call": false,
+   "days_at_call": 0,
+   "state": "waiting"
+  },
+  {
+   "key": "2026-12-w4|Tamil_winter_light",
+   "name": "Tamil_winter_light",
+   "made": "2026-12-22",
+   "model": "v1",
+   "score": 32,
+   "scale": false,
+   "efficient": false,
+   "live_at_call": false,
+   "days_at_call": 0,
+   "state": "waiting"
+  },
+  {
+   "key": "2026-12-w4|Telugu_winter_dark",
+   "name": "Telugu_winter_dark",
+   "made": "2026-12-22",
+   "model": "v1",
+   "score": 32,
+   "scale": false,
+   "efficient": false,
+   "live_at_call": false,
+   "days_at_call": 0,
+   "state": "waiting"
+  },
+  {
+   "key": "2026-12-w4|Telugu_winter_light",
+   "name": "Telugu_winter_light",
+   "made": "2026-12-22",
+   "model": "v1",
+   "score": 32,
+   "scale": false,
+   "efficient": false,
+   "live_at_call": false,
+   "days_at_call": 0,
+   "state": "waiting"
+  },
+  {
+   "key": "2026-12-w4|New Year_2CR",
+   "name": "New Year_2CR",
+   "made": "2026-12-22",
+   "model": "v1",
+   "score": 55,
+   "scale": false,
+   "efficient": false,
+   "live_at_call": false,
+   "days_at_call": 0,
+   "state": "waiting"
+  },
+  {
+   "key": "2026-12-w4|New year_RS_3 Price",
+   "name": "New year_RS_3 Price",
+   "made": "2026-12-22",
+   "model": "v1",
+   "score": 58,
+   "scale": false,
+   "efficient": false,
+   "live_at_call": false,
+   "days_at_call": 0,
+   "state": "waiting"
+  },
+  {
+   "key": "2026-12-w4|New year _RS family _3 Price",
+   "name": "New year _RS family _3 Price",
+   "made": "2026-12-22",
+   "model": "v1",
+   "score": 58,
+   "scale": false,
+   "efficient": false,
+   "live_at_call": false,
+   "days_at_call": 0,
+   "state": "waiting"
+  },
+  {
+   "key": "2026-12-w4|New year_1CR",
+   "name": "New year_1CR",
+   "made": "2026-12-22",
+   "model": "v1",
+   "score": 48,
+   "scale": false,
+   "efficient": false,
+   "live_at_call": false,
+   "days_at_call": 0,
+   "state": "waiting"
   }
  ],
  "accuracy": {
@@ -3970,7 +5096,7 @@
    "statement": "Statics bought at under half their campaign's CPM land under 80% of their campaign's click-to-site rate.",
    "test": "placement",
    "status": "broken",
-   "evidence": "4 of 6 cheap-placement statics land under 80% of their campaign (Family weaving, Family waterfall, Family umbrella, Hindi_bus). Not: Telugu_figurine, Marathi_silhouette_1.",
+   "evidence": "5 of 7 cheap-placement statics land under 80% of their campaign (Family weaving, Family waterfall, Family umbrella, Winter dark, Hindi_bus). Not: Telugu_figurine, Marathi_silhouette_1.",
    "was": "broken"
   },
   {
@@ -3988,7 +5114,7 @@
    "statement": "Statics with prominent real people (face = 2) have a higher median CTR relative to their campaign than statics with none (face = 0).",
    "test": "faces",
    "status": "holding",
-   "evidence": "Median CTR vs campaign: 1.25× with real faces (3), 0.70× without (6).",
+   "evidence": "Median CTR vs campaign: 1.23× with real faces (3), 0.68× without (6).",
    "was": "holding"
   },
   {
@@ -3997,7 +5123,7 @@
    "statement": "Statics that show the reason to act (trigger = 2) have higher median CTR than those that only state it (trigger = 1).",
    "test": "trigger",
    "status": "holding",
-   "evidence": "Median CTR 0.50% when the deadline is shown (3), 0.41% when only stated (5).",
+   "evidence": "Median CTR 0.50% when the deadline is shown (3), 0.41% when only stated (6).",
    "was": "holding"
   },
   {
@@ -4006,7 +5132,7 @@
    "statement": "Lead → qualified rate does not depend on placement quality: |correlation with CPM vs campaign| stays under 0.3.",
    "test": "postform",
    "status": "broken",
-   "evidence": "Correlation between placement price and lead → qualified: -0.53 across 15 statics.",
+   "evidence": "Correlation between placement price and lead → qualified: -0.48 across 17 statics.",
    "was": "broken"
   },
   {
@@ -4015,31 +5141,66 @@
    "statement": "Pre-launch score ranks statics by cost vs campaign with Spearman ≥ 0.3, on statics with 15+ QQ-G.",
    "test": "score",
    "status": "holding",
-   "evidence": "Spearman 0.37 between score and cost vs campaign across 7 statics.",
-   "was": "testing"
+   "evidence": "Spearman 0.38 between score and cost vs campaign across 7 statics.",
+   "was": "holding"
   }
  ],
  "changes": [
   {
-   "name": "Morning coffee",
+   "name": "Father_daughter_cricket",
    "was": "not live",
    "now": "early"
   },
   {
-   "name": "Family ship",
+   "name": "Christmas_family",
    "was": "not live",
    "now": "early"
   },
   {
-   "name": "Family umbrella",
+   "name": "Holiday_sweater",
+   "was": "not live",
+   "now": "early"
+  },
+  {
+   "name": "Holiday_snow_globe",
+   "was": "not live",
+   "now": "early"
+  },
+  {
+   "name": "holiday_RS",
+   "was": "not live",
+   "now": "early"
+  },
+  {
+   "name": "Family weaving",
+   "was": "early",
+   "now": "hit"
+  },
+  {
+   "name": "Phone wife & daughter",
+   "was": "not live",
+   "now": "early"
+  },
+  {
+   "name": "Tiffin service",
    "was": "early",
    "now": "expensive"
   },
   {
-   "name": "Kannada_2",
-   "was": "not live",
-   "now": "early"
+   "name": "Father daughter cycle",
+   "was": "early",
+   "now": "expensive"
+  },
+  {
+   "name": "Family waterfall",
+   "was": "early",
+   "now": "expensive"
+  },
+  {
+   "name": "Pink_city",
+   "was": "early",
+   "now": "expensive"
   }
  ],
- "previous": "2026-12-20"
+ "previous": "2026-12-21"
 }

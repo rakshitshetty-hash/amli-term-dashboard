@@ -9,7 +9,13 @@
   "efficient": true,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": true,
+   "days": 1,
+   "qqg": 1
+  }
  },
  {
   "key": "2026-12-w3|Christmas_family",
@@ -21,7 +27,13 @@
   "efficient": true,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": false,
+   "days": 1,
+   "qqg": 1
+  }
  },
  {
   "key": "2026-12-w3|Cartoon_family",
@@ -93,7 +105,13 @@
   "efficient": false,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": true,
+   "days": 1,
+   "qqg": 3
+  }
  },
  {
   "key": "2026-12-w3|Holiday_snow_globe",
@@ -105,7 +123,13 @@
   "efficient": false,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": false,
+   "days": 1,
+   "qqg": 0
+  }
  },
  {
   "key": "2026-12-w3|holiday_RS",
@@ -117,7 +141,13 @@
   "efficient": false,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": false,
+   "days": 1,
+   "qqg": 0
+  }
  },
  {
   "key": "2026-12-w2|Mother son ship",
@@ -145,7 +175,7 @@
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 4,
+   "days": 5,
    "qqg": 16
   }
  },
@@ -163,8 +193,8 @@
   "actual": {
    "scale": false,
    "efficient": true,
-   "days": 4,
-   "qqg": 4
+   "days": 5,
+   "qqg": 6
   }
  },
  {
@@ -191,10 +221,10 @@
   "days_at_call": 3,
   "state": "running",
   "actual": {
-   "scale": false,
+   "scale": true,
    "efficient": true,
-   "days": 4,
-   "qqg": 23
+   "days": 5,
+   "qqg": 42
   }
  },
  {
@@ -211,7 +241,7 @@
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 1,
+   "days": 2,
    "qqg": 0
   }
  },
@@ -228,9 +258,9 @@
   "state": "running",
   "actual": {
    "scale": false,
-   "efficient": false,
-   "days": 1,
-   "qqg": 0
+   "efficient": true,
+   "days": 2,
+   "qqg": 2
   }
  },
  {
@@ -243,7 +273,13 @@
   "efficient": true,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": false,
+   "days": 2,
+   "qqg": 0
+  }
  },
  {
   "key": "2026-12-w2|Tiffin service",
@@ -255,11 +291,11 @@
   "efficient": false,
   "live_at_call": true,
   "days_at_call": 5,
-  "state": "running",
+  "state": "interim",
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 6,
+   "days": 7,
    "qqg": 4
   }
  },
@@ -297,11 +333,11 @@
   "efficient": true,
   "live_at_call": true,
   "days_at_call": 5,
-  "state": "running",
+  "state": "interim",
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 6,
+   "days": 7,
    "qqg": 6
   }
  },
@@ -315,11 +351,11 @@
   "efficient": false,
   "live_at_call": true,
   "days_at_call": 5,
-  "state": "running",
+  "state": "interim",
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 6,
+   "days": 7,
    "qqg": 8
   }
  },
@@ -337,7 +373,7 @@
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 7,
+   "days": 8,
    "qqg": 3
   }
  },
@@ -423,11 +459,11 @@
   "efficient": false,
   "live_at_call": true,
   "days_at_call": 5,
-  "state": "running",
+  "state": "interim",
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 6,
+   "days": 7,
    "qqg": 3
   }
  },
@@ -576,9 +612,9 @@
   "state": "running",
   "actual": {
    "scale": false,
-   "efficient": false,
-   "days": 1,
-   "qqg": 1
+   "efficient": true,
+   "days": 2,
+   "qqg": 6
   }
  },
  {
@@ -607,8 +643,272 @@
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 4,
+   "days": 5,
    "qqg": 0
   }
+ },
+ {
+  "key": "2026-12-w4|Horse_toy",
+  "name": "Horse_toy",
+  "made": "2026-12-22",
+  "model": "v1",
+  "score": 55,
+  "scale": false,
+  "efficient": false,
+  "live_at_call": false,
+  "days_at_call": 0,
+  "state": "waiting"
+ },
+ {
+  "key": "2026-12-w4|Coorg",
+  "name": "Coorg",
+  "made": "2026-12-22",
+  "model": "v1",
+  "score": 58,
+  "scale": false,
+  "efficient": false,
+  "live_at_call": false,
+  "days_at_call": 0,
+  "state": "waiting"
+ },
+ {
+  "key": "2026-12-w4|Shield",
+  "name": "Shield",
+  "made": "2026-12-22",
+  "model": "v1",
+  "score": 48,
+  "scale": false,
+  "efficient": false,
+  "live_at_call": false,
+  "days_at_call": 0,
+  "state": "waiting"
+ },
+ {
+  "key": "2026-12-w4|Train_3_price",
+  "name": "Train_3_price",
+  "made": "2026-12-22",
+  "model": "v1",
+  "score": 42,
+  "scale": false,
+  "efficient": false,
+  "live_at_call": false,
+  "days_at_call": 0,
+  "state": "waiting"
+ },
+ {
+  "key": "2026-12-w4|Coffee_dabra",
+  "name": "Coffee_dabra",
+  "made": "2026-12-22",
+  "model": "v1",
+  "score": 48,
+  "scale": false,
+  "efficient": false,
+  "live_at_call": false,
+  "days_at_call": 0,
+  "state": "waiting"
+ },
+ {
+  "key": "2026-12-w4|Light_blue_home",
+  "name": "Light_blue_home",
+  "made": "2026-12-22",
+  "model": "v1",
+  "score": 48,
+  "scale": false,
+  "efficient": false,
+  "live_at_call": false,
+  "days_at_call": 0,
+  "state": "waiting"
+ },
+ {
+  "key": "2026-12-w4|Bridge_3_price",
+  "name": "Bridge_3_price",
+  "made": "2026-12-22",
+  "model": "v1",
+  "score": 42,
+  "scale": false,
+  "efficient": false,
+  "live_at_call": false,
+  "days_at_call": 0,
+  "state": "waiting"
+ },
+ {
+  "key": "2026-12-w4|Cheriyal_painting",
+  "name": "Cheriyal_painting",
+  "made": "2026-12-22",
+  "model": "v1",
+  "score": 55,
+  "scale": false,
+  "efficient": false,
+  "live_at_call": false,
+  "days_at_call": 0,
+  "state": "waiting"
+ },
+ {
+  "key": "2026-12-w4|Metro_line",
+  "name": "Metro_line",
+  "made": "2026-12-22",
+  "model": "v1",
+  "score": 58,
+  "scale": false,
+  "efficient": false,
+  "live_at_call": false,
+  "days_at_call": 0,
+  "state": "waiting"
+ },
+ {
+  "key": "2026-12-w4|Hindi_bombay",
+  "name": "Hindi_bombay",
+  "made": "2026-12-22",
+  "model": "v1",
+  "score": 58,
+  "scale": false,
+  "efficient": false,
+  "live_at_call": false,
+  "days_at_call": 0,
+  "state": "waiting"
+ },
+ {
+  "key": "2026-12-w4|Wedding_knot",
+  "name": "Wedding_knot",
+  "made": "2026-12-22",
+  "model": "v1",
+  "score": 65,
+  "scale": false,
+  "efficient": true,
+  "live_at_call": false,
+  "days_at_call": 0,
+  "state": "waiting"
+ },
+ {
+  "key": "2026-12-w4|Wedding_list",
+  "name": "Wedding_list",
+  "made": "2026-12-22",
+  "model": "v1",
+  "score": 58,
+  "scale": false,
+  "efficient": false,
+  "live_at_call": false,
+  "days_at_call": 0,
+  "state": "waiting"
+ },
+ {
+  "key": "2026-12-w4|Malayalam_winter_dark",
+  "name": "Malayalam_winter_dark",
+  "made": "2026-12-22",
+  "model": "v1",
+  "score": 32,
+  "scale": false,
+  "efficient": false,
+  "live_at_call": false,
+  "days_at_call": 0,
+  "state": "waiting"
+ },
+ {
+  "key": "2026-12-w4|Malayalam_winter_light",
+  "name": "Malayalam_winter_light",
+  "made": "2026-12-22",
+  "model": "v1",
+  "score": 32,
+  "scale": false,
+  "efficient": false,
+  "live_at_call": false,
+  "days_at_call": 0,
+  "state": "waiting"
+ },
+ {
+  "key": "2026-12-w4|Tamil_winter_dark",
+  "name": "Tamil_winter_dark",
+  "made": "2026-12-22",
+  "model": "v1",
+  "score": 32,
+  "scale": false,
+  "efficient": false,
+  "live_at_call": false,
+  "days_at_call": 0,
+  "state": "waiting"
+ },
+ {
+  "key": "2026-12-w4|Tamil_winter_light",
+  "name": "Tamil_winter_light",
+  "made": "2026-12-22",
+  "model": "v1",
+  "score": 32,
+  "scale": false,
+  "efficient": false,
+  "live_at_call": false,
+  "days_at_call": 0,
+  "state": "waiting"
+ },
+ {
+  "key": "2026-12-w4|Telugu_winter_dark",
+  "name": "Telugu_winter_dark",
+  "made": "2026-12-22",
+  "model": "v1",
+  "score": 32,
+  "scale": false,
+  "efficient": false,
+  "live_at_call": false,
+  "days_at_call": 0,
+  "state": "waiting"
+ },
+ {
+  "key": "2026-12-w4|Telugu_winter_light",
+  "name": "Telugu_winter_light",
+  "made": "2026-12-22",
+  "model": "v1",
+  "score": 32,
+  "scale": false,
+  "efficient": false,
+  "live_at_call": false,
+  "days_at_call": 0,
+  "state": "waiting"
+ },
+ {
+  "key": "2026-12-w4|New Year_2CR",
+  "name": "New Year_2CR",
+  "made": "2026-12-22",
+  "model": "v1",
+  "score": 55,
+  "scale": false,
+  "efficient": false,
+  "live_at_call": false,
+  "days_at_call": 0,
+  "state": "waiting"
+ },
+ {
+  "key": "2026-12-w4|New year_RS_3 Price",
+  "name": "New year_RS_3 Price",
+  "made": "2026-12-22",
+  "model": "v1",
+  "score": 58,
+  "scale": false,
+  "efficient": false,
+  "live_at_call": false,
+  "days_at_call": 0,
+  "state": "waiting"
+ },
+ {
+  "key": "2026-12-w4|New year _RS family _3 Price",
+  "name": "New year _RS family _3 Price",
+  "made": "2026-12-22",
+  "model": "v1",
+  "score": 58,
+  "scale": false,
+  "efficient": false,
+  "live_at_call": false,
+  "days_at_call": 0,
+  "state": "waiting"
+ },
+ {
+  "key": "2026-12-w4|New year_1CR",
+  "name": "New year_1CR",
+  "made": "2026-12-22",
+  "model": "v1",
+  "score": 48,
+  "scale": false,
+  "efficient": false,
+  "live_at_call": false,
+  "days_at_call": 0,
+  "state": "waiting"
  }
 ]

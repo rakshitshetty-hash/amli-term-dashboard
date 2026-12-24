@@ -1,7 +1,465 @@
 {
- "updatedAt": "2026-12-18T12:36:09.179Z",
+ "updatedAt": "2026-12-24T00:32:32.865Z",
  "note": "Add each new week at the TOP of weeks[]. Only tracker rows (Term - Brand tab). videos[]: one vertical 9:16 file per row. statics[]: all image files in the row's folder. lang 'English' = English, everything else = Vernacular. New rows are added automatically by apps-script/creatives/Code.gs (syncWeekly) at 6 am and 6 pm IST; 'synced' lists the tracker rows already added.",
  "weeks": [
+  {
+   "id": "2026-12-w4",
+   "title": "Week 4 · December",
+   "from": "2026-12-24",
+   "range": "Tracker rows added 24 Dec",
+   "videos": [
+    {
+     "name": "SaiKrishna_varkala",
+     "lang": "Telugu",
+     "owner": "TPM",
+     "arn": "AMLI/TELUGU/TPM/25/11/2026/01",
+     "src": "",
+     "id": "",
+     "file": "",
+     "at": "2026-12-24T00:32:57.591Z"
+    },
+    {
+     "name": "Fear_p2C",
+     "lang": "English",
+     "owner": "Others",
+     "arn": "09122026/AMLI/TERM/EQSTRIVE/V3",
+     "src": "",
+     "id": "",
+     "file": "",
+     "at": "2026-12-24T00:32:57.591Z"
+    },
+    {
+     "name": "Musical_chairs",
+     "lang": "English",
+     "owner": "Others",
+     "arn": "09122026/AMLI/TERM/EQSTRIVE/V2",
+     "src": "",
+     "id": "",
+     "file": "",
+     "at": "2026-12-24T00:32:57.591Z"
+    },
+    {
+     "name": "Tech_with_viji",
+     "lang": "Telugu",
+     "owner": "TPM",
+     "arn": "TPM/INFLUENCER/TECHWITHVIJI/TELUGU/01",
+     "src": "15rczsQloR90H3K597fVDakSFt5yFRGmx",
+     "id": "1GxJs9yEFnmocHEwtCtsWsqwy52r9tuxY",
+     "file": "Tech_With_Viji_9X16.mp4",
+     "at": "2026-12-07T13:35:44.059Z"
+    },
+    {
+     "name": "AI_Cinematic",
+     "lang": "Telugu",
+     "owner": "TPM",
+     "arn": "AMLI/TERM/TPM/25/11/2026/ai_cinematic21/ Telugu01",
+     "src": "1rv_NzXFF_lrmvEZgBfd9t5OXfNR7-AGc",
+     "id": "1Bjx9AkXTOyQ3JGhENoDiDYOdWHOnsM8I",
+     "file": "ai_cinematic21 Telugu_9X16 .mp4",
+     "at": "2026-12-02T14:35:15.593Z"
+    },
+    {
+     "name": "Payday_prism",
+     "lang": "English",
+     "owner": "Vitra.ai",
+     "arn": "07122026/AMLI/TERM/NEW/DEC/V2",
+     "src": "12Yda0Fz-Xe7pdkkgdBMuLCsCl3ey7fGp",
+     "id": "1cn0ZQrE7tcHhrV1TA2R33hILwGeKLvQI",
+     "file": "IMG_9503.GIF",
+     "at": "2026-12-23T23:48:43.544Z"
+    },
+    {
+     "name": "Payday_elephant",
+     "lang": "English",
+     "owner": "Vitra.ai",
+     "arn": "07122026/AMLI/TERM/NEW/DEC/V1",
+     "src": "1ZORdTcmNywM4PG8wttMONzAUVnE33rIJ",
+     "id": "1AxpAJb7vM3CTnxL1tNAdXrvuNLyjv1mw",
+     "file": "IMG_9504.GIF",
+     "at": "2026-12-23T23:45:36.472Z"
+    },
+    {
+     "name": "Newlyweds",
+     "lang": "English",
+     "owner": "Vitra.ai",
+     "arn": "26112026/AMLI/TERM/NOV26/V4",
+     "src": "1G9vSMWbuqIbUjf_1XYtgG3tweD6tHXRC",
+     "id": "1hU27-tu6lfFDrX4V3aj87pWEp92RvOrA",
+     "file": "IMG_9439.GIF",
+     "at": "2026-12-23T02:11:43.990Z"
+    },
+    {
+     "name": "Fear school fees",
+     "lang": "English",
+     "owner": "Vitra.ai",
+     "arn": "26112026/AMLI/TERM/NOV26/V1",
+     "src": "1S0Vr0LN-N8F-c2Bw5AfqNBMNz_VPpgYB",
+     "id": "16mIXRGpPWrVDILspQDyRyQ0vqh5PGMKm",
+     "file": "IMG_9441.GIF",
+     "at": "2026-12-23T02:11:32.689Z"
+    },
+    {
+     "name": "Fear Home loan",
+     "lang": "English",
+     "owner": "Vitra.ai",
+     "arn": "26112026/AMLI/TERM/NOV26/V2",
+     "src": "13rGwbjeCswACXJpg3kztGQlBlkrL7FYR",
+     "id": "1y0n0_asMnWCQmS59jMjciJEZwwTP9-Je",
+     "file": "IMG_9440.GIF",
+     "at": "2026-12-23T02:11:16.172Z"
+    },
+    {
+     "name": "Whiteboard buy early",
+     "lang": "Hindi",
+     "owner": "TPM",
+     "arn": "TPM/WHITEBOARD/03",
+     "src": "1ZBWOOxkLoILJRR5J3-FbmHDYlLvxuIWP",
+     "id": "1kkY_v-dPhn67xWkMfoZXpRRa3Dl0Ekka",
+     "file": "WHITEBOARD_CPR_03_9X16.mp4",
+     "at": "2026-12-18T13:24:53.431Z"
+    },
+    {
+     "name": "Whiteboard Claim rejection",
+     "lang": "Hindi",
+     "owner": "TPM",
+     "arn": "TPM/WHITEBOARD/02",
+     "src": "1ALEXYX_Yh-4jPSgvDCxCJoRQ_eYDPqWK",
+     "id": "1KXfDLTKNpWibcUPZc6pruKHyMMfhyzzv",
+     "file": "WHITEBOARD_CPR_02_9X16.mp4",
+     "at": "2026-12-18T13:23:58.435Z"
+    },
+    {
+     "name": "Father daughter",
+     "lang": "Hindi",
+     "owner": "Others",
+     "arn": "09122026/AMLI/TERM/EQSTRIVE/V5",
+     "src": "1GIwEwXAWb5NwkIz6XomOr5ikxf5dWlsY",
+     "id": "1BvJHXgkpQJ_mhDkHmsn1DFW0ypVZsKdV",
+     "file": "9-16.mp4",
+     "at": "2026-12-22T13:26:55.806Z"
+    },
+    {
+     "name": "Invisible Man",
+     "lang": "English",
+     "owner": "Others",
+     "arn": "09122026/AMLI/TERM/EQSTRIVE/V3",
+     "src": "1ASQyg5A8sp5k3E3mG0ijzceEh-HduHG5",
+     "id": "1zNTNjcfY2BY6v36ngxGU4hHV3_SBbFNc",
+     "file": "axis term invisible man[9-16].mp4",
+     "at": "2026-12-15T07:55:46.497Z"
+    }
+   ],
+   "statics": [
+    {
+     "name": "Horse_toy",
+     "lang": "Kannada",
+     "owner": "Vitra.ai",
+     "arn": "18122026/AMLI/TERM/DEC26/V7",
+     "src": "10d5E1AwbEn2OY70Pl4fqZT0Lt0ycX-0d",
+     "at": "2026-12-24T00:12:19.744Z",
+     "files": [
+      "1lxHGZXcSFcyainrXA3n2cA1Fry68hkcp",
+      "1Ssc61ZD79DfppV8DL7t6isiiok1RnKVy",
+      "1zwHeK-Rs2EwjeTbWiM-FuDdyZfIXRJEr",
+      "1z3Fpqd6vjBzvwFSooPnzPizVyjP6e4AT"
+     ]
+    },
+    {
+     "name": "Coorg",
+     "lang": "Kannada",
+     "owner": "Vitra.ai",
+     "arn": "18122026/AMLI/TERM/DEC26/V8",
+     "src": "1vq9vigVAhblGuQfkj3_7WKkXZqP56gJX",
+     "at": "2026-12-24T00:11:23.885Z",
+     "files": [
+      "1Bxg9FHM1iy9sxVFUIf14Ie-HbiFMLoov",
+      "16a6rtPUmMsATYDwTN5zLwJTFEAqrGQ2j",
+      "10kGEHBhHkiPra9g-F7rIiISydSUZoqGl",
+      "1X_Wrv9uLuSczSCGfl1pjHNpFydK-m_C4"
+     ]
+    },
+    {
+     "name": "Shield",
+     "lang": "Marathi",
+     "owner": "Vitra.ai",
+     "arn": "18122026/AMLI/TERM/DEC26/V10",
+     "src": "12_21EApKJ-e-kvGHBbgpqDPhTm5YkfyA",
+     "at": "2026-12-24T00:09:41.914Z",
+     "files": [
+      "1uIJu0lf2bSNdLlbt_9Ztp_yjp7cfy8aP",
+      "1DHFfmWSKqpAVqxlsz7QwldGIS79eVyPS",
+      "1Lou5r5mQEx1GZlT22DcZKr3spJxm5cI1",
+      "1HKl5XeOIo6pLfq_nfh6pcc69Lnp-tMjA"
+     ]
+    },
+    {
+     "name": "Train_3_price",
+     "lang": "Tamil",
+     "owner": "Vitra.ai",
+     "arn": "18122026/AMLI/TERM/DEC26/V21",
+     "src": "1hE6MoPshxTQ9nRTSVOWIlnEvEQ64KPo7",
+     "at": "2026-12-24T00:06:55.290Z",
+     "files": [
+      "1Rx_eHXuo-n2kfoiaZyhq0suqXC4kAxjw",
+      "15zu9qFi0z9KwvQCYWLE0cd4I2Lo4hNWw",
+      "1PB8C9nULnb7wwFjHjeE18DCJXvDvdK0n",
+      "1atZO1x3KggrwH9ZnQfGA4_TPfH0ad9HN"
+     ]
+    },
+    {
+     "name": "Coffee_dabra",
+     "lang": "Tamil",
+     "owner": "Vitra.ai",
+     "arn": "18122026/AMLI/TERM/DEC26/V3",
+     "src": "1fczn2oNyZaj3m-S1Yct6YlepUeRl-Fql",
+     "at": "2026-12-24T00:05:58.577Z",
+     "files": [
+      "1YRWH8HHtbtpvHviCPaPJKiNAN_2sbHHm",
+      "1xFAXaQhcgZ4xmFwCuR6lwpS6urdxnuna",
+      "1KSK1umNi0BQ5Vun_lVk2IOkFcYZDVsLc",
+      "1xuQmHsFvSz8458k-bEFX5OQYAICxfFz2"
+     ]
+    },
+    {
+     "name": "Light_blue_home",
+     "lang": "Tamil",
+     "owner": "Vitra.ai",
+     "arn": "18122026/AMLI/TERM/DEC26/V1",
+     "src": "1idrOVdgcvw-BVSXYksWuJoOa7rzEYLxq",
+     "at": "2026-12-24T00:04:40.465Z",
+     "files": [
+      "1DJD5jRovCL1IDRATTOmL88O5_Fgpx54u",
+      "1wDOYqveVdqHyhD5LCWjLY7_CL18DCG1i",
+      "1lAkm18eG0dYKOT7eQpVAyA2cSX5CyGkj",
+      "1UK0JISPx8ASVu7IcIRnbUEXO8_aSLKEH"
+     ]
+    },
+    {
+     "name": "Bridge_3_price",
+     "lang": "Telugu",
+     "owner": "Vitra.ai",
+     "arn": "18122026/AMLI/TERM/DEC26/V5",
+     "src": "1bciQTV9f1i4ii1sjZqAzuM1sOjNY58H-",
+     "at": "2026-12-24T00:00:34.416Z",
+     "files": [
+      "1yaRwtvGa9MZZQtUebC7t5JDcXtgJEoFW",
+      "1pYWRHLkB-JIH5epDYhoIbgPmNwM6Feq6",
+      "1G_Uxhs3LAF6lYh5JLQH78zCSex4vtHWf",
+      "1P3nG4gvA7J7t9aUf4p1RSw0oq2BcujIq"
+     ]
+    },
+    {
+     "name": "Cheriyal_painting",
+     "lang": "Telugu",
+     "owner": "Vitra.ai",
+     "arn": "18122026/AMLI/TERM/DEC26/V4",
+     "src": "1yKBClRyyHn_1Fj8UfabsZhZEI8U93bKX",
+     "at": "2026-12-23T23:58:21.747Z",
+     "files": [
+      "1vHpEqgJ1oOfbYZips4TJXN8rdBNjUuOQ",
+      "1WUK81OPmd2OSrj_A8l8L_XV-u0mnCHdx",
+      "1gqPYMIM-DMu_Ee7QYrtbpd6AqSge3NTm",
+      "1uRL_Ft6ou4C-ZGrNDnV0BU2AH59qW8Fz"
+     ]
+    },
+    {
+     "name": "Metro_line",
+     "lang": "Telugu",
+     "owner": "Vitra.ai",
+     "arn": "18122026/AMLI/TERM/DEC26/V6",
+     "src": "1OLZFHiRSmJGKNghhdFGCAuYpwYxQdfZ6",
+     "at": "2026-12-23T23:57:03.864Z",
+     "files": [
+      "1B7eebnkICgsFcafPjf9vInbsJDuc43l0",
+      "1SyKvNjTbIZyp9dQySBXPUl-bro27xssU",
+      "1n_SAvZ4BDCNTOybWvZOCUYP5bJnWhdYW",
+      "1DzRaE_c5cV7X31sZo57mTClMnDwtSh0Y"
+     ]
+    },
+    {
+     "name": "Hindi_bombay",
+     "lang": "Hindi",
+     "owner": "Vitra.ai",
+     "arn": "18122026/AMLI/TERM/DEC26/V9",
+     "src": "1Xj93nKzTavxC6TWn8nI6FSJmPHASZg0f",
+     "at": "2026-12-23T23:54:26.933Z",
+     "files": [
+      "16dC5IcRrgNNwIF98QswvBlS6Xy0NUP7I",
+      "1XXfubh9_BFqFNN-FuF_0Z-UH692NgcW-",
+      "1TzqwYP6k4hmOScL8Kn7O3CkyWaMClB1Q",
+      "1VKjUZjQ3T04jgX1BjnbFnP9sR6-EaSUL"
+     ]
+    },
+    {
+     "name": "Wedding_knot",
+     "lang": "English",
+     "owner": "Vitra.ai",
+     "arn": "07122026/AMLI/TERM/NEW/DEC/V4",
+     "src": "1KutaMLpL-7duuwLQHSYeQe362he-bzPn",
+     "at": "2026-12-23T23:51:16.738Z",
+     "files": [
+      "1TBnKFlD_xcDC-OMkpRHMdpVjGrrVFqHU",
+      "1LJiTpw38HV90Ed5ZhdRr-ADiOYM5C_Ci",
+      "15nQptHwdW4kDUTwVORVs3iYTiL_sINIC",
+      "1zY9njcG06mhWe_KFgpV-aXmvcIjxycOo"
+     ]
+    },
+    {
+     "name": "Wedding_list",
+     "lang": "English",
+     "owner": "Vitra.ai",
+     "arn": "07122026/AMLI/TERM/NEW/DEC/V3",
+     "src": "1dw2VRaTN-BKJMc4B_una3fI8jNmv7cO-",
+     "at": "2026-12-23T23:50:13.348Z",
+     "files": [
+      "1Xo9DnhVAQFwfR2Ia8BgG6T3TKCkJCfcX",
+      "1D9drfYXQeRhDbXyiJF3EGly_BqmSsoFA",
+      "1-B071eKpwgOb2DIapl9Fa2ALTI6fqFo9",
+      "1poMxUJDwV-unjeP5B7KJfnGsuKAfsOya"
+     ]
+    },
+    {
+     "name": "Malayalam_winter_dark",
+     "lang": "Malayalam",
+     "owner": "FCB",
+     "arn": "01122026/AMLI/TERM/C3/Vitra",
+     "src": "1d1TkhQhLp5n3S6Fbb5nKnZ4KHGL70LED",
+     "at": "2026-12-23T23:40:48.870Z",
+     "files": [
+      "1Jh-ZjOs1L8_y-7SRB4nVoSTaustsCMET",
+      "1I0phH2Cv2VXkZIPcnZ6LIK0F4GvMjOSX",
+      "1zk13Nd_ZUBjUODT7sv5a3Xua-EZrQzc6",
+      "1ynUZiYI-4F-VkOMh_SKPtSgUcWcOwiZD"
+     ]
+    },
+    {
+     "name": "Malayalam_winter_light",
+     "lang": "Malayalam",
+     "owner": "FCB",
+     "arn": "01122026/AMLI/TERM/C2/Vitra",
+     "src": "1WQHOOXV-tf5Nlj_dOOttBmYHFp11AWT8",
+     "at": "2026-12-23T23:40:26.803Z",
+     "files": [
+      "1x4kiD4rYQgynUdvNrlLXCao5HnTVDGkQ",
+      "1X_BydemFvcmV53-5hpEUBhBYqCZQoe6R",
+      "1ep3dbqEcUd7V3uMcjlB4du6NFKQrCS0C",
+      "1CuyfjkCdRXrmxFNsWfS59SyU29Z_Ckbs"
+     ]
+    },
+    {
+     "name": "Tamil_winter_dark",
+     "lang": "Tamil",
+     "owner": "FCB",
+     "arn": "01122026/AMLI/TERM/C3/Vitra",
+     "src": "1oF-KMOvtbg40bg_YKgd8DfR6e9CFC3Sk",
+     "at": "2026-12-23T23:36:05.529Z",
+     "files": [
+      "12-ZzMIHrDK7aB7_7l9G4iQHL2z2JZmDw",
+      "1TSYB0Mw0YSmUa6ACPXqS9yckpAXl_t-i",
+      "1LEPiuKEGnmwA5cvoVQBihlyG_i022G4g",
+      "1b0mC66SadOoNab0g9zLZJjEN_DmLeeCx"
+     ]
+    },
+    {
+     "name": "Tamil_winter_light",
+     "lang": "Tamil",
+     "owner": "FCB",
+     "arn": "01122026/AMLI/TERM/C2/Vitra",
+     "src": "1mfZtbxRTC0UZVxa2ZQGji8eWz9ZqR7t4",
+     "at": "2026-12-23T23:34:56.351Z",
+     "files": [
+      "1N22gbmSdDNRfmvJ-Qg9Z7TvL33NXyqIn",
+      "1Ms-9TI5X5XyXffhVaPzBXSiGOgfMVjEE",
+      "10la1jKl80AXPlJn-Mx9BwFKCotCy3qQR",
+      "1EJkve5gSc5ZVgR1Lu8YFdmu-aC7pTdd2"
+     ]
+    },
+    {
+     "name": "Telugu_winter_dark",
+     "lang": "Telugu",
+     "owner": "FCB",
+     "arn": "01122026/AMLI/TERM/C3/Vitra",
+     "src": "1FGPODH_a4zL1a-As5im5cQLuyDVc07AL",
+     "at": "2026-12-23T23:32:39.764Z",
+     "files": [
+      "137qnLuR6wKD_0eyoL-5FVEN_RtBXiI_9",
+      "16KlmwuNJEkNC3FcoPDMhXlVi01YeNRB1",
+      "1rDvod2AVIO7TKkMiAyE0rKU_7tuDb3-w",
+      "1OWWMC3K8Hxi-N7T5Z0VqG-6SMfxneVvP"
+     ]
+    },
+    {
+     "name": "Telugu_winter_light",
+     "lang": "Telugu",
+     "owner": "FCB",
+     "arn": "01122026/AMLI/TERM/C2/Vitra",
+     "src": "1w09VUPK3X7axiC41HfLHM55nYOBVrVCo",
+     "at": "2026-12-23T23:27:11.496Z",
+     "files": [
+      "1U7wOW0hsXw6FvnDbuH2AYuzVvkYhSJkN",
+      "1KOYxYsrOj6RKG0Q7yEV9D02x4LiJJk3L",
+      "1tO9elQ6334SlQSSQmHbZu3PesdozNLsF",
+      "1oDWONjMK0bAdWa4mUp2poSUH2U9mQfm9"
+     ]
+    },
+    {
+     "name": "New Year_2CR",
+     "lang": "English",
+     "owner": "bhAI",
+     "arn": "16122026/AMLI/TERM/DECEMBER/26/C1",
+     "src": "1TlV0jd9M9Psb0sG2fbeOZ7L8gV-qTD4W",
+     "at": "2026-12-18T11:10:23.055Z",
+     "files": [
+      "1LaY4Vc0vXcTqB7eUmXL4Dhj4ZQfTkKrL",
+      "1d6RfXgX4FOKBoQnKf6kM5UgzkldyUHwp",
+      "1n6OhnVdXR1QUVPSC9hLoNW9Nz_vw6ZpA",
+      "1v2cy2o89Gi6wHjKwGqWUOOFteX-tel72"
+     ]
+    },
+    {
+     "name": "New year_RS_3 Price",
+     "lang": "English",
+     "owner": "bhAI",
+     "arn": "16122026/AMLI/TERM/DECEMBER/26/C4",
+     "src": "1IQQj4_MU-X-WbWzzWUJt6lSqXdVrp85o",
+     "at": "2026-12-18T11:10:06.018Z",
+     "files": [
+      "1Xr-gYpSxpNteVsDVt9ANqesno1J8UYly",
+      "18L2VTmX3jf9DIFEEEBROk8ZauP2f5ze-",
+      "1xbfCIaacgYF3bimY5l7URn3SwPbbeJ53",
+      "1rzPJcpGA4w1xkdmMfhCUYYvueyNsWClr"
+     ]
+    },
+    {
+     "name": "New year _RS family _3 Price",
+     "lang": "English",
+     "owner": "bhAI",
+     "arn": "16122026/AMLI/TERM/DECEMBER/26/C5",
+     "src": "1E_l8AoHkJ9C9UlWSOC-iu7CHxmqBTwtf",
+     "at": "2026-12-18T11:09:48.854Z",
+     "files": [
+      "1YyP4vKUPZfebc0srLoilaaa1lUwp3W27",
+      "1PaCUI8h4Lt5ee7j3GUuMkRXezu74iayC",
+      "1IGhhGbmo85JLMVMbPHmNcmEV3nju9wTo",
+      "1R0ZoAtTJpAggnwQ9vOFOEU6RvfDoqyQf"
+     ]
+    },
+    {
+     "name": "New year_1CR",
+     "lang": "English",
+     "owner": "bhAI",
+     "arn": "16122026/AMLI/TERM/DECEMBER/26/C3",
+     "src": "10QEeVmnhmnjH9Z44CtSEwM_ZpXsMfCzI",
+     "at": "2026-12-18T11:09:23.265Z",
+     "files": [
+      "1U1M-zndqltMR2xsm0uWON5xR1GtU5_CF",
+      "1zQVuUjOlbtWE_xWQ06nsZuUwD6F8iatb",
+      "1XYqXDim-N49cXwxYveZb6HOK1uHZJaBG",
+      "1lqpsY8ODbb0R7hwhWrucGEssw-7hXUEn"
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-w3",
    "title": "Week 3 · December",
@@ -3772,6 +4230,42 @@
   "1zmrM9juORuw11HLl2UO11aJtXiVoAptl|static|christmasfamily|tamil",
   "1iwqimz-p6YN_Rz3ctTPROZ9yfX-FFZ-p|static|fatherdaughtercricket|telugu",
   "1tvk5_zzf5d-XesAE3nmET0Mk_Y6_gztw|video|fearhusbandwife|hindi",
-  "18zDmNf5sWG0TCFqXkpHMsVOOfaS_bZtv|video|feartejas|marathi"
+  "18zDmNf5sWG0TCFqXkpHMsVOOfaS_bZtv|video|feartejas|marathi",
+  "1ASQyg5A8sp5k3E3mG0ijzceEh-HduHG5|video|invisibleman|english",
+  "1GIwEwXAWb5NwkIz6XomOr5ikxf5dWlsY|video|fatherdaughter|hindi",
+  "1ALEXYX_Yh-4jPSgvDCxCJoRQ_eYDPqWK|video|whiteboardclaimrejection|hindi",
+  "1ZBWOOxkLoILJRR5J3-FbmHDYlLvxuIWP|video|whiteboardbuyearly|hindi",
+  "13rGwbjeCswACXJpg3kztGQlBlkrL7FYR|video|fearhomeloan|english",
+  "1S0Vr0LN-N8F-c2Bw5AfqNBMNz_VPpgYB|video|fearschoolfees|english",
+  "1G9vSMWbuqIbUjf_1XYtgG3tweD6tHXRC|video|newlyweds|english",
+  "10QEeVmnhmnjH9Z44CtSEwM_ZpXsMfCzI|static|newyear1cr|english",
+  "1E_l8AoHkJ9C9UlWSOC-iu7CHxmqBTwtf|static|newyearrsfamily3price|english",
+  "1IQQj4_MU-X-WbWzzWUJt6lSqXdVrp85o|static|newyearrs3price|english",
+  "1TlV0jd9M9Psb0sG2fbeOZ7L8gV-qTD4W|static|newyear2cr|english",
+  "1w09VUPK3X7axiC41HfLHM55nYOBVrVCo|static|teluguwinterlight|telugu",
+  "1FGPODH_a4zL1a-As5im5cQLuyDVc07AL|static|teluguwinterdark|telugu",
+  "1mfZtbxRTC0UZVxa2ZQGji8eWz9ZqR7t4|static|tamilwinterlight|tamil",
+  "1oF-KMOvtbg40bg_YKgd8DfR6e9CFC3Sk|static|tamilwinterdark|tamil",
+  "1WQHOOXV-tf5Nlj_dOOttBmYHFp11AWT8|static|malayalamwinterlight|malayalam",
+  "1d1TkhQhLp5n3S6Fbb5nKnZ4KHGL70LED|static|malayalamwinterdark|malayalam",
+  "1ZORdTcmNywM4PG8wttMONzAUVnE33rIJ|video|paydayelephant|english",
+  "12Yda0Fz-Xe7pdkkgdBMuLCsCl3ey7fGp|video|paydayprism|english",
+  "1dw2VRaTN-BKJMc4B_una3fI8jNmv7cO-|static|weddinglist|english",
+  "1KutaMLpL-7duuwLQHSYeQe362he-bzPn|static|weddingknot|english",
+  "1Xj93nKzTavxC6TWn8nI6FSJmPHASZg0f|static|hindibombay|hindi",
+  "1OLZFHiRSmJGKNghhdFGCAuYpwYxQdfZ6|static|metroline|telugu",
+  "1yKBClRyyHn_1Fj8UfabsZhZEI8U93bKX|static|cheriyalpainting|telugu",
+  "1bciQTV9f1i4ii1sjZqAzuM1sOjNY58H-|static|bridge3price|telugu",
+  "1idrOVdgcvw-BVSXYksWuJoOa7rzEYLxq|static|lightbluehome|tamil",
+  "1fczn2oNyZaj3m-S1Yct6YlepUeRl-Fql|static|coffeedabra|tamil",
+  "1hE6MoPshxTQ9nRTSVOWIlnEvEQ64KPo7|static|train3price|tamil",
+  "12_21EApKJ-e-kvGHBbgpqDPhTm5YkfyA|static|shield|marathi",
+  "1vq9vigVAhblGuQfkj3_7WKkXZqP56gJX|static|coorg|kannada",
+  "10d5E1AwbEn2OY70Pl4fqZT0Lt0ycX-0d|static|horsetoy|kannada",
+  "1rv_NzXFF_lrmvEZgBfd9t5OXfNR7-AGc|video|aicinematic|telugu",
+  "15rczsQloR90H3K597fVDakSFt5yFRGmx|video|techwithviji|telugu",
+  "nolink|video|musicalchairs|english",
+  "nolink|video|fearp2c|english",
+  "nolink|video|saikrishnavarkala|telugu"
  ]
 }

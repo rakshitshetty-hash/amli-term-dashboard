@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T00:32:32.865Z",
+ "updatedAt": "2026-12-24T12:35:37.934Z",
  "note": "Add each new week at the TOP of weeks[]. Only tracker rows (Term - Brand tab). videos[]: one vertical 9:16 file per row. statics[]: all image files in the row's folder. lang 'English' = English, everything else = Vernacular. New rows are added automatically by apps-script/creatives/Code.gs (syncWeekly) at 6 am and 6 pm IST; 'synced' lists the tracker rows already added.",
  "weeks": [
   {
@@ -8,6 +8,46 @@
    "from": "2026-12-24",
    "range": "Tracker rows added 24 Dec",
    "videos": [
+    {
+     "name": "Old_meets_young",
+     "lang": "Hindi",
+     "owner": "Others",
+     "arn": "09122026/AMLI/TERM/EQSTRIVE/V7",
+     "src": "1dSsZPHgmNpzgrchI3yY2bEtxuhMKnNla",
+     "id": "11axdK9jxg4z2hJV6mrYj0qxQRXbRCLoV",
+     "file": "9-16.mp4",
+     "at": "2026-12-18T15:22:10.213Z"
+    },
+    {
+     "name": "SaiKrishna_varkala",
+     "lang": "Telugu",
+     "owner": "TPM",
+     "arn": "AMLI/TELUGU/TPM/25/11/2026/01",
+     "src": "1HxsxqPu4Og7rYlCWuimBOB5zcekLs_xo",
+     "id": "1OiptX2j4bvaSaFLZWpwr2bkpM6iE55Ld",
+     "file": "AMLI_TELUGU_INFLUENCER_9X16.mp4",
+     "at": "2026-12-01T10:08:39.157Z"
+    },
+    {
+     "name": "Fear_p2C",
+     "lang": "English",
+     "owner": "Others",
+     "arn": "09122026/AMLI/TERM/EQSTRIVE/V3",
+     "src": "1sh3vwTOCSXd-b_8woCLf1ahLMVAx05tR",
+     "id": "1sUBRe7ARpLRXUtj652inkDcsMK_ApLkz",
+     "file": "9-16.mp4",
+     "at": "2026-12-23T14:27:02.473Z"
+    },
+    {
+     "name": "Musical_chairs",
+     "lang": "English",
+     "owner": "Others",
+     "arn": "09122026/AMLI/TERM/EQSTRIVE/V2",
+     "src": "1iThlQQ4EwW2dYAcgak_diaVY9tiD7ftc",
+     "id": "1nKI-NZqtMBfkju0SrjvTT2U0Jf7L5IEu",
+     "file": "9-16.mp4",
+     "at": "2026-12-23T14:26:33.723Z"
+    },
     {
      "name": "SaiKrishna_varkala",
      "lang": "Telugu",
@@ -150,6 +190,44 @@
     }
    ],
    "statics": [
+    {
+     "name": "Untitled static (no name, row 994)",
+     "lang": "Unknown",
+     "owner": "FCB",
+     "arn": "",
+     "src": "",
+     "at": "2026-12-24T12:35:43.437Z",
+     "files": []
+    },
+    {
+     "name": "Payday_ny_resolutions",
+     "lang": "English",
+     "owner": "FCB",
+     "arn": "21122026/AMLI/TERM/Pay Day /C2/McCann",
+     "src": "1ToxkvUSd8dyqePJRgKGmn0A0GguLTalO",
+     "at": "2026-12-24T09:11:46.320Z",
+     "files": [
+      "1Ig1O6BngMBym0ZD7tr34EQmM3ugP-z5V",
+      "1GuO0r9iAFxvuADQVJLZQbByFwtxwpylh",
+      "1ovjDWNNv6n2xRAgVBi_N8LbeISiyqe3-",
+      "19D9WqJEs3H2wiZOr2bm9nRx07xP7gpPL",
+      "1gEZv4xDkKB7n3Ip9AiUuBzWMZzxjoKFB"
+     ]
+    },
+    {
+     "name": "Payday _ny_family27",
+     "lang": "English",
+     "owner": "FCB",
+     "arn": "21122026/AMLI/TERM/Pay Day /C3/McCann",
+     "src": "1RKu8JhLMTXk0y-hgdHNhD1tCGf9-fgNs",
+     "at": "2026-12-24T09:09:40.842Z",
+     "files": [
+      "11D8vxXM6ugFn3qxtQ0FECqPL-4Tf9UXy",
+      "1W2TH7xBJ1Ot0daxh7IyiJyarXPahe1Fq",
+      "1ujBOmQR2HWpQ8Ewv0nP0MekZFukORo4B",
+      "1R2lpdu-_pE0jlBlgatlOR4tg_Hzbcdue"
+     ]
+    },
     {
      "name": "Horse_toy",
      "lang": "Kannada",
@@ -4266,6 +4344,13 @@
   "15rczsQloR90H3K597fVDakSFt5yFRGmx|video|techwithviji|telugu",
   "nolink|video|musicalchairs|english",
   "nolink|video|fearp2c|english",
-  "nolink|video|saikrishnavarkala|telugu"
+  "nolink|video|saikrishnavarkala|telugu",
+  "1iThlQQ4EwW2dYAcgak_diaVY9tiD7ftc|video|musicalchairs|english",
+  "1sh3vwTOCSXd-b_8woCLf1ahLMVAx05tR|video|fearp2c|english",
+  "1HxsxqPu4Og7rYlCWuimBOB5zcekLs_xo|video|saikrishnavarkala|telugu",
+  "1dSsZPHgmNpzgrchI3yY2bEtxuhMKnNla|video|oldmeetsyoung|hindi",
+  "1RKu8JhLMTXk0y-hgdHNhD1tCGf9-fgNs|static|paydaynyfamily27|english",
+  "1ToxkvUSd8dyqePJRgKGmn0A0GguLTalO|static|paydaynyresolutions|english",
+  "nolink|static||"
  ]
 }

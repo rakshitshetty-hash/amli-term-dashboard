@@ -1,13 +1,23 @@
 {
- "updatedAt": "2026-12-24T12:35:37.934Z",
+ "updatedAt": "2026-12-25T00:32:30.901Z",
  "note": "Add each new week at the TOP of weeks[]. Only tracker rows (Term - Brand tab). videos[]: one vertical 9:16 file per row. statics[]: all image files in the row's folder. lang 'English' = English, everything else = Vernacular. New rows are added automatically by apps-script/creatives/Code.gs (syncWeekly) at 6 am and 6 pm IST; 'synced' lists the tracker rows already added.",
  "weeks": [
   {
    "id": "2026-12-w4",
    "title": "Week 4 · December",
    "from": "2026-12-24",
-   "range": "Tracker rows added 24 Dec",
+   "range": "Tracker rows added 24–25 Dec",
    "videos": [
+    {
+     "name": "Little_loves",
+     "lang": "Kannada",
+     "owner": "TPM",
+     "arn": "TPM/25/11/26/LITTLELOVES",
+     "src": "16Oc9taEf24b6AdYtIYbmqx9Quqdt4LjT",
+     "id": "1BT4PgMG5R4i0DATmJ_DhBJyQBHXrstAS",
+     "file": "LittleLoves_9X16.mp4",
+     "at": "2026-12-03T17:03:04.074Z"
+    },
     {
      "name": "Old_meets_young",
      "lang": "Hindi",
@@ -190,6 +200,15 @@
     }
    ],
    "statics": [
+    {
+     "name": "Payday_ny_salary credited",
+     "lang": "Unknown",
+     "owner": "FCB",
+     "arn": "",
+     "src": "",
+     "at": "2026-12-25T00:32:30.906Z",
+     "files": []
+    },
     {
      "name": "Untitled static (no name, row 994)",
      "lang": "Unknown",
@@ -4351,6 +4370,8 @@
   "1dSsZPHgmNpzgrchI3yY2bEtxuhMKnNla|video|oldmeetsyoung|hindi",
   "1RKu8JhLMTXk0y-hgdHNhD1tCGf9-fgNs|static|paydaynyfamily27|english",
   "1ToxkvUSd8dyqePJRgKGmn0A0GguLTalO|static|paydaynyresolutions|english",
-  "nolink|static||"
+  "nolink|static||",
+  "nolink|static|paydaynysalarycredited|",
+  "16Oc9taEf24b6AdYtIYbmqx9Quqdt4LjT|video|littleloves|kannada"
  ]
 }

@@ -1,12 +1,76 @@
 {
- "as_of": "2026-12-22",
- "source": "AMLI_GA4_Term_Consolidated_Report_23rd_Dec_2026.xlsx",
+ "as_of": "2026-12-27",
+ "source": "AMLI_GA4_Term_Consolidated_Report_28th_Dec_2026.xlsx",
  "creatives": {
+  "2026-12-w4|Payday_elephant": {
+   "spend": 13494,
+   "leads": 31,
+   "ql": 24,
+   "qqg": 5,
+   "ads": [
+    "(not in Meta) vitraai_term_gif_payday_elephant_light_center_brandedai_english_aiothers_vector_2cr892_men_bel",
+    "Vitraai_Term_GIF_Payday_elephant_light_center_BrandedAI_English_AIOthers_Vector_2cr892_Men_Below15_TermInsurance_2in1_24122026"
+   ],
+   "first": "2026-12-24"
+  },
+  "2026-12-w4|Whiteboard buy early": {
+   "spend": 231554,
+   "leads": 518,
+   "ql": 486,
+   "qqg": 56,
+   "ads": [
+    "(not in Meta) tpm_term_video_whiteboardbuyearly_brandedai_hindi_aiothers_vector_1cr706_men_above60_t",
+    "TPM_Term_Video_Whiteboardbuyearly_BrandedAI_Hindi_AIOthers_Vector_1cr706_Men_Above60_TermInsurance_1Benefit_24122026"
+   ],
+   "first": "2026-12-24"
+  },
+  "2026-12-w4|Whiteboard Claim rejection": {
+   "spend": 30355,
+   "leads": 52,
+   "ql": 46,
+   "qqg": 4,
+   "ads": [
+    "TPM_Term_Video_WhiteboardClaimrejection_BrandedAI_Hindi_AIOthers_Vector_Generic_Above60_TermInsurance_1Benefit_24122026"
+   ],
+   "first": "2026-12-24"
+  },
+  "2026-12-w4|Father daughter": {
+   "spend": 12163,
+   "leads": 15,
+   "ql": 13,
+   "qqg": 1,
+   "ads": [
+    "(not in Meta) others_term_video_fatherdaughter_cartoon_brandedai_hindi_aiothers_animation_2cr892_men",
+    "Others_Term_Video_Fatherdaughter_Cartoon_BrandedAI_Hindi_AIOthers_Animation_2cr892_Men_46to60_TermInsurance_Generic_24122026"
+   ],
+   "first": "2026-12-24"
+  },
+  "2026-12-w4|Wedding_list": {
+   "spend": 1635,
+   "leads": 4,
+   "ql": 3,
+   "qqg": 1,
+   "ads": [
+    "(not in Meta) vitraai_term_static_wedding_list_brandedai_english_aiothers_vector_2cr892_men_na_terminsurance__241220",
+    "Vitraai_Term_Static_Wedding_list_BrandedAI_English_AIOthers_Vector_2cr892_Men_NA_TermInsurance__24122026"
+   ],
+   "first": "2026-12-24"
+  },
+  "2026-12-w4|Telugu_winter_light": {
+   "spend": 1675,
+   "leads": 13,
+   "ql": 9,
+   "qqg": 1,
+   "ads": [
+    "FCB_Term_Static_Telugu_winter_light_BrandedAI_Telugu_AIOthers__2cr892_Men__TermInsurance__24122026"
+   ],
+   "first": "2026-12-24"
+  },
   "2026-12-w3|Fear_Tejas": {
-   "spend": 6661,
-   "leads": 6,
-   "ql": 5,
-   "qqg": 2,
+   "spend": 25008,
+   "leads": 25,
+   "ql": 19,
+   "qqg": 3,
    "ads": [
     "(not in Meta) inhouse_term_video_fear_tejas_brandednonai_marathi_inhouse_human_2cr892_men_46to60_termins",
     "Inhouse_Term_Video_Fear_Tejas_BrandedNonAI_Marathi_Inhouse_Human_2cr892_Men_46to60_TermInsurance_2in1_22122026"
@@ -14,10 +78,10 @@
    "first": "2026-12-22"
   },
   "2026-12-w3|GIF_cartoon_family_laughing": {
-   "spend": 5745,
-   "leads": 15,
-   "ql": 8,
-   "qqg": 0,
+   "spend": 28409,
+   "leads": 69,
+   "ql": 42,
+   "qqg": 6,
    "ads": [
     "TPM_Term_GIF_cartoon_family_laughing_center_traditional_outdoor_light_BrandedAI_Tamil_AIOthers_Human_2Cr30Day_NA_TermInsurance_light_21122026"
    ],
@@ -29,35 +93,89 @@
    "ql": 44,
    "qqg": 4,
    "ads": [
+    "(not in Meta) tpm_term_video_whiteboard_claim_rejection_brandedai_hindi_aiothers_dialogue_2cr892_men_46to60_terminsurance_2in1_16122026",
+    "(not in Meta) tpm_term_video_whiteboardclaimrejection_brandedai_hindi_aiothers_vector_generic_above6",
     "TPM_Term_Video_Whiteboard_claim_rejection_BrandedAI_Hindi_AIOthers_Dialogue_2cr892_Men_46to60_TermInsurance_2in1_16122026"
    ],
    "first": "2026-12-16"
   },
   "2026-12-w3|Father_daughter_cricket": {
-   "spend": 1201,
-   "leads": 3,
-   "ql": 2,
-   "qqg": 1,
+   "spend": 2802,
+   "leads": 7,
+   "ql": 5,
+   "qqg": 2,
    "ads": [
     "Vitraai_Term_Static_Father_daughter_cricket_right_casual_outdoor_light_BrandedAI_Telugu_AIOthers_Human_2cr892_Men_NA_TermInsurance_light_21122026"
    ],
    "first": "2026-12-22"
   },
   "2026-12-w3|Christmas_family": {
-   "spend": 5664,
-   "leads": 8,
-   "ql": 4,
-   "qqg": 1,
+   "spend": 14397,
+   "leads": 25,
+   "ql": 14,
+   "qqg": 2,
    "ads": [
     "Vitraai_Term_Static_Christmas_family_left_light_traditional_indoor_BrandedAI_Tamil_AIOthers_Human_2cr892_Men_NA_TermInsurance_light_21122026"
    ],
    "first": "2026-12-22"
   },
-  "2026-12-w3|Holiday_sweater": {
-   "spend": 4982,
-   "leads": 11,
-   "ql": 8,
+  "2026-12-w3|Cartoon_family": {
+   "spend": 13511,
+   "leads": 28,
+   "ql": 16,
+   "qqg": 1,
+   "ads": [
+    "Vitraai_Term_Static_Cartoon_family_left_light_outdoor_traditional_BrandedAI_Tamil_AIOthers_Human_2cr892_Men_NA_TermInsurance_light_21122026"
+   ],
+   "first": "2026-12-23"
+  },
+  "2026-12-w3|Father_daughter_baking": {
+   "spend": 1340,
+   "leads": 5,
+   "ql": 3,
+   "qqg": 0,
+   "ads": [
+    "Vitraai_Term_Static_Father_daughter_baking_left_inside_traditional_light_BrandedAI_Marathi_AIOthers_Human_2cr892_Men_NA_TermInsurance_light_21122026"
+   ],
+   "first": "2026-12-23"
+  },
+  "2026-12-w3|Family_top": {
+   "spend": 21793,
+   "leads": 56,
+   "ql": 37,
+   "qqg": 7,
+   "ads": [
+    "Vitraai_Term_Static_Family_top_left_light_traditional_outdoor_BrandedAI_Kannada_AIOthers_Human_2cr892_Men_NA_TermInsurance_light_21122026"
+   ],
+   "first": "2026-12-23"
+  },
+  "2026-12-w3|Family_painting": {
+   "spend": 29638,
+   "leads": 70,
+   "ql": 48,
    "qqg": 3,
+   "ads": [
+    "(not in Meta) vitraai_term_static_family_painting_right_casual_outdoor_brandedai_hindi_aiothers_animation_2c",
+    "Vitraai_Term_Static_Family_painting_right_casual_outdoor_BrandedAI_Hindi_AIOthers_Animation_2cr892_Men_NA_TermInsurance_light_24122026"
+   ],
+   "first": "2026-12-24"
+  },
+  "2026-12-w3|Family_baby": {
+   "spend": 87297,
+   "leads": 160,
+   "ql": 110,
+   "qqg": 12,
+   "ads": [
+    "(not in Meta) vitraai_term_static_family_baby_casual_outdoor_right_brandedai_hindi_aiothers_animation_2cr892",
+    "Vitraai_Term_Static_Family_baby_casual_outdoor_right_BrandedAI_Hindi_AIOthers_Animation_2cr892_Men_NA_TermInsurance_light_24122026"
+   ],
+   "first": "2026-12-24"
+  },
+  "2026-12-w3|Holiday_sweater": {
+   "spend": 40627,
+   "leads": 68,
+   "ql": 50,
+   "qqg": 16,
    "ads": [
     "(not in Meta) fcb_term_static_holiday_sweater_center_brandedai_english_aiothers_vector_1cr590_2cr892_3cr",
     "FCB_Term_Static_Holiday_sweater_center_BrandedAI_English_AIOthers_Vector_1Cr590_2Cr892_3Cr1297_NA_TermInsurance_DarkBlue_22122026"
@@ -65,10 +183,10 @@
    "first": "2026-12-22"
   },
   "2026-12-w3|Holiday_snow_globe": {
-   "spend": 8707,
-   "leads": 10,
-   "ql": 7,
-   "qqg": 0,
+   "spend": 13810,
+   "leads": 30,
+   "ql": 19,
+   "qqg": 2,
    "ads": [
     "(not in Meta) fcb_term_static_holiday_snow_globe_center_brandedai_english_aiothers_vector_1cr590_2cr892_",
     "FCB_Term_Static_Holiday_snow_globe_center_BrandedAI_English_AIOthers_Vector_1Cr590_2Cr892_3Cr1297_NA_TermInsurance_DarkBlue_22122026"
@@ -76,7 +194,7 @@
    "first": "2026-12-22"
   },
   "2026-12-w3|holiday_RS": {
-   "spend": 1639,
+   "spend": 3387,
    "leads": 1,
    "ql": 0,
    "qqg": 0,
@@ -87,40 +205,40 @@
    "first": "2026-12-22"
   },
   "2026-12-w2|GIF balance": {
-   "spend": 12591,
-   "leads": 9,
-   "ql": 9,
-   "qqg": 1,
+   "spend": 37795,
+   "leads": 17,
+   "ql": 17,
+   "qqg": 2,
    "ads": [
     "TPM_Term_Video_GIF_balance_BrandedAI_English_AIOthers_Vector_2cr892_Men__TermInsurance_DarkBlue_16122026"
    ],
    "first": "2026-12-16"
   },
   "2026-12-w2|AI_Special_exit_value": {
-   "spend": 440427,
-   "leads": 735,
-   "ql": 659,
-   "qqg": 73,
+   "spend": 481891,
+   "leads": 799,
+   "ql": 717,
+   "qqg": 79,
    "ads": [
     "Others_Term_Video_AI_Special_exit_value_AI_Hindi_AIOthers_Human_2cr892_Men_46to60_TermInsurance_3in1_14122026"
    ],
    "first": "2026-12-14"
   },
   "2026-12-w2|Dr health bites": {
-   "spend": 96119,
-   "leads": 178,
-   "ql": 156,
-   "qqg": 20,
+   "spend": 116686,
+   "leads": 194,
+   "ql": 170,
+   "qqg": 24,
    "ads": [
     "TPM_Term_Video_Drhealthbites_AI_Hindi_InfluencerUGC_Skit_2cr892_Men_Above60_TermInsurance_3in1_14122026"
    ],
    "first": "2026-12-14"
   },
   "2026-12-w2|Coin_falling_gif": {
-   "spend": 44820,
-   "leads": 67,
-   "ql": 43,
-   "qqg": 5,
+   "spend": 51248,
+   "leads": 78,
+   "ql": 52,
+   "qqg": 6,
    "ads": [
     "TPM_Term_Video_Coin_falling_gif_BrandedAI_English_AIOthers_Vector_1cr590_Men__TermInsurance_DarkBlue_15122026"
    ],
@@ -147,8 +265,8 @@
    "first": "2026-12-15"
   },
   "2026-12-w2|Reality Specs": {
-   "spend": 21311,
-   "leads": 17,
+   "spend": 23083,
+   "leads": 18,
    "ql": 14,
    "qqg": 3,
    "ads": [
@@ -157,8 +275,8 @@
    "first": "2026-12-16"
   },
   "2026-12-w2|Litty Loves": {
-   "spend": 7558,
-   "leads": 20,
+   "spend": 8143,
+   "leads": 21,
    "ql": 12,
    "qqg": 1,
    "ads": [
@@ -167,20 +285,21 @@
    "first": "2026-12-16"
   },
   "2026-12-w2|Viral with Raj": {
-   "spend": 44993,
-   "leads": 40,
-   "ql": 24,
-   "qqg": 3,
+   "spend": 59565,
+   "leads": 61,
+   "ql": 36,
+   "qqg": 6,
    "ads": [
+    "(not in Meta) tpm_term_video_viralwithraj_brandedai_telugu_influencerugc_p2c_2cr892_men_46to60_terminsur",
     "TPM_Term_Video_ViralwithRaj_BrandedAI_Telugu_InfluencerUGC_P2C_2cr892_Men_46to60_TermInsurance_1Benefit_15122026"
    ],
    "first": "2026-12-16"
   },
   "2026-12-w2|Sameer_family · New Hook": {
-   "spend": 5156,
-   "leads": 5,
-   "ql": 1,
-   "qqg": 0,
+   "spend": 9491,
+   "leads": 10,
+   "ql": 6,
+   "qqg": 1,
    "ads": [
     "Inhouse_Term_Video_New_hook_Sameer_center_dark_inside_casual_NonAI_English_Inhouse_P2C_2cr892_Men_31to45_TermInsurance_1Benefit_18122026"
    ],
@@ -192,52 +311,53 @@
    "ql": 107,
    "qqg": 12,
    "ads": [
+    "(not in Meta) inhouse_term_video_sameer_family_ai_english_inhouse_p2c_2cr902_men_above60_terminsurance_3in1_08122026",
     "Inhouse_Term_Video_Sameer_family_AI_English_Inhouse_P2C_2Cr902_Men_Above60_TermInsurance_3in1_08122026"
    ],
    "first": "2026-12-09"
   },
   "2026-12-w2|3 price market": {
    "spend": 83437,
-   "leads": 224,
-   "ql": 143,
-   "qqg": 16,
+   "leads": 232,
+   "ql": 145,
+   "qqg": 17,
    "ads": [
     "Vitraai_Term_Static_3pricemarket_outdoor_traditional_center_BrandedAI_Tamil_AIOthers_Human_1Cr30day_2Cr49day_3Cr72day_NA_TermInsurance_light_18122026"
    ],
    "first": "2026-12-18"
   },
   "2026-12-w2|Baby hands": {
-   "spend": 24618,
-   "leads": 55,
-   "ql": 42,
-   "qqg": 6,
+   "spend": 48617,
+   "leads": 125,
+   "ql": 83,
+   "qqg": 11,
    "ads": [
     "Vitraai_Term_Static_Babyhands_down_indoor_casual_BrandedAI_Malayalam_AIOthers_Human_2cr892_Men_NA_TermInsurance_DarkBlue_18122026"
    ],
    "first": "2026-12-18"
   },
   "2026-12-w2|Family painting": {
-   "spend": 4457,
-   "leads": 9,
-   "ql": 4,
-   "qqg": 0,
+   "spend": 8441,
+   "leads": 16,
+   "ql": 8,
+   "qqg": 1,
    "ads": [
     "Vitraai_Term_Static_Familypainting_leftandRight_traditional_BrandedAI_Telugu_AIOthers_Human_2cr892_Men_NA_TermInsurance_light_18122026"
    ],
    "first": "2026-12-18"
   },
   "2026-12-w2|Family weaving": {
-   "spend": 146279,
-   "leads": 450,
-   "ql": 293,
-   "qqg": 42,
+   "spend": 163540,
+   "leads": 486,
+   "ql": 311,
+   "qqg": 44,
    "ads": [
     "Vitraai_Term_Static_Familyweaving_left_indoor_traditional_BrandedAI_Telugu_AIOthers_Human_1Cr590_2Cr892_3Cr1297_NA_TermInsurance_light_18122026"
    ],
    "first": "2026-12-18"
   },
   "2026-12-w2|Morning coffee": {
-   "spend": 1108,
+   "spend": 1837,
    "leads": 2,
    "ql": 2,
    "qqg": 0,
@@ -247,19 +367,19 @@
    "first": "2026-12-21"
   },
   "2026-12-w2|Family ship": {
-   "spend": 3582,
-   "leads": 8,
-   "ql": 5,
-   "qqg": 2,
+   "spend": 45749,
+   "leads": 80,
+   "ql": 58,
+   "qqg": 12,
    "ads": [
     "Vitraai_Term_Static_Familyship_left_traditional_outdoor_BrandedAI_Tamil_AIOthers_Human_2cr892_Men_NA_TermInsurance_light_21122026"
    ],
    "first": "2026-12-21"
   },
   "2026-12-w2|Phone wife & daughter": {
-   "spend": 849,
-   "leads": 1,
-   "ql": 1,
+   "spend": 1757,
+   "leads": 4,
+   "ql": 4,
    "qqg": 0,
    "ads": [
     "Vitraai_Term_Static_Phonewifeanddaughter_center_indoor_casual_BrandedAI_Tamil_AIOthers_Human_2cr892_Men_NA_TermInsurance_DarkBlue_21122026"
@@ -267,10 +387,10 @@
    "first": "2026-12-21"
   },
   "2026-12-w2|Tiffin service": {
-   "spend": 24213,
-   "leads": 52,
-   "ql": 29,
-   "qqg": 4,
+   "spend": 26535,
+   "leads": 57,
+   "ql": 33,
+   "qqg": 5,
    "ads": [
     "Vitraai_Term_Static_ManStanding_TiffinService_RailwayStation_BrandedAI_Marathi_AIOthers_Human_2cr892_Men_NA_TermInsurance_3in1_16122026",
     "Vitraai_Term_Static_Tiffinservice_left_outdoor_traditional_BrandedAI_Marathi_AIOthers_Human_1Cr590_2Cr892_3Cr1297_NA_TermInsurance_light_21122026"
@@ -278,9 +398,9 @@
    "first": "2026-12-16"
   },
   "2026-12-w2|Father daughter cycle": {
-   "spend": 42754,
-   "leads": 69,
-   "ql": 51,
+   "spend": 45093,
+   "leads": 72,
+   "ql": 53,
    "qqg": 6,
    "ads": [
     "Vitraai_Term_Static_Fatherdaughter_cycle_BrandedAI_Malayalam_AIOthers_Human_2cr892_Men_NA_TermInsurance_Blue_16122026"
@@ -293,6 +413,7 @@
    "ql": 110,
    "qqg": 8,
    "ads": [
+    "(not in Meta) vitraai_term_static_familywaterfall_brandedai_kannada_aiothers_human_2cr892_men_na_terminsurance_light_16122026",
     "Vitraai_Term_Static_Familywaterfall_BrandedAI_Kannada_AIOthers_Human_2cr892_Men_NA_TermInsurance_light_16122026"
    ],
    "first": "2026-12-16"
@@ -303,15 +424,16 @@
    "ql": 29,
    "qqg": 3,
    "ads": [
+    "(not in Meta) vitraai_term_static_familyumbrella_brandedai_kannada_aiothers_human_2cr892_men_na_terminsurance_light_15122026",
     "Vitraai_Term_Static_Familyumbrella_BrandedAI_Kannada_AIOthers_Human_2cr892_Men_NA_TermInsurance_light_15122026"
    ],
    "first": "2026-12-15"
   },
   "2026-12-w2|Winter light blue": {
-   "spend": 683248,
-   "leads": 1540,
-   "ql": 962,
-   "qqg": 141,
+   "spend": 862465,
+   "leads": 2150,
+   "ql": 1343,
+   "qqg": 192,
    "ads": [
     "FCB_Term_Static_Winter_lightblue_AI_English_AICeleb_Vector_2cr892_Men_NA_TermInsurance_Blue_14122026"
    ],
@@ -329,19 +451,19 @@
    "first": "2026-12-14"
   },
   "2026-12-w2|Winter dark": {
-   "spend": 596841,
-   "leads": 1372,
-   "ql": 962,
-   "qqg": 134,
+   "spend": 1222091,
+   "leads": 2411,
+   "ql": 1756,
+   "qqg": 248,
    "ads": [
     "FCB_Term_Static_Winterdark_AI_English_AICeleb__2cr892_Men__TermInsurance_DarkBlue_14122026"
    ],
    "first": "2026-12-14"
   },
   "2026-12-w2|Pink_city": {
-   "spend": 21595,
-   "leads": 29,
-   "ql": 18,
+   "spend": 28067,
+   "leads": 37,
+   "ql": 23,
    "qqg": 3,
    "ads": [
     "Vitraai_Term_Static_Pink_city_BrandedAI_Hindi_AIOthers_Human_2cr892_Men_NA_TermInsurance_Pink_16122026"
@@ -350,7 +472,7 @@
   },
   "2026-12-w2|Telugu_figurine": {
    "spend": 75399,
-   "leads": 57,
+   "leads": 58,
    "ql": 41,
    "qqg": 7,
    "ads": [
@@ -390,10 +512,10 @@
    "first": "2026-12-04"
   },
   "2026-12-w1|Ajju": {
-   "spend": 13715,
-   "leads": 3,
-   "ql": 3,
-   "qqg": 0,
+   "spend": 23797,
+   "leads": 6,
+   "ql": 6,
+   "qqg": 1,
    "ads": [
     "TPM_Term_Video_Ajju_NonAI_Malayalam_InfluencerUGC_P2C_1Cr943_men_31to45_TermInsurance_2in1_16122026"
    ],
@@ -411,8 +533,8 @@
   },
   "2026-12-w1|SaiKrishna": {
    "spend": 197312,
-   "leads": 505,
-   "ql": 336,
+   "leads": 508,
+   "ql": 337,
    "qqg": 40,
    "ads": [
     "TPM_Term_Video_SaiKrishna_NonAI_Telugu_InfluencerUGC_P2C_2cr892_Men_46to60_TermInsurance_DarkBlue_09122026"
@@ -431,7 +553,7 @@
    "first": "2026-12-04"
   },
   "2026-12-w1|RJ Gayatri": {
-   "spend": 41213,
+   "spend": 54171,
    "leads": 0,
    "ql": 0,
    "qqg": 0,
@@ -441,7 +563,7 @@
    "first": "2026-12-07"
   },
   "2026-12-w1|Maneesha Techy": {
-   "spend": 8826,
+   "spend": 9037,
    "leads": 6,
    "ql": 5,
    "qqg": 1,
@@ -451,10 +573,10 @@
    "first": "2026-12-07"
   },
   "2026-12-w1|Capzo": {
-   "spend": 3582,
-   "leads": 1,
-   "ql": 1,
-   "qqg": 1,
+   "spend": 3692,
+   "leads": 12,
+   "ql": 8,
+   "qqg": 2,
    "ads": [
     "(not in Meta) tpm_term_video_capzo_nonai_malayalam_influencerugc_p2c_2cr892_men_above60_terminsurance_3in1_071220263d_cartoon_father_daughter_ai_tamil_aiothers_p2c_2cr902_men_16to30_terminsurance_generic_25112026",
     "TPM_Term_Video_Capzo_NonAI_Malayalam_InfluencerUGC_P2C_2cr892_Men_Above60_TermInsurance_3in1_07122026"
@@ -462,10 +584,10 @@
    "first": "2026-12-07"
   },
   "2026-12-w1|Food Talks Tamil": {
-   "spend": 42822,
-   "leads": 72,
-   "ql": 53,
-   "qqg": 10,
+   "spend": 48628,
+   "leads": 82,
+   "ql": 60,
+   "qqg": 11,
    "ads": [
     "TPM_Term_Video_Food TalksTamil_AI_Tamil_AIOthers_Skit_2cr892_Men_Above60__3in1_07122026"
    ],
@@ -492,7 +614,7 @@
    "first": "2026-12-08"
   },
   "2026-12-w1|English_bus_4": {
-   "spend": 8321,
+   "spend": 8370,
    "leads": 21,
    "ql": 14,
    "qqg": 1,
@@ -503,18 +625,19 @@
   },
   "2026-12-w1|Telugu_calendar": {
    "spend": 99036,
-   "leads": 162,
-   "ql": 101,
-   "qqg": 19,
+   "leads": 165,
+   "ql": 103,
+   "qqg": 20,
    "ads": [
+    "(not in Meta) vitraai_term_static_telugu_calendar_ai_telugu_aiothers_vector_2cr892_men_na__darkblue_04122026",
     "Vitraai_Term_Static_Telugu_calendar_AI_Telugu_AIOthers_Vector_2cr892_Men_NA__DarkBlue_04122026"
    ],
    "first": "2026-12-04"
   },
   "2026-12-w1|Tamil_calendar_2": {
-   "spend": 9901,
-   "leads": 13,
-   "ql": 9,
+   "spend": 10062,
+   "leads": 14,
+   "ql": 10,
    "qqg": 1,
    "ads": [
     "Vitraai_Term_Static_Tamil_calendar_2_AI_Tamil_AIOthers_Vector_2cr892_Men_NA__light_07122026"
@@ -533,9 +656,9 @@
    "first": "2026-12-03"
   },
   "2026-12-w1|Marathi_calendar_3": {
-   "spend": 11580,
-   "leads": 31,
-   "ql": 21,
+   "spend": 11944,
+   "leads": 32,
+   "ql": 22,
    "qqg": 1,
    "ads": [
     "Vitraai_Term_Static_Marathi_calendar_3_AI_Marathi_AIOthers_Vector_2cr892_Men_NA_TermInsurance_light_07122026",
@@ -546,19 +669,20 @@
   },
   "2026-12-w1|Malayalam_calendar_2": {
    "spend": 44626,
-   "leads": 122,
-   "ql": 81,
-   "qqg": 8,
+   "leads": 124,
+   "ql": 83,
+   "qqg": 9,
    "ads": [
+    "(not in Meta) vitraai_term_static_malayalam_calendar_2_left_ai_malayalam_aiothers_vector_2cr892_men_na_terminsurance_light_10122026",
     "Vitraai_Term_Static_Malayalam_calendar_2_left_AI_Malayalam_AIOthers_Vector_2cr892_Men_NA_TermInsurance_light_10122026"
    ],
    "first": "2026-12-10"
   },
   "2026-12-w1|Kannada_2": {
-   "spend": 25435,
-   "leads": 48,
-   "ql": 31,
-   "qqg": 6,
+   "spend": 49898,
+   "leads": 110,
+   "ql": 62,
+   "qqg": 14,
    "ads": [
     "FCB_Term_Static_Flexi_Kannada_21122026"
    ],
@@ -578,11 +702,12 @@
    "first": "2026-11-30"
   },
   "2026-12-w1|Hindi_calendar": {
-   "spend": 983499,
-   "leads": 3542,
-   "ql": 2232,
-   "qqg": 262,
+   "spend": 1025384,
+   "leads": 3745,
+   "ql": 2354,
+   "qqg": 279,
    "ads": [
+    "(not in Meta) vitraai_term_static_hindi_calendar_ai_hindi_aiothers_vector_2cr892_men_na_terminsurance_blue_04122026-copy",
     "Vitraai_Term_Static_Hindi_calendar_AI_Hindi_AIOthers_Vector_2cr892_Men_NA_TermInsurance_Blue_04122026",
     "Vitraai_Term_Static_Hindi_calendar_AI_Hindi_AIOthers_Vector_2cr892_Men_NA_TermInsurance_Blue_04122026-Copy"
    ],
@@ -622,20 +747,25 @@
   }
  },
  "unmatched": [
+  "2026-12-w4|Little_loves",
+  "2026-12-w4|Old_meets_young",
+  "2026-12-w4|SaiKrishna_varkala",
+  "2026-12-w4|Fear_p2C",
+  "2026-12-w4|Musical_chairs",
   "2026-12-w4|SaiKrishna_varkala",
   "2026-12-w4|Fear_p2C",
   "2026-12-w4|Musical_chairs",
   "2026-12-w4|Tech_with_viji",
   "2026-12-w4|AI_Cinematic",
   "2026-12-w4|Payday_prism",
-  "2026-12-w4|Payday_elephant",
   "2026-12-w4|Newlyweds",
   "2026-12-w4|Fear school fees",
   "2026-12-w4|Fear Home loan",
-  "2026-12-w4|Whiteboard buy early",
-  "2026-12-w4|Whiteboard Claim rejection",
-  "2026-12-w4|Father daughter",
   "2026-12-w4|Invisible Man",
+  "2026-12-w4|Payday_ny_salary credited",
+  "2026-12-w4|Untitled static (no name, row 994)",
+  "2026-12-w4|Payday_ny_resolutions",
+  "2026-12-w4|Payday _ny_family27",
   "2026-12-w4|Horse_toy",
   "2026-12-w4|Coorg",
   "2026-12-w4|Shield",
@@ -647,13 +777,11 @@
   "2026-12-w4|Metro_line",
   "2026-12-w4|Hindi_bombay",
   "2026-12-w4|Wedding_knot",
-  "2026-12-w4|Wedding_list",
   "2026-12-w4|Malayalam_winter_dark",
   "2026-12-w4|Malayalam_winter_light",
   "2026-12-w4|Tamil_winter_dark",
   "2026-12-w4|Tamil_winter_light",
   "2026-12-w4|Telugu_winter_dark",
-  "2026-12-w4|Telugu_winter_light",
   "2026-12-w4|New Year_2CR",
   "2026-12-w4|New year_RS_3 Price",
   "2026-12-w4|New year _RS family _3 Price",
@@ -662,11 +790,6 @@
   "2026-12-w3|Three Clicks Process)",
   "2026-12-w3|5 minute economics",
   "2026-12-w3|Sip&Sips_influencer",
-  "2026-12-w3|Cartoon_family",
-  "2026-12-w3|Father_daughter_baking",
-  "2026-12-w3|Family_top",
-  "2026-12-w3|Family_painting",
-  "2026-12-w3|Family_baby",
   "2026-12-w2|5 minute economics",
   "2026-12-w2|Mother son ship",
   "2026-12-w2|Family book",
@@ -692,10 +815,10 @@
   "2026-12-w1|Kannada_bus"
  ],
  "benchmark": {
-  "spend": 29373355,
-  "leads": 82730,
-  "ql": 52754,
-  "qqg": 6830,
+  "spend": 33806174,
+  "leads": 100583,
+  "ql": 64365,
+  "qqg": 8326,
   "from": "2026-11-30"
  }
 }

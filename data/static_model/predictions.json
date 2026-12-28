@@ -13,8 +13,8 @@
   "actual": {
    "scale": false,
    "efficient": true,
-   "days": 1,
-   "qqg": 1
+   "days": 6,
+   "qqg": 2
   }
  },
  {
@@ -31,8 +31,8 @@
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 1,
-   "qqg": 1
+   "days": 6,
+   "qqg": 2
   }
  },
  {
@@ -45,7 +45,13 @@
   "efficient": false,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": false,
+   "days": 5,
+   "qqg": 1
+  }
  },
  {
   "key": "2026-12-w3|Father_daughter_baking",
@@ -57,7 +63,13 @@
   "efficient": true,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": false,
+   "days": 5,
+   "qqg": 0
+  }
  },
  {
   "key": "2026-12-w3|Family_top",
@@ -69,7 +81,13 @@
   "efficient": true,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": true,
+   "days": 5,
+   "qqg": 7
+  }
  },
  {
   "key": "2026-12-w3|Family_painting",
@@ -81,7 +99,13 @@
   "efficient": true,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": false,
+   "days": 4,
+   "qqg": 3
+  }
  },
  {
   "key": "2026-12-w3|Family_baby",
@@ -93,7 +117,13 @@
   "efficient": true,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": false,
+   "days": 4,
+   "qqg": 12
+  }
  },
  {
   "key": "2026-12-w3|Holiday_sweater",
@@ -109,8 +139,8 @@
   "actual": {
    "scale": false,
    "efficient": true,
-   "days": 1,
-   "qqg": 3
+   "days": 6,
+   "qqg": 16
   }
  },
  {
@@ -127,8 +157,8 @@
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 1,
-   "qqg": 0
+   "days": 6,
+   "qqg": 2
   }
  },
  {
@@ -145,7 +175,7 @@
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 1,
+   "days": 6,
    "qqg": 0
   }
  },
@@ -171,12 +201,12 @@
   "efficient": false,
   "live_at_call": true,
   "days_at_call": 3,
-  "state": "running",
+  "state": "interim",
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 5,
-   "qqg": 16
+   "days": 10,
+   "qqg": 17
   }
  },
  {
@@ -189,12 +219,12 @@
   "efficient": true,
   "live_at_call": true,
   "days_at_call": 3,
-  "state": "running",
+  "state": "interim",
   "actual": {
    "scale": false,
    "efficient": true,
-   "days": 5,
-   "qqg": 6
+   "days": 10,
+   "qqg": 11
   }
  },
  {
@@ -219,12 +249,12 @@
   "efficient": false,
   "live_at_call": true,
   "days_at_call": 3,
-  "state": "running",
+  "state": "interim",
   "actual": {
    "scale": true,
    "efficient": true,
-   "days": 5,
-   "qqg": 42
+   "days": 10,
+   "qqg": 44
   }
  },
  {
@@ -237,11 +267,11 @@
   "efficient": false,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "running",
+  "state": "interim",
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 2,
+   "days": 7,
    "qqg": 0
   }
  },
@@ -255,12 +285,12 @@
   "efficient": true,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "running",
+  "state": "interim",
   "actual": {
    "scale": false,
    "efficient": true,
-   "days": 2,
-   "qqg": 2
+   "days": 7,
+   "qqg": 12
   }
  },
  {
@@ -273,11 +303,11 @@
   "efficient": true,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "running",
+  "state": "interim",
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 2,
+   "days": 7,
    "qqg": 0
   }
  },
@@ -295,8 +325,8 @@
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 7,
-   "qqg": 4
+   "days": 12,
+   "qqg": 5
   }
  },
  {
@@ -337,7 +367,7 @@
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 7,
+   "days": 12,
    "qqg": 6
   }
  },
@@ -355,7 +385,7 @@
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 7,
+   "days": 12,
    "qqg": 8
   }
  },
@@ -373,7 +403,7 @@
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 8,
+   "days": 13,
    "qqg": 3
   }
  },
@@ -463,7 +493,7 @@
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 7,
+   "days": 12,
    "qqg": 3
   }
  },
@@ -609,12 +639,12 @@
   "efficient": true,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "running",
+  "state": "interim",
   "actual": {
    "scale": false,
    "efficient": true,
-   "days": 2,
-   "qqg": 6
+   "days": 7,
+   "qqg": 14
   }
  },
  {
@@ -639,12 +669,12 @@
   "efficient": false,
   "live_at_call": true,
   "days_at_call": 4,
-  "state": "running",
+  "state": "interim",
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 5,
-   "qqg": 0
+   "days": 10,
+   "qqg": 1
   }
  },
  {
@@ -789,7 +819,13 @@
   "efficient": false,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": false,
+   "days": 4,
+   "qqg": 1
+  }
  },
  {
   "key": "2026-12-w4|Malayalam_winter_dark",
@@ -861,7 +897,13 @@
   "efficient": false,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": false,
+   "days": 4,
+   "qqg": 1
+  }
  },
  {
   "key": "2026-12-w4|New Year_2CR",
@@ -907,6 +949,30 @@
   "score": 48,
   "scale": false,
   "efficient": false,
+  "live_at_call": false,
+  "days_at_call": 0,
+  "state": "waiting"
+ },
+ {
+  "key": "2026-12-w4|Payday_ny_resolutions",
+  "name": "Payday_ny_resolutions",
+  "made": "2026-12-27",
+  "model": "v1",
+  "score": 75,
+  "scale": true,
+  "efficient": true,
+  "live_at_call": false,
+  "days_at_call": 0,
+  "state": "waiting"
+ },
+ {
+  "key": "2026-12-w4|Payday _ny_family27",
+  "name": "Payday _ny_family27",
+  "made": "2026-12-27",
+  "model": "v1",
+  "score": 65,
+  "scale": false,
+  "efficient": true,
   "live_at_call": false,
   "days_at_call": 0,
   "state": "waiting"

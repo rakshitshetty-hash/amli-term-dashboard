@@ -49,7 +49,7 @@ manual = json.load(open(a.map)) if os.path.exists(a.map) else {}
 weekly = json.load(open(a.weekly))
 
 GENERIC = {'family', 'revamped', 'winter', 'phone', 'mother', 'father', 'morning',
-           'light', 'dark', 'whiteboard', 'cartoon'}
+           'light', 'dark', 'whiteboard', 'cartoon', 'payday', 'wedding', 'holiday', 'christmas'}
 
 def match(row, kind):
     since = pd.Timestamp(row['at']).tz_localize(None).normalize() - pd.Timedelta(days=7)

@@ -1006,5 +1006,29 @@
   "note": "The Telugu version of Winter light blue: the three-tier rate card by a frosted window. No person and no reason to act now.",
   "coded": "2026-12-24",
   "stage": "pre-launch"
+ },
+ "2026-12-w4|Payday_ny_resolutions": {
+  "face": 1,
+  "offer": 2,
+  "trigger": 1,
+  "clean": 1,
+  "photo": 2,
+  "distinct": 2,
+  "fmt": 2,
+  "note": "A 2027 resolutions diary with a taped family photo under ₹2 Cr, ₹892 and a 15% salaried discount. The offer reads first; faces are small, and payday is stated without a deadline.",
+  "coded": "2026-12-28",
+  "stage": "pre-launch"
+ },
+ "2026-12-w4|Payday _ny_family27": {
+  "face": 1,
+  "offer": 2,
+  "trigger": 1,
+  "clean": 1,
+  "photo": 1,
+  "distinct": 2,
+  "fmt": 2,
+  "note": "A 3D 2027 with a family in a shield and a clock near midnight, beside ₹2 Cr, ₹892 and a 15% salaried discount. The numerals compete with the offer; faces are small, and payday is stated without a deadline.",
+  "coded": "2026-12-28",
+  "stage": "pre-launch"
  }
 }

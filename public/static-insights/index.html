@@ -78,9 +78,14 @@
   <p class="sub">Each one is written before the data comes in and re-tested on every report. A broken hypothesis stays on the page.</p>
   <div class="hyp" id="hyp"></div>
 
+  <h2>What it has learned</h2>
+  <p class="sub" id="lsub"></p>
+  <div class="scroll"><table><thead><tr><th>Trait</th><th>Cost effect: first belief</th><th>Now</th><th>Likely range</th><th>Sure it cuts cost</th><th>Sure it helps scale</th></tr></thead><tbody id="bel"></tbody></table></div>
+  <div class="scroll" style="margin-top:10px"><table><thead><tr><th>Test</th><th>Statics</th><th>Learner</th><th>Score</th><th>Always “no”</th><th>In use</th></tr></thead><tbody id="ltest"></tbody></table></div>
+
   <h2>Pre-launch scores</h2>
   <p class="sub">Statics in the tracker that haven't run yet, scored from the creative. Each call is recorded the day it's made and graded 14 days after launch.</p>
-  <div class="scroll"><table><thead><tr><th>Static</th><th>Score</th><th>Will scale?</th><th>Beats its campaign?</th><th style="text-align:left">Face · offer · trigger · clean · photo · new</th><th style="text-align:left">Read</th></tr></thead><tbody id="pre"></tbody></table></div>
+  <div class="scroll"><table><thead><tr><th>Static</th><th>Score</th><th>Will scale?</th><th>Beats its campaign?</th><th>Learner: scale</th><th>Learner: beats campaign</th><th>Likely cost vs campaign</th><th style="text-align:left">Face · offer · trigger · clean · photo · new</th><th style="text-align:left">Read</th></tr></thead><tbody id="pre"></tbody></table></div>
 
   <h2>Live statics</h2>
   <p class="sub">Compared with the statics in the campaigns each one ran in. Your test: ₹1L in some 7 days in a row at ₹4,100 or less per QQ-G.</p>
@@ -115,20 +120,26 @@ fetch('/static-insights.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()
   const accTxt=a=>a.n?`${a.scale}/${a.n}`:'—';
   $('tiles').innerHTML=[
     ['Pre-launch calls on record',D.predictions.filter(p=>!p.live_at_call).length,'waiting to go live or be graded'],
-    ['Scale calls right',accTxt(A),A.n?'graded at 14 days':'none graded yet'],
-    ['Efficiency calls right',A.n?`${A.efficient}/${A.n}`:'—',I.n?`interim: ${I.efficient}/${I.n}`:'none graded yet'],
+    ['Scale calls right',accTxt(A),A.n?`always “no”: ${A.scale_no}/${A.n}`:I.n?`interim: ${I.scale}/${I.n}; always “no”: ${I.scale_no}/${I.n}`:'none graded yet'],
+    ['Efficiency calls right',A.n_eff?`${A.efficient}/${A.n_eff}`:'—',I.n_eff?`interim: ${I.efficient}/${I.n_eff} with enough spend`:'none graded yet'],
     ['Hypotheses holding',`${D.hypotheses.filter(h=>h.status==='holding').length}/${D.hypotheses.length}`,`${D.hypotheses.filter(h=>h.status==='broken').length} broken, ${D.hypotheses.filter(h=>h.status==='testing').length} still testing`]
   ].map(([k,v,n])=>`<div class="tile"><div class="k">${k}</div><div class="v">${esc(v)}</div><div class="n">${esc(n)}</div></div>`).join('');
   $('chg').innerHTML=!D.previous?'First run. Changes will show from the next report.':(D.changes.length?D.changes.map(c=>`${esc(c.name)}: ${esc(OUT[c.was]||c.was)} → <b>${esc(OUT[c.now]||c.now)}</b>`).join('<br>'):`No outcome changes since ${esc(D.previous)}.`)+(D.hypotheses.filter(h=>h.was&&h.was!==h.status).map(h=>`<br>${h.id} moved from ${h.was} to <b>${h.status}</b>`).join(''));
   $('hyp').innerHTML=D.hypotheses.map(h=>`<div class="h ${h.status}"><div><span class="pill p-${h.status}">${h.status==='holding'?'Holding':h.status==='broken'?'Broken':'Testing'}</span><div class="note" style="margin-top:6px">${h.id}</div></div><div><b>${esc(h.title)}</b><p>${esc(h.statement)}</p><p class="ev">${esc(h.evidence)}</p></div></div>`).join('');
+  const LR=D.learner,p0=x=>Math.round(x*100)+'%',sg=x=>(x>0?'+':'')+Math.round(x*100)+'%';
+  const T={photo:'Photo-real',trigger:'Reason to act now',face:'Real faces',offer:'Dominant offer',clean:'Clean layout',distinct:'New idea'};
+  const lc=k=>{const c=LR.calls[k];return c?`<td>${p0(c.p_scale)}</td><td>${p0(c.p_eff)}</td><td>${sg(c.cost[0]-1)} to ${sg(c.cost[2]-1)}</td>`:'<td>—</td><td>—</td><td>—</td>'};
+  $('lsub').textContent=`Refitted on every report. Now learning from ${LR.n_cost} statics with ₹${LR.min_spend/1000}k+ spend for cost and ${LR.n_scale} for scale. Effect of a trait at full strength vs absent; minus is cheaper.`;
+  $('bel').innerHTML=LR.beliefs.slice().sort((a,b)=>b.sure_cheaper-a.sure_cheaper).map(b=>`<tr><td>${esc(T[b.trait]||b.trait)}</td><td>${sg(b.cost_start)}</td><td><b>${sg(b.cost_now)}</b></td><td>${sg(b.cost_lo)} to ${sg(b.cost_hi)}</td><td>${p0(b.sure_cheaper)}</td><td>${p0(b.sure_scale)}</td></tr>`).join('');
+  $('ltest').innerHTML=[['replay','scale','Replay: scale'],['replay','efficient','Replay: beats campaign'],['record','scale','Live record: scale'],['record','efficient','Live record: beats campaign']].map(([g,t,l])=>{const d=LR[g][t];return `<tr><td>${l}</td><td>${d.n}</td>${d.n?`<td>${d.learner.right}/${d.n}</td><td>${d.v1.right}/${d.n}</td><td>${d.n-d.yes}/${d.n}</td>`:'<td>—</td><td>—</td><td>—</td>'}<td>${g==='record'?(LR.lead[t]==='learner'?'Learner':'Score '+esc(LR.lead[t])):''}</td></tr>`}).join('')+`<tr><td class="note" colspan="6">Right calls. Replay re-predicts past statics using only earlier results. The learner takes over a call after ${LR.takeover_n} live pre-launch calls are graded and it beats both alternatives.</td></tr>`;
   const P=D.predictions.reduce((o,p)=>(o[p.key]=p,o),{});
-  $('pre').innerHTML=pre.sort((a,b)=>(b.score??-1)-(a.score??-1)).map(s=>{const p=P[s.key];return `<tr><td>${esc(s.name)}<div class="note">${esc(s.lang)} · ${esc(s.owner)}${s.fmt===0?' · landscape asset':''}</div></td><td>${sc(s.score)}</td><td>${yn(p?.scale)}</td><td>${yn(p?.efficient)}</td><td class="l">${dots(s.features)}</td><td class="note">${esc(s.note)}</td></tr>`}).join('');
+  $('pre').innerHTML=pre.sort((a,b)=>(b.score??-1)-(a.score??-1)).map(s=>{const p=P[s.key];return `<tr><td>${esc(s.name)}<div class="note">${esc(s.lang)} · ${esc(s.owner)}${s.fmt===0?' · landscape asset':''}</div></td><td>${sc(s.score)}</td><td>${yn(p?.scale)}</td><td>${yn(p?.efficient)}</td>${lc(s.key)}<td class="l">${dots(s.features)}</td><td class="note">${esc(s.note)}</td></tr>`}).join('');
   const order=['hit','scaledexp','starved','expensive','early'];let f='all';
   const drawLive=()=>{$('live').innerHTML=live.filter(s=>f==='all'||s.outcome===f).sort((a,b)=>order.indexOf(a.outcome)-order.indexOf(b.outcome)||b.spend-a.spend).map(s=>`<tr><td>${esc(s.name)}<div class="note">${esc(s.lang)} · ${s.days} days</div></td><td><span class="out o-${s.outcome}">${OUT[s.outcome]}</span></td><td>${sc(s.score)}</td><td>${inr(s.spend)}</td><td>${s.qqg}</td><td>${inr(s.funnel.cp)}</td><td>${inr(s.bench.cp)}</td><td>${inr(s.peak7)}</td><td class="${(rel(s,'ctr')??1)>=1?'ok':'miss'}">${pct(rel(s,'ctr'))}</td><td class="${(rel(s,'land')??1)>=1?'ok':'miss'}">${pct(rel(s,'land'))}</td><td>${s.conf} (${s.qqg})</td></tr>`).join('');
     [...$('flt').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f))};
   $('flt').innerHTML=[['all','All']].concat(order.filter(o=>live.some(s=>s.outcome===o)).map(o=>[o,OUT[o]])).map(([k,l])=>`<button data-f="${k}">${esc(l)} (${k==='all'?live.length:live.filter(s=>s.outcome===k).length})</button>`).join('');
   $('flt').onclick=e=>{const b=e.target.closest('button');if(b){f=b.dataset.f;drawLive()}};drawLive();
-  $('preds').innerHTML=D.predictions.slice().sort((a,b)=>(a.state==='graded'?0:a.state==='interim'?1:a.state==='running'?2:3)-(b.state==='graded'?0:b.state==='interim'?1:b.state==='running'?2:3)).map(p=>{const a=p.actual,g=a&&p.state!=='running';const m=(x,y)=>!g?'—':`<span class="${x===y?'ok':'miss'}">${y?'Yes':'No'}</span>`;return `<tr><td>${esc(p.name)}${p.live_at_call?'<div class="note">called while already live; not counted</div>':''}</td><td>${esc(p.made)}</td><td>${esc(p.model)}</td><td>${p.score}</td><td>${yn(p.scale)}</td><td>${m(p.scale,a?.scale)}</td><td>${yn(p.efficient)}</td><td>${m(p.efficient,a?.efficient)}</td><td>${ST[p.state]}</td></tr>`}).join('');
+  $('preds').innerHTML=D.predictions.slice().sort((a,b)=>(a.state==='graded'?0:a.state==='interim'?1:a.state==='running'?2:3)-(b.state==='graded'?0:b.state==='interim'?1:b.state==='running'?2:3)).map(p=>{const a=p.actual,g=a&&p.state!=='running';const m=(x,y)=>!g?'—':y==null?'<span class="no">Too little spend</span>':`<span class="${x===y?'ok':'miss'}">${y?'Yes':'No'}</span>`;return `<tr><td>${esc(p.name)}${p.live_at_call?'<div class="note">called while already live; not counted</div>':''}</td><td>${esc(p.made)}</td><td>${esc(p.model)}</td><td>${p.score}</td><td>${yn(p.scale)}</td><td>${m(p.scale,a?.scale)}</td><td>${yn(p.efficient)}</td><td>${m(p.efficient,a?.efficient)}</td><td>${ST[p.state]}</td></tr>`}).join('');
   const M=D.model;
   $('model').innerHTML=`<p>Score out of 100 = ${Object.entries(M.weights).map(([k,v])=>`${esc(k)} ${v}`).join(' + ')} (each feature coded 0, 1 or 2 from the creative). ${esc(M.calls.scale)} ${esc(M.calls.efficient)}</p>
    <p><b>How good is it?</b> ${esc(M.calibration.note)} In-sample on ${esc(M.calibration.on)}: Spearman ${M.calibration.spearman_score_vs_ctr} with CTR, ${M.calibration.spearman_score_vs_cost_vs_campaign} with cost vs campaign.</p>

@@ -27,6 +27,7 @@ Rules
 """
 import argparse, json, os, re, datetime as dt
 import numpy as np, pandas as pd
+import static_learn
 
 ap = argparse.ArgumentParser()
 ap.add_argument('--report', required=True)
@@ -136,7 +137,8 @@ for p in preds:
     scaled = bool((sp >= 100000).any())
     eff = r['cost_idx'] is not None and r['cost_idx'] >= 1
     p['state'] = 'graded' if r['days'] >= 14 else 'interim' if r['days'] >= 7 else 'running'
-    p['actual'] = dict(scale=scaled, efficient=eff, days=r['days'], qqg=r['qqg'])
+    # Too little spend says nothing about cost. It still counts for scale: no budget is the outcome.
+    p['actual'] = dict(scale=scaled, efficient=eff if r['spend'] >= static_learn.MIN_SPEND else None, days=r['days'], qqg=r['qqg'])
 json.dump(preds, open(pred_path, 'w'), indent=1, ensure_ascii=False)
 
 def acc(state):
@@ -144,8 +146,10 @@ def acc(state):
     n = len(g)
     if not n:
         return dict(n=0)
-    return dict(n=n, scale=sum(p['scale'] == p['actual']['scale'] for p in g),
-                efficient=sum(p['efficient'] == p['actual']['efficient'] for p in g))
+    e = [p for p in g if p['actual']['efficient'] is not None]
+    return dict(n=n, scale=sum(p['scale'] == p['actual']['scale'] for p in g), scale_no=sum(not p['actual']['scale'] for p in g),
+                n_eff=len(e), efficient=sum(p['efficient'] == p['actual']['efficient'] for p in e),
+                eff_no=sum(not p['actual']['efficient'] for p in e))
 
 # ---- hypotheses ---------------------------------------------------------------------------
 L = [r for r in rows if r['live'] and r['spend'] >= 20000 and r['funnel']['ctr'] is not None]
@@ -218,10 +222,12 @@ for r in rows_for_change:
     if r.get('outcome') and o != r['outcome']:
         changes.append(dict(name=r['name'], was=o or 'not live', now=r['outcome']))
 
+learner = static_learn.run(rows, model, last, M)
+
 out = dict(as_of=today, source=a.report.split('/')[-1], generated=dt.datetime.now().strftime('%Y-%m-%d %H:%M'),
            model=model, benchmark={k: (round(v, 2) if v else None) for k, v in allb.items()},
            statics=rows, predictions=preds, accuracy=dict(graded=acc({'graded'}), interim=acc({'interim', 'graded'})),
-           hypotheses=hyps, changes=changes, previous=prev.get('date'))
+           hypotheses=hyps, changes=changes, learner=learner, previous=prev.get('date'))
 json.dump(out, open(R('public', 'static-insights.json'), 'w'), ensure_ascii=False, indent=1)
 os.makedirs(hist_dir, exist_ok=True)
 snap = dict(as_of=today, statics=[{k: r.get(k) for k in ('key', 'name', 'live', 'spend', 'qqg', 'outcome', 'score', 'cost_idx', 'peak7')} for r in rows],
@@ -235,3 +241,9 @@ for h in hyps:
     print(f"  {h['id']} {h['status']:8s} {h['evidence']}")
 for c in changes:
     print('  change:', c)
+
+print('LEARNER from', learner['n_cost'], 'cost and', learner['n_scale'], 'scale results | leading:', learner['lead'], '| frozen calls', learner['frozen'])
+for t in ('scale', 'efficient'):
+    print('  replay', t, learner['replay'][t]); print('  record', t, learner['record'][t])
+for b in learner['beliefs']:
+    print('  ', b)

@@ -1,0 +1,82 @@
+[
+ {
+  "date": "2026-12-27",
+  "n_cost": 24,
+  "n_scale": 30,
+  "tau": 0.15,
+  "lead": {
+   "scale": "v1",
+   "efficient": "v1"
+  },
+  "replay": {
+   "scale": {
+    "n": 30,
+    "yes": 5,
+    "learner": {
+     "right": 21,
+     "brier": 0.224
+    },
+    "v1": {
+     "right": 22,
+     "brier": 0.212
+    },
+    "base": {
+     "right": 18,
+     "brier": 0.212
+    }
+   },
+   "efficient": {
+    "n": 24,
+    "yes": 12,
+    "learner": {
+     "right": 13,
+     "brier": 0.23
+    },
+    "v1": {
+     "right": 15,
+     "brier": 0.231
+    },
+    "base": {
+     "right": 9,
+     "brier": 0.299
+    }
+   }
+  },
+  "record": {
+   "scale": {
+    "n": 0,
+    "yes": 0
+   },
+   "efficient": {
+    "n": 0,
+    "yes": 0
+   }
+  },
+  "beliefs": {
+   "photo": [
+    -0.184,
+    0.5
+   ],
+   "trigger": [
+    -0.055,
+    0.69
+   ],
+   "face": [
+    -0.007,
+    -0.32
+   ],
+   "offer": [
+    -0.027,
+    0.0
+   ],
+   "clean": [
+    -0.292,
+    0.83
+   ],
+   "distinct": [
+    -0.031,
+    1.31
+   ]
+  }
+ }
+]

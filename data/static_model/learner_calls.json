@@ -1,0 +1,1278 @@
+{
+ "2026-12-w4|Payday_ny_resolutions": {
+  "name": "Payday_ny_resolutions",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.47,
+   "p_scale": 0.284,
+   "cost": [
+    0.81,
+    1.01,
+    1.27
+   ]
+  },
+  "v1": {
+   "p_eff": 0.589,
+   "p_scale": 0.533,
+   "cost": [
+    0.37,
+    0.86,
+    2.03
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w4|Payday _ny_family27": {
+  "name": "Payday _ny_family27",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.257,
+   "p_scale": 0.238,
+   "cost": [
+    0.9,
+    1.12,
+    1.4
+   ]
+  },
+  "v1": {
+   "p_eff": 0.532,
+   "p_scale": 0.465,
+   "cost": [
+    0.42,
+    0.95,
+    2.14
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w4|Horse_toy": {
+  "name": "Horse_toy",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.552,
+   "p_scale": 0.288,
+   "cost": [
+    0.75,
+    0.97,
+    1.26
+   ]
+  },
+  "v1": {
+   "p_eff": 0.469,
+   "p_scale": 0.398,
+   "cost": [
+    0.46,
+    1.05,
+    2.4
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w4|Coorg": {
+  "name": "Coorg",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.418,
+   "p_scale": 0.258,
+   "cost": [
+    0.79,
+    1.05,
+    1.38
+   ]
+  },
+  "v1": {
+   "p_eff": 0.485,
+   "p_scale": 0.415,
+   "cost": [
+    0.45,
+    1.03,
+    2.34
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w4|Shield": {
+  "name": "Shield",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.235,
+   "p_scale": 0.215,
+   "cost": [
+    0.89,
+    1.16,
+    1.5
+   ]
+  },
+  "v1": {
+   "p_eff": 0.418,
+   "p_scale": 0.343,
+   "cost": [
+    0.52,
+    1.13,
+    2.47
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w4|Train_3_price": {
+  "name": "Train_3_price",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.35,
+   "p_scale": 0.157,
+   "cost": [
+    0.84,
+    1.08,
+    1.38
+   ]
+  },
+  "v1": {
+   "p_eff": 0.379,
+   "p_scale": 0.301,
+   "cost": [
+    0.58,
+    1.19,
+    2.46
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w4|Coffee_dabra": {
+  "name": "Coffee_dabra",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.523,
+   "p_scale": 0.179,
+   "cost": [
+    0.77,
+    0.99,
+    1.26
+   ]
+  },
+  "v1": {
+   "p_eff": 0.418,
+   "p_scale": 0.343,
+   "cost": [
+    0.52,
+    1.13,
+    2.47
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w4|Light_blue_home": {
+  "name": "Light_blue_home",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.235,
+   "p_scale": 0.215,
+   "cost": [
+    0.89,
+    1.16,
+    1.5
+   ]
+  },
+  "v1": {
+   "p_eff": 0.418,
+   "p_scale": 0.343,
+   "cost": [
+    0.52,
+    1.13,
+    2.47
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w4|Bridge_3_price": {
+  "name": "Bridge_3_price",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.35,
+   "p_scale": 0.157,
+   "cost": [
+    0.84,
+    1.08,
+    1.38
+   ]
+  },
+  "v1": {
+   "p_eff": 0.379,
+   "p_scale": 0.301,
+   "cost": [
+    0.58,
+    1.19,
+    2.46
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w4|Cheriyal_painting": {
+  "name": "Cheriyal_painting",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.552,
+   "p_scale": 0.288,
+   "cost": [
+    0.75,
+    0.97,
+    1.26
+   ]
+  },
+  "v1": {
+   "p_eff": 0.469,
+   "p_scale": 0.398,
+   "cost": [
+    0.46,
+    1.05,
+    2.4
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w4|Metro_line": {
+  "name": "Metro_line",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.418,
+   "p_scale": 0.258,
+   "cost": [
+    0.79,
+    1.05,
+    1.38
+   ]
+  },
+  "v1": {
+   "p_eff": 0.485,
+   "p_scale": 0.415,
+   "cost": [
+    0.45,
+    1.03,
+    2.34
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w4|Hindi_bombay": {
+  "name": "Hindi_bombay",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.418,
+   "p_scale": 0.258,
+   "cost": [
+    0.79,
+    1.05,
+    1.38
+   ]
+  },
+  "v1": {
+   "p_eff": 0.485,
+   "p_scale": 0.415,
+   "cost": [
+    0.45,
+    1.03,
+    2.34
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w4|Wedding_knot": {
+  "name": "Wedding_knot",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.725,
+   "p_scale": 0.337,
+   "cost": [
+    0.67,
+    0.88,
+    1.16
+   ]
+  },
+  "v1": {
+   "p_eff": 0.529,
+   "p_scale": 0.467,
+   "cost": [
+    0.4,
+    0.95,
+    2.27
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w4|Malayalam_winter_dark": {
+  "name": "Malayalam_winter_dark",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.461,
+   "p_scale": 0.111,
+   "cost": [
+    0.8,
+    1.02,
+    1.29
+   ]
+  },
+  "v1": {
+   "p_eff": 0.31,
+   "p_scale": 0.235,
+   "cost": [
+    0.65,
+    1.32,
+    2.68
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w4|Malayalam_winter_light": {
+  "name": "Malayalam_winter_light",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.461,
+   "p_scale": 0.111,
+   "cost": [
+    0.8,
+    1.02,
+    1.29
+   ]
+  },
+  "v1": {
+   "p_eff": 0.31,
+   "p_scale": 0.235,
+   "cost": [
+    0.65,
+    1.32,
+    2.68
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w4|Tamil_winter_dark": {
+  "name": "Tamil_winter_dark",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.461,
+   "p_scale": 0.111,
+   "cost": [
+    0.8,
+    1.02,
+    1.29
+   ]
+  },
+  "v1": {
+   "p_eff": 0.31,
+   "p_scale": 0.235,
+   "cost": [
+    0.65,
+    1.32,
+    2.68
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w4|Tamil_winter_light": {
+  "name": "Tamil_winter_light",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.461,
+   "p_scale": 0.111,
+   "cost": [
+    0.8,
+    1.02,
+    1.29
+   ]
+  },
+  "v1": {
+   "p_eff": 0.31,
+   "p_scale": 0.235,
+   "cost": [
+    0.65,
+    1.32,
+    2.68
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w4|Telugu_winter_dark": {
+  "name": "Telugu_winter_dark",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.461,
+   "p_scale": 0.111,
+   "cost": [
+    0.8,
+    1.02,
+    1.29
+   ]
+  },
+  "v1": {
+   "p_eff": 0.31,
+   "p_scale": 0.235,
+   "cost": [
+    0.65,
+    1.32,
+    2.68
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w4|New Year_2CR": {
+  "name": "New Year_2CR",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.552,
+   "p_scale": 0.288,
+   "cost": [
+    0.75,
+    0.97,
+    1.26
+   ]
+  },
+  "v1": {
+   "p_eff": 0.469,
+   "p_scale": 0.398,
+   "cost": [
+    0.46,
+    1.05,
+    2.4
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w4|New year_RS_3 Price": {
+  "name": "New year_RS_3 Price",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.366,
+   "p_scale": 0.124,
+   "cost": [
+    0.83,
+    1.07,
+    1.37
+   ]
+  },
+  "v1": {
+   "p_eff": 0.484,
+   "p_scale": 0.412,
+   "cost": [
+    0.46,
+    1.03,
+    2.27
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w4|New year _RS family _3 Price": {
+  "name": "New year _RS family _3 Price",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.366,
+   "p_scale": 0.124,
+   "cost": [
+    0.83,
+    1.07,
+    1.37
+   ]
+  },
+  "v1": {
+   "p_eff": 0.484,
+   "p_scale": 0.412,
+   "cost": [
+    0.46,
+    1.03,
+    2.27
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w4|New year_1CR": {
+  "name": "New year_1CR",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.523,
+   "p_scale": 0.179,
+   "cost": [
+    0.77,
+    0.99,
+    1.26
+   ]
+  },
+  "v1": {
+   "p_eff": 0.418,
+   "p_scale": 0.343,
+   "cost": [
+    0.52,
+    1.13,
+    2.47
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w2|Mother son ship": {
+  "name": "Mother son ship",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.421,
+   "p_scale": 0.205,
+   "cost": [
+    0.82,
+    1.04,
+    1.32
+   ]
+  },
+  "v1": {
+   "p_eff": 0.572,
+   "p_scale": 0.516,
+   "cost": [
+    0.36,
+    0.88,
+    2.14
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w2|Family book": {
+  "name": "Family book",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.72,
+   "p_scale": 0.278,
+   "cost": [
+    0.68,
+    0.89,
+    1.16
+   ]
+  },
+  "v1": {
+   "p_eff": 0.572,
+   "p_scale": 0.516,
+   "cost": [
+    0.36,
+    0.88,
+    2.14
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w2|Family all 3 prices)": {
+  "name": "Family all 3 prices)",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.106,
+   "p_scale": 0.099,
+   "cost": [
+    0.99,
+    1.28,
+    1.64
+   ]
+  },
+  "v1": {
+   "p_eff": 0.379,
+   "p_scale": 0.301,
+   "cost": [
+    0.58,
+    1.19,
+    2.46
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w2|Family 3 price proposition": {
+  "name": "Family 3 price proposition",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.366,
+   "p_scale": 0.124,
+   "cost": [
+    0.83,
+    1.07,
+    1.37
+   ]
+  },
+  "v1": {
+   "p_eff": 0.484,
+   "p_scale": 0.412,
+   "cost": [
+    0.46,
+    1.03,
+    2.27
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w2|Bengali_theatre": {
+  "name": "Bengali_theatre",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.421,
+   "p_scale": 0.205,
+   "cost": [
+    0.82,
+    1.04,
+    1.32
+   ]
+  },
+  "v1": {
+   "p_eff": 0.572,
+   "p_scale": 0.516,
+   "cost": [
+    0.36,
+    0.88,
+    2.14
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w2|Revamped_regional_family": {
+  "name": "Revamped_regional_family",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.479,
+   "p_scale": 0.261,
+   "cost": [
+    0.8,
+    1.01,
+    1.28
+   ]
+  },
+  "v1": {
+   "p_eff": 0.626,
+   "p_scale": 0.579,
+   "cost": [
+    0.32,
+    0.8,
+    1.97
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w2|Revamped_0%_gst": {
+  "name": "Revamped_0%_gst",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.638,
+   "p_scale": 0.293,
+   "cost": [
+    0.73,
+    0.94,
+    1.19
+   ]
+  },
+  "v1": {
+   "p_eff": 0.545,
+   "p_scale": 0.483,
+   "cost": [
+    0.4,
+    0.93,
+    2.15
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w2|Bengali_figurine_light": {
+  "name": "Bengali_figurine_light",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.177,
+   "p_scale": 0.17,
+   "cost": [
+    0.93,
+    1.23,
+    1.62
+   ]
+  },
+  "v1": {
+   "p_eff": 0.484,
+   "p_scale": 0.412,
+   "cost": [
+    0.46,
+    1.03,
+    2.27
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w2|Hindi (unnamed) · page curl": {
+  "name": "Hindi (unnamed) · page curl",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.587,
+   "p_scale": 0.226,
+   "cost": [
+    0.77,
+    0.96,
+    1.21
+   ]
+  },
+  "v1": {
+   "p_eff": 0.484,
+   "p_scale": 0.412,
+   "cost": [
+    0.46,
+    1.03,
+    2.27
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w2|Hindi_family · wallet": {
+  "name": "Hindi_family · wallet",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.29,
+   "p_scale": 0.221,
+   "cost": [
+    0.86,
+    1.12,
+    1.44
+   ]
+  },
+  "v1": {
+   "p_eff": 0.574,
+   "p_scale": 0.517,
+   "cost": [
+    0.37,
+    0.88,
+    2.08
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w2|Kannada_figurine": {
+  "name": "Kannada_figurine",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.371,
+   "p_scale": 0.108,
+   "cost": [
+    0.81,
+    1.08,
+    1.44
+   ]
+  },
+  "v1": {
+   "p_eff": 0.418,
+   "p_scale": 0.343,
+   "cost": [
+    0.52,
+    1.13,
+    2.47
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w2|Kannada_stitching": {
+  "name": "Kannada_stitching",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.614,
+   "p_scale": 0.351,
+   "cost": [
+    0.74,
+    0.95,
+    1.2
+   ]
+  },
+  "v1": {
+   "p_eff": 0.53,
+   "p_scale": 0.466,
+   "cost": [
+    0.41,
+    0.95,
+    2.21
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w2|Malayalam_figurine": {
+  "name": "Malayalam_figurine",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.136,
+   "p_scale": 0.075,
+   "cost": [
+    0.96,
+    1.28,
+    1.71
+   ]
+  },
+  "v1": {
+   "p_eff": 0.362,
+   "p_scale": 0.285,
+   "cost": [
+    0.59,
+    1.22,
+    2.53
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w2|Tamil_family · doorway": {
+  "name": "Tamil_family · doorway",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.773,
+   "p_scale": 0.223,
+   "cost": [
+    0.67,
+    0.86,
+    1.11
+   ]
+  },
+  "v1": {
+   "p_eff": 0.626,
+   "p_scale": 0.579,
+   "cost": [
+    0.32,
+    0.8,
+    1.97
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w2|Telugu_art": {
+  "name": "Telugu_art",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.136,
+   "p_scale": 0.075,
+   "cost": [
+    0.96,
+    1.28,
+    1.71
+   ]
+  },
+  "v1": {
+   "p_eff": 0.362,
+   "p_scale": 0.285,
+   "cost": [
+    0.59,
+    1.22,
+    2.53
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w1|English_pricing_3": {
+  "name": "English_pricing_3",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.587,
+   "p_scale": 0.226,
+   "cost": [
+    0.77,
+    0.96,
+    1.21
+   ]
+  },
+  "v1": {
+   "p_eff": 0.484,
+   "p_scale": 0.412,
+   "cost": [
+    0.46,
+    1.03,
+    2.27
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w1|English_domino_5": {
+  "name": "English_domino_5",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.614,
+   "p_scale": 0.351,
+   "cost": [
+    0.74,
+    0.95,
+    1.2
+   ]
+  },
+  "v1": {
+   "p_eff": 0.53,
+   "p_scale": 0.466,
+   "cost": [
+    0.41,
+    0.95,
+    2.21
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w1|Tamil_ring_1": {
+  "name": "Tamil_ring_1",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.587,
+   "p_scale": 0.226,
+   "cost": [
+    0.77,
+    0.96,
+    1.21
+   ]
+  },
+  "v1": {
+   "p_eff": 0.484,
+   "p_scale": 0.412,
+   "cost": [
+    0.46,
+    1.03,
+    2.27
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w1|Marathi_cloth_2": {
+  "name": "Marathi_cloth_2",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.587,
+   "p_scale": 0.226,
+   "cost": [
+    0.77,
+    0.96,
+    1.21
+   ]
+  },
+  "v1": {
+   "p_eff": 0.484,
+   "p_scale": 0.412,
+   "cost": [
+    0.46,
+    1.03,
+    2.27
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w1|Malayalam_family_2": {
+  "name": "Malayalam_family_2",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.802,
+   "p_scale": 0.339,
+   "cost": [
+    0.66,
+    0.85,
+    1.09
+   ]
+  },
+  "v1": {
+   "p_eff": 0.658,
+   "p_scale": 0.621,
+   "cost": [
+    0.29,
+    0.74,
+    1.9
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w1|Kannada_calendar_1": {
+  "name": "Kannada_calendar_1",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.598,
+   "p_scale": 0.193,
+   "cost": [
+    0.73,
+    0.95,
+    1.24
+   ]
+  },
+  "v1": {
+   "p_eff": 0.5,
+   "p_scale": 0.432,
+   "cost": [
+    0.44,
+    1.0,
+    2.28
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ },
+ "2026-12-w1|Kannada_bus": {
+  "name": "Kannada_bus",
+  "made": "2026-12-27",
+  "model": "v1",
+  "learned_from": 30,
+  "frozen": null,
+  "learner": {
+   "p_eff": 0.417,
+   "p_scale": 0.13,
+   "cost": [
+    0.78,
+    1.05,
+    1.41
+   ]
+  },
+  "v1": {
+   "p_eff": 0.451,
+   "p_scale": 0.376,
+   "cost": [
+    0.49,
+    1.08,
+    2.35
+   ]
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  }
+ }
+}

@@ -1,7 +1,7 @@
 {
  "as_of": "2026-12-27",
  "source": "AMLI_GA4_Term_Consolidated_Report_28th_Dec_2026.xlsx",
- "generated": "2026-12-28 13:53",
+ "generated": "2026-12-28 15:12",
  "model": {
   "version": "v1",
   "date": "2026-12-21",
@@ -5022,7 +5022,7 @@
    "state": "running",
    "actual": {
     "scale": false,
-    "efficient": true,
+    "efficient": null,
     "days": 6,
     "qqg": 2
    }
@@ -5040,7 +5040,7 @@
    "state": "running",
    "actual": {
     "scale": false,
-    "efficient": false,
+    "efficient": null,
     "days": 6,
     "qqg": 2
    }
@@ -5058,7 +5058,7 @@
    "state": "running",
    "actual": {
     "scale": false,
-    "efficient": false,
+    "efficient": null,
     "days": 5,
     "qqg": 1
    }
@@ -5076,7 +5076,7 @@
    "state": "running",
    "actual": {
     "scale": false,
-    "efficient": false,
+    "efficient": null,
     "days": 5,
     "qqg": 0
    }
@@ -5166,7 +5166,7 @@
    "state": "running",
    "actual": {
     "scale": false,
-    "efficient": false,
+    "efficient": null,
     "days": 6,
     "qqg": 2
    }
@@ -5184,7 +5184,7 @@
    "state": "running",
    "actual": {
     "scale": false,
-    "efficient": false,
+    "efficient": null,
     "days": 6,
     "qqg": 0
    }
@@ -5280,7 +5280,7 @@
    "state": "interim",
    "actual": {
     "scale": false,
-    "efficient": false,
+    "efficient": null,
     "days": 7,
     "qqg": 0
    }
@@ -5316,7 +5316,7 @@
    "state": "interim",
    "actual": {
     "scale": false,
-    "efficient": false,
+    "efficient": null,
     "days": 7,
     "qqg": 0
    }
@@ -5682,7 +5682,7 @@
    "state": "interim",
    "actual": {
     "scale": false,
-    "efficient": false,
+    "efficient": null,
     "days": 10,
     "qqg": 1
    }
@@ -5832,7 +5832,7 @@
    "state": "running",
    "actual": {
     "scale": false,
-    "efficient": false,
+    "efficient": null,
     "days": 4,
     "qqg": 1
    }
@@ -5910,7 +5910,7 @@
    "state": "running",
    "actual": {
     "scale": false,
-    "efficient": false,
+    "efficient": null,
     "days": 4,
     "qqg": 1
    }
@@ -5995,7 +5995,10 @@
   "interim": {
    "n": 4,
    "scale": 1,
-   "efficient": 3
+   "scale_no": 4,
+   "n_eff": 2,
+   "efficient": 2,
+   "eff_no": 0
   }
  },
  "hypotheses": [
@@ -6131,5 +6134,656 @@
    "now": "starved"
   }
  ],
+ "learner": {
+  "n_cost": 24,
+  "n_scale": 30,
+  "beliefs": [
+   {
+    "trait": "photo",
+    "cost_start": -0.181,
+    "cost_now": -0.184,
+    "cost_lo": -0.333,
+    "cost_hi": 0.0,
+    "sure_cheaper": 0.9,
+    "scale_start": 1.0,
+    "scale_now": 0.5,
+    "sure_scale": 0.74
+   },
+   {
+    "trait": "trigger",
+    "cost_start": -0.181,
+    "cost_now": -0.055,
+    "cost_lo": -0.212,
+    "cost_hi": 0.134,
+    "sure_cheaper": 0.65,
+    "scale_start": 1.0,
+    "scale_now": 0.69,
+    "sure_scale": 0.8
+   },
+   {
+    "trait": "face",
+    "cost_start": -0.139,
+    "cost_now": -0.007,
+    "cost_lo": -0.204,
+    "cost_hi": 0.238,
+    "sure_cheaper": 0.52,
+    "scale_start": 0.75,
+    "scale_now": -0.32,
+    "sure_scale": 0.35
+   },
+   {
+    "trait": "offer",
+    "cost_start": -0.139,
+    "cost_now": -0.027,
+    "cost_lo": -0.233,
+    "cost_hi": 0.235,
+    "sure_cheaper": 0.56,
+    "scale_start": 0.75,
+    "scale_now": 0.0,
+    "sure_scale": 0.5
+   },
+   {
+    "trait": "clean",
+    "cost_start": -0.139,
+    "cost_now": -0.292,
+    "cost_lo": -0.406,
+    "cost_hi": -0.156,
+    "sure_cheaper": 0.99,
+    "scale_start": 0.75,
+    "scale_now": 0.83,
+    "sure_scale": 0.85
+   },
+   {
+    "trait": "distinct",
+    "cost_start": -0.139,
+    "cost_now": -0.031,
+    "cost_lo": -0.194,
+    "cost_hi": 0.166,
+    "sure_cheaper": 0.59,
+    "scale_start": 0.75,
+    "scale_now": 1.31,
+    "sure_scale": 0.95
+   }
+  ],
+  "replay": {
+   "scale": {
+    "n": 30,
+    "yes": 5,
+    "learner": {
+     "right": 21,
+     "brier": 0.224
+    },
+    "v1": {
+     "right": 22,
+     "brier": 0.212
+    },
+    "base": {
+     "right": 18,
+     "brier": 0.212
+    }
+   },
+   "efficient": {
+    "n": 24,
+    "yes": 12,
+    "learner": {
+     "right": 13,
+     "brier": 0.23
+    },
+    "v1": {
+     "right": 15,
+     "brier": 0.231
+    },
+    "base": {
+     "right": 9,
+     "brier": 0.299
+    }
+   }
+  },
+  "record": {
+   "scale": {
+    "n": 0,
+    "yes": 0
+   },
+   "efficient": {
+    "n": 0,
+    "yes": 0
+   }
+  },
+  "lead": {
+   "scale": "v1",
+   "efficient": "v1"
+  },
+  "base": {
+   "p_eff": 0.5,
+   "p_scale": 0.188
+  },
+  "takeover_n": 10,
+  "min_spend": 20000,
+  "frozen": 0,
+  "log": [
+   {
+    "date": "2026-12-27",
+    "n_cost": 24,
+    "n_scale": 30,
+    "tau": 0.15,
+    "lead": {
+     "scale": "v1",
+     "efficient": "v1"
+    },
+    "replay": {
+     "scale": {
+      "n": 30,
+      "yes": 5,
+      "learner": {
+       "right": 21,
+       "brier": 0.224
+      },
+      "v1": {
+       "right": 22,
+       "brier": 0.212
+      },
+      "base": {
+       "right": 18,
+       "brier": 0.212
+      }
+     },
+     "efficient": {
+      "n": 24,
+      "yes": 12,
+      "learner": {
+       "right": 13,
+       "brier": 0.23
+      },
+      "v1": {
+       "right": 15,
+       "brier": 0.231
+      },
+      "base": {
+       "right": 9,
+       "brier": 0.299
+      }
+     }
+    },
+    "record": {
+     "scale": {
+      "n": 0,
+      "yes": 0
+     },
+     "efficient": {
+      "n": 0,
+      "yes": 0
+     }
+    },
+    "beliefs": {
+     "photo": [
+      -0.184,
+      0.5
+     ],
+     "trigger": [
+      -0.055,
+      0.69
+     ],
+     "face": [
+      -0.007,
+      -0.32
+     ],
+     "offer": [
+      -0.027,
+      0.0
+     ],
+     "clean": [
+      -0.292,
+      0.83
+     ],
+     "distinct": [
+      -0.031,
+      1.31
+     ]
+    }
+   }
+  ],
+  "calls": {
+   "2026-12-w4|Payday_ny_resolutions": {
+    "p_eff": 0.47,
+    "p_scale": 0.284,
+    "cost": [
+     0.81,
+     1.01,
+     1.27
+    ],
+    "frozen": null
+   },
+   "2026-12-w4|Payday _ny_family27": {
+    "p_eff": 0.257,
+    "p_scale": 0.238,
+    "cost": [
+     0.9,
+     1.12,
+     1.4
+    ],
+    "frozen": null
+   },
+   "2026-12-w4|Horse_toy": {
+    "p_eff": 0.552,
+    "p_scale": 0.288,
+    "cost": [
+     0.75,
+     0.97,
+     1.26
+    ],
+    "frozen": null
+   },
+   "2026-12-w4|Coorg": {
+    "p_eff": 0.418,
+    "p_scale": 0.258,
+    "cost": [
+     0.79,
+     1.05,
+     1.38
+    ],
+    "frozen": null
+   },
+   "2026-12-w4|Shield": {
+    "p_eff": 0.235,
+    "p_scale": 0.215,
+    "cost": [
+     0.89,
+     1.16,
+     1.5
+    ],
+    "frozen": null
+   },
+   "2026-12-w4|Train_3_price": {
+    "p_eff": 0.35,
+    "p_scale": 0.157,
+    "cost": [
+     0.84,
+     1.08,
+     1.38
+    ],
+    "frozen": null
+   },
+   "2026-12-w4|Coffee_dabra": {
+    "p_eff": 0.523,
+    "p_scale": 0.179,
+    "cost": [
+     0.77,
+     0.99,
+     1.26
+    ],
+    "frozen": null
+   },
+   "2026-12-w4|Light_blue_home": {
+    "p_eff": 0.235,
+    "p_scale": 0.215,
+    "cost": [
+     0.89,
+     1.16,
+     1.5
+    ],
+    "frozen": null
+   },
+   "2026-12-w4|Bridge_3_price": {
+    "p_eff": 0.35,
+    "p_scale": 0.157,
+    "cost": [
+     0.84,
+     1.08,
+     1.38
+    ],
+    "frozen": null
+   },
+   "2026-12-w4|Cheriyal_painting": {
+    "p_eff": 0.552,
+    "p_scale": 0.288,
+    "cost": [
+     0.75,
+     0.97,
+     1.26
+    ],
+    "frozen": null
+   },
+   "2026-12-w4|Metro_line": {
+    "p_eff": 0.418,
+    "p_scale": 0.258,
+    "cost": [
+     0.79,
+     1.05,
+     1.38
+    ],
+    "frozen": null
+   },
+   "2026-12-w4|Hindi_bombay": {
+    "p_eff": 0.418,
+    "p_scale": 0.258,
+    "cost": [
+     0.79,
+     1.05,
+     1.38
+    ],
+    "frozen": null
+   },
+   "2026-12-w4|Wedding_knot": {
+    "p_eff": 0.725,
+    "p_scale": 0.337,
+    "cost": [
+     0.67,
+     0.88,
+     1.16
+    ],
+    "frozen": null
+   },
+   "2026-12-w4|Malayalam_winter_dark": {
+    "p_eff": 0.461,
+    "p_scale": 0.111,
+    "cost": [
+     0.8,
+     1.02,
+     1.29
+    ],
+    "frozen": null
+   },
+   "2026-12-w4|Malayalam_winter_light": {
+    "p_eff": 0.461,
+    "p_scale": 0.111,
+    "cost": [
+     0.8,
+     1.02,
+     1.29
+    ],
+    "frozen": null
+   },
+   "2026-12-w4|Tamil_winter_dark": {
+    "p_eff": 0.461,
+    "p_scale": 0.111,
+    "cost": [
+     0.8,
+     1.02,
+     1.29
+    ],
+    "frozen": null
+   },
+   "2026-12-w4|Tamil_winter_light": {
+    "p_eff": 0.461,
+    "p_scale": 0.111,
+    "cost": [
+     0.8,
+     1.02,
+     1.29
+    ],
+    "frozen": null
+   },
+   "2026-12-w4|Telugu_winter_dark": {
+    "p_eff": 0.461,
+    "p_scale": 0.111,
+    "cost": [
+     0.8,
+     1.02,
+     1.29
+    ],
+    "frozen": null
+   },
+   "2026-12-w4|New Year_2CR": {
+    "p_eff": 0.552,
+    "p_scale": 0.288,
+    "cost": [
+     0.75,
+     0.97,
+     1.26
+    ],
+    "frozen": null
+   },
+   "2026-12-w4|New year_RS_3 Price": {
+    "p_eff": 0.366,
+    "p_scale": 0.124,
+    "cost": [
+     0.83,
+     1.07,
+     1.37
+    ],
+    "frozen": null
+   },
+   "2026-12-w4|New year _RS family _3 Price": {
+    "p_eff": 0.366,
+    "p_scale": 0.124,
+    "cost": [
+     0.83,
+     1.07,
+     1.37
+    ],
+    "frozen": null
+   },
+   "2026-12-w4|New year_1CR": {
+    "p_eff": 0.523,
+    "p_scale": 0.179,
+    "cost": [
+     0.77,
+     0.99,
+     1.26
+    ],
+    "frozen": null
+   },
+   "2026-12-w2|Mother son ship": {
+    "p_eff": 0.421,
+    "p_scale": 0.205,
+    "cost": [
+     0.82,
+     1.04,
+     1.32
+    ],
+    "frozen": null
+   },
+   "2026-12-w2|Family book": {
+    "p_eff": 0.72,
+    "p_scale": 0.278,
+    "cost": [
+     0.68,
+     0.89,
+     1.16
+    ],
+    "frozen": null
+   },
+   "2026-12-w2|Family all 3 prices)": {
+    "p_eff": 0.106,
+    "p_scale": 0.099,
+    "cost": [
+     0.99,
+     1.28,
+     1.64
+    ],
+    "frozen": null
+   },
+   "2026-12-w2|Family 3 price proposition": {
+    "p_eff": 0.366,
+    "p_scale": 0.124,
+    "cost": [
+     0.83,
+     1.07,
+     1.37
+    ],
+    "frozen": null
+   },
+   "2026-12-w2|Bengali_theatre": {
+    "p_eff": 0.421,
+    "p_scale": 0.205,
+    "cost": [
+     0.82,
+     1.04,
+     1.32
+    ],
+    "frozen": null
+   },
+   "2026-12-w2|Revamped_regional_family": {
+    "p_eff": 0.479,
+    "p_scale": 0.261,
+    "cost": [
+     0.8,
+     1.01,
+     1.28
+    ],
+    "frozen": null
+   },
+   "2026-12-w2|Revamped_0%_gst": {
+    "p_eff": 0.638,
+    "p_scale": 0.293,
+    "cost": [
+     0.73,
+     0.94,
+     1.19
+    ],
+    "frozen": null
+   },
+   "2026-12-w2|Bengali_figurine_light": {
+    "p_eff": 0.177,
+    "p_scale": 0.17,
+    "cost": [
+     0.93,
+     1.23,
+     1.62
+    ],
+    "frozen": null
+   },
+   "2026-12-w2|Hindi (unnamed) · page curl": {
+    "p_eff": 0.587,
+    "p_scale": 0.226,
+    "cost": [
+     0.77,
+     0.96,
+     1.21
+    ],
+    "frozen": null
+   },
+   "2026-12-w2|Hindi_family · wallet": {
+    "p_eff": 0.29,
+    "p_scale": 0.221,
+    "cost": [
+     0.86,
+     1.12,
+     1.44
+    ],
+    "frozen": null
+   },
+   "2026-12-w2|Kannada_figurine": {
+    "p_eff": 0.371,
+    "p_scale": 0.108,
+    "cost": [
+     0.81,
+     1.08,
+     1.44
+    ],
+    "frozen": null
+   },
+   "2026-12-w2|Kannada_stitching": {
+    "p_eff": 0.614,
+    "p_scale": 0.351,
+    "cost": [
+     0.74,
+     0.95,
+     1.2
+    ],
+    "frozen": null
+   },
+   "2026-12-w2|Malayalam_figurine": {
+    "p_eff": 0.136,
+    "p_scale": 0.075,
+    "cost": [
+     0.96,
+     1.28,
+     1.71
+    ],
+    "frozen": null
+   },
+   "2026-12-w2|Tamil_family · doorway": {
+    "p_eff": 0.773,
+    "p_scale": 0.223,
+    "cost": [
+     0.67,
+     0.86,
+     1.11
+    ],
+    "frozen": null
+   },
+   "2026-12-w2|Telugu_art": {
+    "p_eff": 0.136,
+    "p_scale": 0.075,
+    "cost": [
+     0.96,
+     1.28,
+     1.71
+    ],
+    "frozen": null
+   },
+   "2026-12-w1|English_pricing_3": {
+    "p_eff": 0.587,
+    "p_scale": 0.226,
+    "cost": [
+     0.77,
+     0.96,
+     1.21
+    ],
+    "frozen": null
+   },
+   "2026-12-w1|English_domino_5": {
+    "p_eff": 0.614,
+    "p_scale": 0.351,
+    "cost": [
+     0.74,
+     0.95,
+     1.2
+    ],
+    "frozen": null
+   },
+   "2026-12-w1|Tamil_ring_1": {
+    "p_eff": 0.587,
+    "p_scale": 0.226,
+    "cost": [
+     0.77,
+     0.96,
+     1.21
+    ],
+    "frozen": null
+   },
+   "2026-12-w1|Marathi_cloth_2": {
+    "p_eff": 0.587,
+    "p_scale": 0.226,
+    "cost": [
+     0.77,
+     0.96,
+     1.21
+    ],
+    "frozen": null
+   },
+   "2026-12-w1|Malayalam_family_2": {
+    "p_eff": 0.802,
+    "p_scale": 0.339,
+    "cost": [
+     0.66,
+     0.85,
+     1.09
+    ],
+    "frozen": null
+   },
+   "2026-12-w1|Kannada_calendar_1": {
+    "p_eff": 0.598,
+    "p_scale": 0.193,
+    "cost": [
+     0.73,
+     0.95,
+     1.24
+    ],
+    "frozen": null
+   },
+   "2026-12-w1|Kannada_bus": {
+    "p_eff": 0.417,
+    "p_scale": 0.13,
+    "cost": [
+     0.78,
+     1.05,
+     1.41
+    ],
+    "frozen": null
+   }
+  }
+ },
  "previous": "2026-12-22"
 }

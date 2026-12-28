@@ -103,7 +103,11 @@ Then:
 2. Read the hypothesis results and the changes printed by the script, and report them.
 3. Only change `data/static_model/model.json` when graded predictions show a pattern, never to fit one static. Bump the version and add a changelog line. Old predictions keep the version they were made with.
 
+**The learner** (`scripts/static_learn.py`, run by `static_insights.py`): refits on every report from all live statics, starting from the `model.json` weights as its first belief. It gives each unlaunched static a chance of scaling and of beating its campaign, refreshed on every report and frozen at launch. It takes over a call only after 10 frozen calls are graded at 14 days and it beats both the current score and the base rate; it hands back if it falls behind. Cost is only graded at ₹20k+ spend; scale is graded at any spend.
+
 **Files**
+- `data/static_model/learner_calls.json`: the learner's calls. Never edit a frozen one.
+- `data/static_model/learner_log.json`: one entry per report with beliefs and accuracy, so learning can be tracked.
 - `data/static_model/model.json`: weights, call thresholds, calibration, changelog.
 - `data/static_model/features.json`: feature codes per static (judgement, by eye).
 - `data/static_model/hypotheses.json`: hypotheses and their tests.

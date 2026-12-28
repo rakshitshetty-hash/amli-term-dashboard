@@ -192,3 +192,34 @@ def run(rows, model, last, folder):
     return dict(n_cost=lr.n_cost, n_scale=lr.n_scale, beliefs=b, replay=replay, record=record, lead=lead, base=base,
                 takeover_n=TAKEOVER_N, min_spend=MIN_SPEND, frozen=len(done), log=log,
                 calls={k: dict(c['learner'], frozen=c['frozen']) for k, c in calls.items()})
+
+HIGH_N = 30  # graded calls before confidence can be High (30 calls still leave about +/-15 points)
+
+def update(rows, learner, last):
+    """Short learning update for the daily report: learned, confidence, time needed."""
+    log = learner['log']; prev = log[-2] if len(log) > 1 else None
+    firsts = [pd.Timestamp(r['first']) for r in rows if r['live'] and r['features']]
+    pace = sum(last - pd.Timedelta(days=13) <= f <= last for f in firsts) / 2  # launches a week, last 14 days
+    locked = sorted(pd.Timestamp(c['frozen']) for c in learner['calls'].values() if c['frozen'])
+    def eta(n):
+        """Data date on which n locked calls have 14 days of results, at the current launch pace."""
+        if len(locked) >= n:
+            return (locked[n - 1] + pd.Timedelta(days=WINDOW - 1)).strftime('%Y-%m-%d')
+        if not pace:
+            return None
+        return (last + pd.Timedelta(days=int(np.ceil((n - len(locked)) / pace * 7)) + WINDOW - 1)).strftime('%Y-%m-%d')
+    conf = {}
+    for t, d in learner['record'].items():
+        n = d['n']
+        win = bool(n) and d['learner']['brier'] < min(d['v1']['brier'], d['base']['brier'])
+        acc = d['learner']['right'] / n if n else None
+        conf[t] = dict(level='High' if win and n >= HIGH_N and acc >= .8 else 'Medium' if win and n >= TAKEOVER_N else 'Low',
+                       graded=n, right=d['learner']['right'] if n else 0, always_no=n - d['yes'])
+    moved = [dict(trait=b['trait'], was=prev['beliefs'][b['trait']][0], now=b['cost_now']) for b in learner['beliefs']
+             if prev and abs(prev['beliefs'][b['trait']][0] - b['cost_now']) >= .03]
+    return dict(learned=dict(cost=learner['n_cost'], scale=learner['n_scale'],
+                             new_cost=learner['n_cost'] - prev['n_cost'] if prev else None,
+                             new_scale=learner['n_scale'] - prev['n_scale'] if prev else None,
+                             clear_cost=[b['trait'] for b in learner['beliefs'] if b['sure_cheaper'] >= .95 or b['sure_cheaper'] <= .05],
+                             clear_scale=[b['trait'] for b in learner['beliefs'] if b['sure_scale'] >= .95 or b['sure_scale'] <= .05], moved=moved),
+                confidence=conf, time=dict(launches_per_week=pace, locked=len(locked), first_check=eta(TAKEOVER_N), high_possible=eta(HIGH_N)))

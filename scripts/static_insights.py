@@ -223,6 +223,7 @@ for r in rows_for_change:
         changes.append(dict(name=r['name'], was=o or 'not live', now=r['outcome']))
 
 learner = static_learn.run(rows, model, last, M)
+learner['update'] = static_learn.update(rows, learner, last)
 
 out = dict(as_of=today, source=a.report.split('/')[-1], generated=dt.datetime.now().strftime('%Y-%m-%d %H:%M'),
            model=model, benchmark={k: (round(v, 2) if v else None) for k, v in allb.items()},
@@ -247,3 +248,4 @@ for t in ('scale', 'efficient'):
     print('  replay', t, learner['replay'][t]); print('  record', t, learner['record'][t])
 for b in learner['beliefs']:
     print('  ', b)
+print('LEARNING UPDATE', json.dumps(learner['update'], ensure_ascii=False))

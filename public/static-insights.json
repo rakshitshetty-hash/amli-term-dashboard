@@ -1,7 +1,7 @@
 {
  "as_of": "2026-12-27",
  "source": "AMLI_GA4_Term_Consolidated_Report_28th_Dec_2026.xlsx",
- "generated": "2026-12-28 15:12",
+ "generated": "2026-12-28 16:01",
  "model": {
   "version": "v1",
   "date": "2026-12-21",
@@ -6782,6 +6782,41 @@
      1.41
     ],
     "frozen": null
+   }
+  },
+  "update": {
+   "learned": {
+    "cost": 24,
+    "scale": 30,
+    "new_cost": null,
+    "new_scale": null,
+    "clear_cost": [
+     "clean"
+    ],
+    "clear_scale": [
+     "distinct"
+    ],
+    "moved": []
+   },
+   "confidence": {
+    "scale": {
+     "level": "Low",
+     "graded": 0,
+     "right": 0,
+     "always_no": 0
+    },
+    "efficient": {
+     "level": "Low",
+     "graded": 0,
+     "right": 0,
+     "always_no": 0
+    }
+   },
+   "time": {
+    "launches_per_week": 14.0,
+    "locked": 0,
+    "first_check": "2027-01-14",
+    "high_possible": "2027-01-24"
    }
   }
  },

@@ -78,5 +78,85 @@
     1.31
    ]
   }
+ },
+ {
+  "date": "2026-12-28",
+  "n_cost": 24,
+  "n_scale": 36,
+  "tau": 0.15,
+  "lead": {
+   "scale": "v1",
+   "efficient": "v1"
+  },
+  "replay": {
+   "scale": {
+    "n": 36,
+    "yes": 6,
+    "learner": {
+     "right": 26,
+     "brier": 0.209
+    },
+    "v1": {
+     "right": 27,
+     "brier": 0.204
+    },
+    "base": {
+     "right": 23,
+     "brier": 0.201
+    }
+   },
+   "efficient": {
+    "n": 24,
+    "yes": 12,
+    "learner": {
+     "right": 13,
+     "brier": 0.23
+    },
+    "v1": {
+     "right": 15,
+     "brier": 0.231
+    },
+    "base": {
+     "right": 9,
+     "brier": 0.299
+    }
+   }
+  },
+  "record": {
+   "scale": {
+    "n": 0,
+    "yes": 0
+   },
+   "efficient": {
+    "n": 0,
+    "yes": 0
+   }
+  },
+  "beliefs": {
+   "photo": [
+    -0.187,
+    0.53
+   ],
+   "trigger": [
+    -0.045,
+    0.66
+   ],
+   "face": [
+    -0.018,
+    -0.2
+   ],
+   "offer": [
+    -0.047,
+    0.11
+   ],
+   "clean": [
+    -0.291,
+    0.77
+   ],
+   "distinct": [
+    -0.052,
+    1.45
+   ]
+  }
  }
 ]

@@ -9,11 +9,11 @@
   "efficient": true,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "running",
+  "state": "interim",
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 6,
+   "days": 7,
    "qqg": 2
   }
  },
@@ -27,11 +27,11 @@
   "efficient": true,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "running",
+  "state": "interim",
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 6,
+   "days": 7,
    "qqg": 2
   }
  },
@@ -49,7 +49,7 @@
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 5,
+   "days": 6,
    "qqg": 1
   }
  },
@@ -67,7 +67,7 @@
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 5,
+   "days": 6,
    "qqg": 0
   }
  },
@@ -85,8 +85,8 @@
   "actual": {
    "scale": false,
    "efficient": true,
-   "days": 5,
-   "qqg": 7
+   "days": 6,
+   "qqg": 9
   }
  },
  {
@@ -103,8 +103,8 @@
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 4,
-   "qqg": 3
+   "days": 5,
+   "qqg": 5
   }
  },
  {
@@ -119,10 +119,10 @@
   "days_at_call": 0,
   "state": "running",
   "actual": {
-   "scale": false,
+   "scale": true,
    "efficient": false,
-   "days": 4,
-   "qqg": 12
+   "days": 5,
+   "qqg": 17
   }
  },
  {
@@ -135,12 +135,12 @@
   "efficient": false,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "running",
+  "state": "interim",
   "actual": {
    "scale": false,
    "efficient": true,
-   "days": 6,
-   "qqg": 16
+   "days": 7,
+   "qqg": 18
   }
  },
  {
@@ -153,11 +153,11 @@
   "efficient": false,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "running",
+  "state": "interim",
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 6,
+   "days": 7,
    "qqg": 2
   }
  },
@@ -171,11 +171,11 @@
   "efficient": false,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "running",
+  "state": "interim",
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 6,
+   "days": 7,
    "qqg": 0
   }
  },
@@ -205,7 +205,7 @@
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 10,
+   "days": 11,
    "qqg": 17
   }
  },
@@ -223,8 +223,8 @@
   "actual": {
    "scale": false,
    "efficient": true,
-   "days": 10,
-   "qqg": 11
+   "days": 11,
+   "qqg": 14
   }
  },
  {
@@ -253,7 +253,7 @@
   "actual": {
    "scale": true,
    "efficient": true,
-   "days": 10,
+   "days": 11,
    "qqg": 44
   }
  },
@@ -271,7 +271,7 @@
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 7,
+   "days": 8,
    "qqg": 0
   }
  },
@@ -289,8 +289,8 @@
   "actual": {
    "scale": false,
    "efficient": true,
-   "days": 7,
-   "qqg": 12
+   "days": 8,
+   "qqg": 16
   }
  },
  {
@@ -307,7 +307,7 @@
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 7,
+   "days": 8,
    "qqg": 0
   }
  },
@@ -325,7 +325,7 @@
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 12,
+   "days": 13,
    "qqg": 5
   }
  },
@@ -367,7 +367,7 @@
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 12,
+   "days": 13,
    "qqg": 6
   }
  },
@@ -385,7 +385,7 @@
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 12,
+   "days": 13,
    "qqg": 8
   }
  },
@@ -399,11 +399,11 @@
   "efficient": false,
   "live_at_call": true,
   "days_at_call": 6,
-  "state": "interim",
+  "state": "graded",
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 13,
+   "days": 14,
    "qqg": 3
   }
  },
@@ -493,7 +493,7 @@
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 12,
+   "days": 13,
    "qqg": 3
   }
  },
@@ -643,7 +643,7 @@
   "actual": {
    "scale": false,
    "efficient": true,
-   "days": 7,
+   "days": 8,
    "qqg": 14
   }
  },
@@ -673,7 +673,7 @@
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 10,
+   "days": 11,
    "qqg": 1
   }
  },
@@ -699,7 +699,13 @@
   "efficient": false,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": null,
+   "days": 1,
+   "qqg": 0
+  }
  },
  {
   "key": "2026-12-w4|Shield",
@@ -711,7 +717,13 @@
   "efficient": false,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": null,
+   "days": 1,
+   "qqg": 0
+  }
  },
  {
   "key": "2026-12-w4|Train_3_price",
@@ -723,7 +735,13 @@
   "efficient": false,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": null,
+   "days": 1,
+   "qqg": 0
+  }
  },
  {
   "key": "2026-12-w4|Coffee_dabra",
@@ -735,7 +753,13 @@
   "efficient": false,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": null,
+   "days": 1,
+   "qqg": 1
+  }
  },
  {
   "key": "2026-12-w4|Light_blue_home",
@@ -747,7 +771,13 @@
   "efficient": false,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": null,
+   "days": 1,
+   "qqg": 0
+  }
  },
  {
   "key": "2026-12-w4|Bridge_3_price",
@@ -759,7 +789,13 @@
   "efficient": false,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": null,
+   "days": 1,
+   "qqg": 0
+  }
  },
  {
   "key": "2026-12-w4|Cheriyal_painting",
@@ -771,7 +807,13 @@
   "efficient": false,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": null,
+   "days": 1,
+   "qqg": 0
+  }
  },
  {
   "key": "2026-12-w4|Metro_line",
@@ -783,7 +825,13 @@
   "efficient": false,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": null,
+   "days": 1,
+   "qqg": 1
+  }
  },
  {
   "key": "2026-12-w4|Hindi_bombay",
@@ -795,7 +843,13 @@
   "efficient": false,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": null,
+   "days": 1,
+   "qqg": 0
+  }
  },
  {
   "key": "2026-12-w4|Wedding_knot",
@@ -823,7 +877,7 @@
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 4,
+   "days": 5,
    "qqg": 1
   }
  },
@@ -901,7 +955,7 @@
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 4,
+   "days": 5,
    "qqg": 1
   }
  },
@@ -915,7 +969,13 @@
   "efficient": false,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": null,
+   "days": 1,
+   "qqg": 0
+  }
  },
  {
   "key": "2026-12-w4|New year_RS_3 Price",
@@ -927,7 +987,13 @@
   "efficient": false,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": null,
+   "days": 1,
+   "qqg": 0
+  }
  },
  {
   "key": "2026-12-w4|New year _RS family _3 Price",
@@ -939,7 +1005,13 @@
   "efficient": false,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": null,
+   "days": 1,
+   "qqg": 0
+  }
  },
  {
   "key": "2026-12-w4|New year_1CR",
@@ -951,7 +1023,13 @@
   "efficient": false,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": null,
+   "days": 1,
+   "qqg": 0
+  }
  },
  {
   "key": "2026-12-w4|Payday_ny_resolutions",

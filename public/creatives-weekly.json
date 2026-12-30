@@ -1,7 +1,26 @@
 {
- "updatedAt": "2026-12-25T00:32:30.901Z",
+ "updatedAt": "2026-12-30T12:36:00.080Z",
  "note": "Add each new week at the TOP of weeks[]. Only tracker rows (Term - Brand tab). videos[]: one vertical 9:16 file per row. statics[]: all image files in the row's folder. lang 'English' = English, everything else = Vernacular. New rows are added automatically by apps-script/creatives/Code.gs (syncWeekly) at 6 am and 6 pm IST; 'synced' lists the tracker rows already added.",
  "weeks": [
+  {
+   "id": "2026-12-w5",
+   "title": "Week 5 · December",
+   "from": "2026-12-30",
+   "range": "Tracker rows added 30 Dec",
+   "videos": [
+    {
+     "name": "Fear_accident_anime",
+     "lang": "Hindi",
+     "owner": "Others",
+     "arn": "",
+     "src": "1kCaYknAFO0_N9FjKOjNVXCGso5o60Huv",
+     "id": "1BlV7KvPzvyPtKR6wzfdeEEU7G0mzDQgn",
+     "file": "term anime 1-1.mp4",
+     "at": "2026-12-24T12:08:41.560Z"
+    }
+   ],
+   "statics": []
+  },
   {
    "id": "2026-12-w4",
    "title": "Week 4 · December",
@@ -4372,6 +4391,7 @@
   "1ToxkvUSd8dyqePJRgKGmn0A0GguLTalO|static|paydaynyresolutions|english",
   "nolink|static||",
   "nolink|static|paydaynysalarycredited|",
-  "16Oc9taEf24b6AdYtIYbmqx9Quqdt4LjT|video|littleloves|kannada"
+  "16Oc9taEf24b6AdYtIYbmqx9Quqdt4LjT|video|littleloves|kannada",
+  "1kCaYknAFO0_N9FjKOjNVXCGso5o60Huv|video|fearaccidentanime|hindi"
  ]
 }

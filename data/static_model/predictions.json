@@ -13,7 +13,7 @@
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 7,
+   "days": 8,
    "qqg": 2
   }
  },
@@ -31,8 +31,8 @@
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 7,
-   "qqg": 2
+   "days": 8,
+   "qqg": 3
   }
  },
  {
@@ -45,11 +45,11 @@
   "efficient": false,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "running",
+  "state": "interim",
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 6,
+   "days": 7,
    "qqg": 1
   }
  },
@@ -63,11 +63,11 @@
   "efficient": true,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "running",
+  "state": "interim",
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 6,
+   "days": 7,
    "qqg": 0
   }
  },
@@ -81,11 +81,11 @@
   "efficient": true,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "running",
+  "state": "interim",
   "actual": {
    "scale": false,
    "efficient": true,
-   "days": 6,
+   "days": 7,
    "qqg": 9
   }
  },
@@ -103,8 +103,8 @@
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 5,
-   "qqg": 5
+   "days": 6,
+   "qqg": 9
   }
  },
  {
@@ -121,8 +121,8 @@
   "actual": {
    "scale": true,
    "efficient": false,
-   "days": 5,
-   "qqg": 17
+   "days": 6,
+   "qqg": 18
   }
  },
  {
@@ -139,8 +139,8 @@
   "actual": {
    "scale": false,
    "efficient": true,
-   "days": 7,
-   "qqg": 18
+   "days": 8,
+   "qqg": 24
   }
  },
  {
@@ -157,7 +157,7 @@
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 7,
+   "days": 8,
    "qqg": 2
   }
  },
@@ -175,7 +175,7 @@
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 7,
+   "days": 8,
    "qqg": 0
   }
  },
@@ -205,7 +205,7 @@
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 11,
+   "days": 12,
    "qqg": 17
   }
  },
@@ -223,8 +223,8 @@
   "actual": {
    "scale": false,
    "efficient": true,
-   "days": 11,
-   "qqg": 14
+   "days": 12,
+   "qqg": 16
   }
  },
  {
@@ -253,7 +253,7 @@
   "actual": {
    "scale": true,
    "efficient": true,
-   "days": 11,
+   "days": 12,
    "qqg": 44
   }
  },
@@ -271,7 +271,7 @@
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 8,
+   "days": 9,
    "qqg": 0
   }
  },
@@ -289,8 +289,8 @@
   "actual": {
    "scale": false,
    "efficient": true,
-   "days": 8,
-   "qqg": 16
+   "days": 9,
+   "qqg": 19
   }
  },
  {
@@ -307,7 +307,7 @@
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 8,
+   "days": 9,
    "qqg": 0
   }
  },
@@ -321,11 +321,11 @@
   "efficient": false,
   "live_at_call": true,
   "days_at_call": 5,
-  "state": "interim",
+  "state": "graded",
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 13,
+   "days": 14,
    "qqg": 5
   }
  },
@@ -363,11 +363,11 @@
   "efficient": true,
   "live_at_call": true,
   "days_at_call": 5,
-  "state": "interim",
+  "state": "graded",
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 13,
+   "days": 14,
    "qqg": 6
   }
  },
@@ -381,11 +381,11 @@
   "efficient": false,
   "live_at_call": true,
   "days_at_call": 5,
-  "state": "interim",
+  "state": "graded",
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 13,
+   "days": 14,
    "qqg": 8
   }
  },
@@ -403,7 +403,7 @@
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 14,
+   "days": 15,
    "qqg": 3
   }
  },
@@ -489,11 +489,11 @@
   "efficient": false,
   "live_at_call": true,
   "days_at_call": 5,
-  "state": "interim",
+  "state": "graded",
   "actual": {
    "scale": false,
    "efficient": false,
-   "days": 13,
+   "days": 14,
    "qqg": 3
   }
  },
@@ -643,7 +643,7 @@
   "actual": {
    "scale": false,
    "efficient": true,
-   "days": 8,
+   "days": 9,
    "qqg": 14
   }
  },
@@ -673,7 +673,7 @@
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 11,
+   "days": 12,
    "qqg": 1
   }
  },
@@ -687,7 +687,13 @@
   "efficient": false,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": null,
+   "days": 1,
+   "qqg": 8
+  }
  },
  {
   "key": "2026-12-w4|Coorg",
@@ -703,7 +709,7 @@
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 1,
+   "days": 2,
    "qqg": 0
   }
  },
@@ -721,7 +727,7 @@
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 1,
+   "days": 2,
    "qqg": 0
   }
  },
@@ -739,8 +745,8 @@
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 1,
-   "qqg": 0
+   "days": 2,
+   "qqg": 1
   }
  },
  {
@@ -757,7 +763,7 @@
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 1,
+   "days": 2,
    "qqg": 1
   }
  },
@@ -775,7 +781,7 @@
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 1,
+   "days": 2,
    "qqg": 0
   }
  },
@@ -793,8 +799,8 @@
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 1,
-   "qqg": 0
+   "days": 2,
+   "qqg": 1
   }
  },
  {
@@ -811,7 +817,7 @@
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 1,
+   "days": 2,
    "qqg": 0
   }
  },
@@ -829,8 +835,8 @@
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 1,
-   "qqg": 1
+   "days": 2,
+   "qqg": 3
   }
  },
  {
@@ -847,8 +853,8 @@
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 1,
-   "qqg": 0
+   "days": 2,
+   "qqg": 1
   }
  },
  {
@@ -861,7 +867,13 @@
   "efficient": true,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": null,
+   "days": 2,
+   "qqg": 0
+  }
  },
  {
   "key": "2026-12-w4|Wedding_list",
@@ -877,7 +889,7 @@
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 5,
+   "days": 6,
    "qqg": 1
   }
  },
@@ -903,7 +915,13 @@
   "efficient": false,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": null,
+   "days": 1,
+   "qqg": 0
+  }
  },
  {
   "key": "2026-12-w4|Tamil_winter_dark",
@@ -927,7 +945,13 @@
   "efficient": false,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": null,
+   "days": 1,
+   "qqg": 0
+  }
  },
  {
   "key": "2026-12-w4|Telugu_winter_dark",
@@ -939,7 +963,13 @@
   "efficient": false,
   "live_at_call": false,
   "days_at_call": 0,
-  "state": "waiting"
+  "state": "running",
+  "actual": {
+   "scale": false,
+   "efficient": null,
+   "days": 1,
+   "qqg": 0
+  }
  },
  {
   "key": "2026-12-w4|Telugu_winter_light",
@@ -955,7 +985,7 @@
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 5,
+   "days": 6,
    "qqg": 1
   }
  },
@@ -973,7 +1003,7 @@
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 1,
+   "days": 2,
    "qqg": 0
   }
  },
@@ -991,7 +1021,7 @@
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 1,
+   "days": 2,
    "qqg": 0
   }
  },
@@ -1009,7 +1039,7 @@
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 1,
+   "days": 2,
    "qqg": 0
   }
  },
@@ -1027,8 +1057,8 @@
   "actual": {
    "scale": false,
    "efficient": null,
-   "days": 1,
-   "qqg": 0
+   "days": 2,
+   "qqg": 1
   }
  },
  {

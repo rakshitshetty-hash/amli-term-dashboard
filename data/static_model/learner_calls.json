@@ -1,17 +1,17 @@
 {
  "2026-12-w4|Payday_ny_resolutions": {
   "name": "Payday_ny_resolutions",
-  "made": "2026-12-28",
+  "made": "2026-12-29",
   "model": "v1",
-  "learned_from": 36,
+  "learned_from": 39,
   "frozen": null,
   "learner": {
-   "p_eff": 0.505,
-   "p_scale": 0.311,
+   "p_eff": 0.462,
+   "p_scale": 0.294,
    "cost": [
-    0.8,
-    1.0,
-    1.25
+    0.81,
+    1.02,
+    1.28
    ]
   },
   "v1": {
@@ -25,22 +25,22 @@
   },
   "base": {
    "p_eff": 0.5,
-   "p_scale": 0.184
+   "p_scale": 0.171
   }
  },
  "2026-12-w4|Payday _ny_family27": {
   "name": "Payday _ny_family27",
-  "made": "2026-12-28",
+  "made": "2026-12-29",
   "model": "v1",
-  "learned_from": 36,
+  "learned_from": 39,
   "frozen": null,
   "learner": {
-   "p_eff": 0.282,
-   "p_scale": 0.26,
+   "p_eff": 0.25,
+   "p_scale": 0.239,
    "cost": [
-    0.88,
-    1.11,
-    1.39
+    0.9,
+    1.12,
+    1.41
    ]
   },
   "v1": {
@@ -54,7 +54,7 @@
   },
   "base": {
    "p_eff": 0.5,
-   "p_scale": 0.184
+   "p_scale": 0.171
   }
  },
  "2026-12-w4|Horse_toy": {
@@ -62,7 +62,7 @@
   "made": "2026-12-28",
   "model": "v1",
   "learned_from": 36,
-  "frozen": null,
+  "frozen": "2026-12-29",
   "learner": {
    "p_eff": 0.576,
    "p_scale": 0.299,
@@ -347,44 +347,15 @@
    "p_scale": 0.188
   }
  },
- "2026-12-w4|Wedding_knot": {
-  "name": "Wedding_knot",
-  "made": "2026-12-28",
-  "model": "v1",
-  "learned_from": 36,
-  "frozen": null,
-  "learner": {
-   "p_eff": 0.747,
-   "p_scale": 0.351,
-   "cost": [
-    0.66,
-    0.87,
-    1.14
-   ]
-  },
-  "v1": {
-   "p_eff": 0.529,
-   "p_scale": 0.467,
-   "cost": [
-    0.4,
-    0.95,
-    2.27
-   ]
-  },
-  "base": {
-   "p_eff": 0.5,
-   "p_scale": 0.184
-  }
- },
  "2026-12-w4|Malayalam_winter_dark": {
   "name": "Malayalam_winter_dark",
-  "made": "2026-12-28",
+  "made": "2026-12-29",
   "model": "v1",
-  "learned_from": 36,
+  "learned_from": 39,
   "frozen": null,
   "learner": {
-   "p_eff": 0.418,
-   "p_scale": 0.098,
+   "p_eff": 0.407,
+   "p_scale": 0.094,
    "cost": [
     0.82,
     1.04,
@@ -402,7 +373,7 @@
   },
   "base": {
    "p_eff": 0.5,
-   "p_scale": 0.184
+   "p_scale": 0.171
   }
  },
  "2026-12-w4|Malayalam_winter_light": {
@@ -410,7 +381,7 @@
   "made": "2026-12-28",
   "model": "v1",
   "learned_from": 36,
-  "frozen": null,
+  "frozen": "2026-12-29",
   "learner": {
    "p_eff": 0.418,
    "p_scale": 0.098,
@@ -436,13 +407,13 @@
  },
  "2026-12-w4|Tamil_winter_dark": {
   "name": "Tamil_winter_dark",
-  "made": "2026-12-28",
+  "made": "2026-12-29",
   "model": "v1",
-  "learned_from": 36,
+  "learned_from": 39,
   "frozen": null,
   "learner": {
-   "p_eff": 0.418,
-   "p_scale": 0.098,
+   "p_eff": 0.407,
+   "p_scale": 0.094,
    "cost": [
     0.82,
     1.04,
@@ -460,7 +431,7 @@
   },
   "base": {
    "p_eff": 0.5,
-   "p_scale": 0.184
+   "p_scale": 0.171
   }
  },
  "2026-12-w4|Tamil_winter_light": {
@@ -468,7 +439,7 @@
   "made": "2026-12-28",
   "model": "v1",
   "learned_from": 36,
-  "frozen": null,
+  "frozen": "2026-12-29",
   "learner": {
    "p_eff": 0.418,
    "p_scale": 0.098,
@@ -497,7 +468,7 @@
   "made": "2026-12-28",
   "model": "v1",
   "learned_from": 36,
-  "frozen": null,
+  "frozen": "2026-12-29",
   "learner": {
    "p_eff": 0.418,
    "p_scale": 0.098,
@@ -639,17 +610,17 @@
  },
  "2026-12-w2|Mother son ship": {
   "name": "Mother son ship",
-  "made": "2026-12-28",
+  "made": "2026-12-29",
   "model": "v1",
-  "learned_from": 36,
+  "learned_from": 39,
   "frozen": null,
   "learner": {
-   "p_eff": 0.474,
-   "p_scale": 0.235,
+   "p_eff": 0.39,
+   "p_scale": 0.206,
    "cost": [
-    0.8,
-    1.01,
-    1.28
+    0.83,
+    1.05,
+    1.33
    ]
   },
   "v1": {
@@ -663,22 +634,22 @@
   },
   "base": {
    "p_eff": 0.5,
-   "p_scale": 0.184
+   "p_scale": 0.171
   }
  },
  "2026-12-w2|Family book": {
   "name": "Family book",
-  "made": "2026-12-28",
+  "made": "2026-12-29",
   "model": "v1",
-  "learned_from": 36,
+  "learned_from": 39,
   "frozen": null,
   "learner": {
-   "p_eff": 0.744,
-   "p_scale": 0.301,
+   "p_eff": 0.698,
+   "p_scale": 0.272,
    "cost": [
-    0.67,
-    0.87,
-    1.14
+    0.69,
+    0.9,
+    1.17
    ]
   },
   "v1": {
@@ -692,22 +663,22 @@
   },
   "base": {
    "p_eff": 0.5,
-   "p_scale": 0.184
+   "p_scale": 0.171
   }
  },
  "2026-12-w2|Family all 3 prices)": {
   "name": "Family all 3 prices)",
-  "made": "2026-12-28",
+  "made": "2026-12-29",
   "model": "v1",
-  "learned_from": 36,
+  "learned_from": 39,
   "frozen": null,
   "learner": {
-   "p_eff": 0.105,
-   "p_scale": 0.103,
+   "p_eff": 0.088,
+   "p_scale": 0.098,
    "cost": [
-    0.99,
-    1.28,
-    1.64
+    1.01,
+    1.3,
+    1.67
    ]
   },
   "v1": {
@@ -721,22 +692,22 @@
   },
   "base": {
    "p_eff": 0.5,
-   "p_scale": 0.184
+   "p_scale": 0.171
   }
  },
  "2026-12-w2|Family 3 price proposition": {
   "name": "Family 3 price proposition",
-  "made": "2026-12-28",
+  "made": "2026-12-29",
   "model": "v1",
-  "learned_from": 36,
+  "learned_from": 39,
   "frozen": null,
   "learner": {
-   "p_eff": 0.373,
-   "p_scale": 0.13,
+   "p_eff": 0.318,
+   "p_scale": 0.118,
    "cost": [
-    0.83,
-    1.06,
-    1.36
+    0.86,
+    1.1,
+    1.4
    ]
   },
   "v1": {
@@ -750,22 +721,22 @@
   },
   "base": {
    "p_eff": 0.5,
-   "p_scale": 0.184
+   "p_scale": 0.171
   }
  },
  "2026-12-w2|Bengali_theatre": {
   "name": "Bengali_theatre",
-  "made": "2026-12-28",
+  "made": "2026-12-29",
   "model": "v1",
-  "learned_from": 36,
+  "learned_from": 39,
   "frozen": null,
   "learner": {
-   "p_eff": 0.474,
-   "p_scale": 0.235,
+   "p_eff": 0.39,
+   "p_scale": 0.206,
    "cost": [
-    0.8,
-    1.01,
-    1.28
+    0.83,
+    1.05,
+    1.33
    ]
   },
   "v1": {
@@ -779,22 +750,22 @@
   },
   "base": {
    "p_eff": 0.5,
-   "p_scale": 0.184
+   "p_scale": 0.171
   }
  },
  "2026-12-w2|Revamped_regional_family": {
   "name": "Revamped_regional_family",
-  "made": "2026-12-28",
+  "made": "2026-12-29",
   "model": "v1",
-  "learned_from": 36,
+  "learned_from": 39,
   "frozen": null,
   "learner": {
-   "p_eff": 0.524,
-   "p_scale": 0.296,
+   "p_eff": 0.46,
+   "p_scale": 0.271,
    "cost": [
-    0.78,
-    0.99,
-    1.25
+    0.81,
+    1.02,
+    1.28
    ]
   },
   "v1": {
@@ -808,18 +779,18 @@
   },
   "base": {
    "p_eff": 0.5,
-   "p_scale": 0.184
+   "p_scale": 0.171
   }
  },
  "2026-12-w2|Revamped_0%_gst": {
   "name": "Revamped_0%_gst",
-  "made": "2026-12-28",
+  "made": "2026-12-29",
   "model": "v1",
-  "learned_from": 36,
+  "learned_from": 39,
   "frozen": null,
   "learner": {
-   "p_eff": 0.62,
-   "p_scale": 0.287,
+   "p_eff": 0.628,
+   "p_scale": 0.283,
    "cost": [
     0.74,
     0.94,
@@ -837,22 +808,22 @@
   },
   "base": {
    "p_eff": 0.5,
-   "p_scale": 0.184
+   "p_scale": 0.171
   }
  },
  "2026-12-w2|Bengali_figurine_light": {
   "name": "Bengali_figurine_light",
-  "made": "2026-12-28",
+  "made": "2026-12-29",
   "model": "v1",
-  "learned_from": 36,
+  "learned_from": 39,
   "frozen": null,
   "learner": {
-   "p_eff": 0.171,
-   "p_scale": 0.175,
+   "p_eff": 0.167,
+   "p_scale": 0.165,
    "cost": [
     0.93,
-    1.23,
-    1.63
+    1.24,
+    1.64
    ]
   },
   "v1": {
@@ -866,22 +837,22 @@
   },
   "base": {
    "p_eff": 0.5,
-   "p_scale": 0.184
+   "p_scale": 0.171
   }
  },
  "2026-12-w2|Hindi (unnamed) · page curl": {
   "name": "Hindi (unnamed) · page curl",
-  "made": "2026-12-28",
+  "made": "2026-12-29",
   "model": "v1",
-  "learned_from": 36,
+  "learned_from": 39,
   "frozen": null,
   "learner": {
-   "p_eff": 0.579,
-   "p_scale": 0.222,
+   "p_eff": 0.566,
+   "p_scale": 0.212,
    "cost": [
     0.77,
     0.97,
-    1.21
+    1.22
    ]
   },
   "v1": {
@@ -895,22 +866,22 @@
   },
   "base": {
    "p_eff": 0.5,
-   "p_scale": 0.184
+   "p_scale": 0.171
   }
  },
  "2026-12-w2|Hindi_family · wallet": {
   "name": "Hindi_family · wallet",
-  "made": "2026-12-28",
+  "made": "2026-12-29",
   "model": "v1",
-  "learned_from": 36,
+  "learned_from": 39,
   "frozen": null,
   "learner": {
-   "p_eff": 0.321,
-   "p_scale": 0.25,
+   "p_eff": 0.274,
+   "p_scale": 0.222,
    "cost": [
-    0.85,
-    1.1,
-    1.42
+    0.87,
+    1.13,
+    1.45
    ]
   },
   "v1": {
@@ -924,22 +895,22 @@
   },
   "base": {
    "p_eff": 0.5,
-   "p_scale": 0.184
+   "p_scale": 0.171
   }
  },
  "2026-12-w2|Kannada_figurine": {
   "name": "Kannada_figurine",
-  "made": "2026-12-28",
+  "made": "2026-12-29",
   "model": "v1",
-  "learned_from": 36,
+  "learned_from": 39,
   "frozen": null,
   "learner": {
-   "p_eff": 0.351,
-   "p_scale": 0.103,
+   "p_eff": 0.33,
+   "p_scale": 0.093,
    "cost": [
-    0.82,
-    1.09,
-    1.46
+    0.83,
+    1.1,
+    1.47
    ]
   },
   "v1": {
@@ -953,21 +924,21 @@
   },
   "base": {
    "p_eff": 0.5,
-   "p_scale": 0.184
+   "p_scale": 0.171
   }
  },
  "2026-12-w2|Kannada_stitching": {
   "name": "Kannada_stitching",
-  "made": "2026-12-28",
+  "made": "2026-12-29",
   "model": "v1",
-  "learned_from": 36,
+  "learned_from": 39,
   "frozen": null,
   "learner": {
-   "p_eff": 0.629,
-   "p_scale": 0.361,
+   "p_eff": 0.616,
+   "p_scale": 0.343,
    "cost": [
     0.74,
-    0.94,
+    0.95,
     1.2
    ]
   },
@@ -982,22 +953,22 @@
   },
   "base": {
    "p_eff": 0.5,
-   "p_scale": 0.184
+   "p_scale": 0.171
   }
  },
  "2026-12-w2|Malayalam_figurine": {
   "name": "Malayalam_figurine",
-  "made": "2026-12-28",
+  "made": "2026-12-29",
   "model": "v1",
-  "learned_from": 36,
+  "learned_from": 39,
   "frozen": null,
   "learner": {
-   "p_eff": 0.125,
-   "p_scale": 0.073,
+   "p_eff": 0.113,
+   "p_scale": 0.067,
    "cost": [
-    0.97,
-    1.29,
-    1.72
+    0.98,
+    1.31,
+    1.74
    ]
   },
   "v1": {
@@ -1011,22 +982,22 @@
   },
   "base": {
    "p_eff": 0.5,
-   "p_scale": 0.184
+   "p_scale": 0.171
   }
  },
  "2026-12-w2|Tamil_family · doorway": {
   "name": "Tamil_family · doorway",
-  "made": "2026-12-28",
+  "made": "2026-12-29",
   "model": "v1",
-  "learned_from": 36,
+  "learned_from": 39,
   "frozen": null,
   "learner": {
-   "p_eff": 0.788,
-   "p_scale": 0.238,
+   "p_eff": 0.745,
+   "p_scale": 0.217,
    "cost": [
-    0.67,
-    0.86,
-    1.1
+    0.69,
+    0.88,
+    1.13
    ]
   },
   "v1": {
@@ -1040,22 +1011,22 @@
   },
   "base": {
    "p_eff": 0.5,
-   "p_scale": 0.184
+   "p_scale": 0.171
   }
  },
  "2026-12-w2|Telugu_art": {
   "name": "Telugu_art",
-  "made": "2026-12-28",
+  "made": "2026-12-29",
   "model": "v1",
-  "learned_from": 36,
+  "learned_from": 39,
   "frozen": null,
   "learner": {
-   "p_eff": 0.125,
-   "p_scale": 0.073,
+   "p_eff": 0.113,
+   "p_scale": 0.067,
    "cost": [
-    0.97,
-    1.29,
-    1.72
+    0.98,
+    1.31,
+    1.74
    ]
   },
   "v1": {
@@ -1069,22 +1040,22 @@
   },
   "base": {
    "p_eff": 0.5,
-   "p_scale": 0.184
+   "p_scale": 0.171
   }
  },
  "2026-12-w1|English_pricing_3": {
   "name": "English_pricing_3",
-  "made": "2026-12-28",
+  "made": "2026-12-29",
   "model": "v1",
-  "learned_from": 36,
+  "learned_from": 39,
   "frozen": null,
   "learner": {
-   "p_eff": 0.579,
-   "p_scale": 0.222,
+   "p_eff": 0.566,
+   "p_scale": 0.212,
    "cost": [
     0.77,
     0.97,
-    1.21
+    1.22
    ]
   },
   "v1": {
@@ -1098,21 +1069,21 @@
   },
   "base": {
    "p_eff": 0.5,
-   "p_scale": 0.184
+   "p_scale": 0.171
   }
  },
  "2026-12-w1|English_domino_5": {
   "name": "English_domino_5",
-  "made": "2026-12-28",
+  "made": "2026-12-29",
   "model": "v1",
-  "learned_from": 36,
+  "learned_from": 39,
   "frozen": null,
   "learner": {
-   "p_eff": 0.629,
-   "p_scale": 0.361,
+   "p_eff": 0.616,
+   "p_scale": 0.343,
    "cost": [
     0.74,
-    0.94,
+    0.95,
     1.2
    ]
   },
@@ -1127,22 +1098,22 @@
   },
   "base": {
    "p_eff": 0.5,
-   "p_scale": 0.184
+   "p_scale": 0.171
   }
  },
  "2026-12-w1|Tamil_ring_1": {
   "name": "Tamil_ring_1",
-  "made": "2026-12-28",
+  "made": "2026-12-29",
   "model": "v1",
-  "learned_from": 36,
+  "learned_from": 39,
   "frozen": null,
   "learner": {
-   "p_eff": 0.579,
-   "p_scale": 0.222,
+   "p_eff": 0.566,
+   "p_scale": 0.212,
    "cost": [
     0.77,
     0.97,
-    1.21
+    1.22
    ]
   },
   "v1": {
@@ -1156,22 +1127,22 @@
   },
   "base": {
    "p_eff": 0.5,
-   "p_scale": 0.184
+   "p_scale": 0.171
   }
  },
  "2026-12-w1|Marathi_cloth_2": {
   "name": "Marathi_cloth_2",
-  "made": "2026-12-28",
+  "made": "2026-12-29",
   "model": "v1",
-  "learned_from": 36,
+  "learned_from": 39,
   "frozen": null,
   "learner": {
-   "p_eff": 0.579,
-   "p_scale": 0.222,
+   "p_eff": 0.566,
+   "p_scale": 0.212,
    "cost": [
     0.77,
     0.97,
-    1.21
+    1.22
    ]
   },
   "v1": {
@@ -1185,22 +1156,22 @@
   },
   "base": {
    "p_eff": 0.5,
-   "p_scale": 0.184
+   "p_scale": 0.171
   }
  },
  "2026-12-w1|Malayalam_family_2": {
   "name": "Malayalam_family_2",
-  "made": "2026-12-28",
+  "made": "2026-12-29",
   "model": "v1",
-  "learned_from": 36,
+  "learned_from": 39,
   "frozen": null,
   "learner": {
-   "p_eff": 0.831,
-   "p_scale": 0.375,
+   "p_eff": 0.791,
+   "p_scale": 0.344,
    "cost": [
-    0.65,
-    0.83,
-    1.06
+    0.67,
+    0.86,
+    1.09
    ]
   },
   "v1": {
@@ -1214,21 +1185,21 @@
   },
   "base": {
    "p_eff": 0.5,
-   "p_scale": 0.184
+   "p_scale": 0.171
   }
  },
  "2026-12-w1|Kannada_calendar_1": {
   "name": "Kannada_calendar_1",
-  "made": "2026-12-28",
+  "made": "2026-12-29",
   "model": "v1",
-  "learned_from": 36,
+  "learned_from": 39,
   "frozen": null,
   "learner": {
-   "p_eff": 0.56,
-   "p_scale": 0.178,
+   "p_eff": 0.569,
+   "p_scale": 0.179,
    "cost": [
     0.74,
-    0.97,
+    0.96,
     1.26
    ]
   },
@@ -1243,22 +1214,22 @@
   },
   "base": {
    "p_eff": 0.5,
-   "p_scale": 0.184
+   "p_scale": 0.171
   }
  },
  "2026-12-w1|Kannada_bus": {
   "name": "Kannada_bus",
-  "made": "2026-12-28",
+  "made": "2026-12-29",
   "model": "v1",
-  "learned_from": 36,
+  "learned_from": 39,
   "frozen": null,
   "learner": {
-   "p_eff": 0.396,
-   "p_scale": 0.123,
+   "p_eff": 0.383,
+   "p_scale": 0.124,
    "cost": [
-    0.79,
-    1.06,
-    1.42
+    0.8,
+    1.07,
+    1.43
    ]
   },
   "v1": {
@@ -1272,7 +1243,7 @@
   },
   "base": {
    "p_eff": 0.5,
-   "p_scale": 0.184
+   "p_scale": 0.171
   }
  }
 }

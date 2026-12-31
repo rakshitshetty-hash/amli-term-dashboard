@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-30T12:36:00.080Z",
+ "updatedAt": "2026-12-31T00:32:33.191Z",
  "note": "Add each new week at the TOP of weeks[]. Only tracker rows (Term - Brand tab). videos[]: one vertical 9:16 file per row. statics[]: all image files in the row's folder. lang 'English' = English, everything else = Vernacular. New rows are added automatically by apps-script/creatives/Code.gs (syncWeekly) at 6 am and 6 pm IST; 'synced' lists the tracker rows already added.",
  "weeks": [
   {
    "id": "2026-12-w5",
    "title": "Week 5 · December",
    "from": "2026-12-30",
-   "range": "Tracker rows added 30 Dec",
+   "range": "Tracker rows added 30–31 Dec",
    "videos": [
     {
      "name": "Fear_accident_anime",
@@ -19,7 +19,288 @@
      "at": "2026-12-24T12:08:41.560Z"
     }
    ],
-   "statics": []
+   "statics": [
+    {
+     "name": "That desert",
+     "lang": "Hindi",
+     "owner": "Vitra.ai",
+     "arn": "23122026/AMLI/TERM/DEC26/V8",
+     "src": "1YnsEnomlxSbsCufDc_8pUXZHakOG6BgE",
+     "at": "2026-12-30T17:22:07.103Z",
+     "files": [
+      "1nZUQbggdD6WOqwLctyNb7kw2BlgJtGT8",
+      "174pVXz6T-hh77Di6ZC8kKYcUfNsiaMnd",
+      "1yr2dRmhl6RnPWRZfDJTV3nfzySiBkhyG",
+      "1iHQ10SvoL4NfP0iPvkHaUo-7BNh2tTen"
+     ]
+    },
+    {
+     "name": "Bandipur",
+     "lang": "Kannada",
+     "owner": "Vitra.ai",
+     "arn": "23122026/AMLI/TERM/DEC26/V5",
+     "src": "1476PArUaM6BKACdRJNrRk_ERLTCUE-Vc",
+     "at": "2026-12-30T17:21:56.338Z",
+     "files": [
+      "1I13fdE8GYsD51Q2VkMdHqv7xFvt0NEw4",
+      "1EQ5x2ap-wOwd_gKlaBp7eNg02rubs1w-",
+      "1RqDtZTXIZkRq4tu66s9yv9bio0QRubVS",
+      "1M68oqN7FFGbaAFytc4OrWcAAFQurE1Zs"
+     ]
+    },
+    {
+     "name": "Paithani",
+     "lang": "Marathi",
+     "owner": "Vitra.ai",
+     "arn": "23122026/AMLI/TERM/DEC26/V10",
+     "src": "1RPw0r1odPf0tlqfo1GiGBtp2QVSH4udl",
+     "at": "2026-12-30T17:21:45.729Z",
+     "files": [
+      "1-EA2oQVuTx3lW2PJKiEtwHtJv3c-AZBP",
+      "1L46Bn0MIwo-GxbelnQH_hUqWXwQ_D4dX",
+      "1FOG6TS-KTLIjQgqTk5Sy3dI_JQ4nfBty",
+      "1TRmayKIaTHLNPPWjBc2qXhUJE7lLmuZ2"
+     ]
+    },
+    {
+     "name": "Guntur_chilli",
+     "lang": "Telugu",
+     "owner": "Vitra.ai",
+     "arn": "23122026/AMLI/TERM/DEC26/V4",
+     "src": "1FpNeGHh7sqLgmN5yZFXoEviQRi84MRyJ",
+     "at": "2026-12-30T17:20:58.185Z",
+     "files": [
+      "1GOpnFFy3KqRAq4xAXwUYWx5g7_HkiByW",
+      "1SxdZTt3vNFXAzbKHlCjFmpl-AjoOtE6K",
+      "1cBMDWgrIPFBzuq2F6iUWSf8DZ7itfHOS",
+      "1dM1ubYRAJBsGtAlWXl06s13ePD7D6LXl"
+     ]
+    },
+    {
+     "name": "Gandikota",
+     "lang": "Telugu",
+     "owner": "Vitra.ai",
+     "arn": "23122026/AMLI/TERM/DEC26/V3",
+     "src": "1kVbcAX_atvLU9qdxxHIr9HZgtI8RvrBN",
+     "at": "2026-12-30T17:20:45.322Z",
+     "files": [
+      "1UIrlnx0EmBgjaRHPgQM5NpEcfbxB43US",
+      "1_bVP-VztF_aNiSCK_2m4Ku-vAIj645G4",
+      "1w2iDIQGZ3pj9yqexUD-FIV3Sfe8AYRi0",
+      "1eUF6uXJ5vOFyFiq7ba3befIxsFa5ObJP"
+     ]
+    },
+    {
+     "name": "Nilgiri_ooty",
+     "lang": "Tamil",
+     "owner": "Vitra.ai",
+     "arn": "23122026/AMLI/TERM/DEC26/V2",
+     "src": "1AO5AgY0r3_kKkYyTuyy1wAL5nenegJ_E",
+     "at": "2026-12-30T17:20:34.143Z",
+     "files": [
+      "1bftkwDQUYPsltEu_AaMBUFz5AQuTeh3r",
+      "1rJ7_cn0WNkfObKG_GI0elGf_GOb-g4jM",
+      "1SXU4xWGzoPnhjfWgkTIJmRMps9XETcs6",
+      "1AfnqFo3C81wCIL0Z3uz1svvOb_yGDoD5"
+     ]
+    },
+    {
+     "name": "Mallipu",
+     "lang": "Tamil",
+     "owner": "Vitra.ai",
+     "arn": "23122026/AMLI/TERM/DEC26/V1",
+     "src": "1omCehVIPiZ2QYR-_Ow_e648y76a799aq",
+     "at": "2026-12-30T17:20:26.728Z",
+     "files": [
+      "1oyQzT77rphsodo9UDQKhWmJLZmc-AUAm",
+      "1Bjn2_ZWJEVuHKTIKwVeghNVvpLmwGqWE",
+      "1KUvrTZFeOkb-N396NCDGdIBBK1NqllkM",
+      "1omSnJBTRiLviJjAPSkZIoOoFxLd5WEkK"
+     ]
+    },
+    {
+     "name": "Gateway of India",
+     "lang": "Marathi",
+     "owner": "Vitra.ai",
+     "arn": "23122026/AMLI/TERM/DEC26/V9",
+     "src": "1coKUh5vj9yI-HXUnR2Zcg4nYPhKMPO4M",
+     "at": "2026-12-30T17:20:14.147Z",
+     "files": [
+      "1bsKxosTa5_uScAIkCS-IJZMO6kFgC_Am",
+      "1WqPsTzDI4z22bkJyJWDee6kLC1GYRzxH",
+      "1rXvjzmAmFwZGU_nXt8t5emRSYa5dOcta",
+      "1GIYU-HWWsuM5jBTlNzKCX5AFB8R4Drq_"
+     ]
+    },
+    {
+     "name": "Mysore Palace",
+     "lang": "Kannada",
+     "owner": "Vitra.ai",
+     "arn": "23122026/AMLI/TERM/DEC26/V6",
+     "src": "1S5ouVrZNr9Tdub2xtxit_aKg11y_D01J",
+     "at": "2026-12-30T17:19:26.494Z",
+     "files": [
+      "1guMpLopsVQW6idQPY062io2Ycobgm-E3",
+      "1CnlCRUhsQTFH_TuDV4zQAIYuW01mQh-4",
+      "1VHXMFVJ3lpym4jnA69X6IEdFBMe4hbHW",
+      "1i88DFTe68n75IkhBKbRg7b-y5HyrM739"
+     ]
+    },
+    {
+     "name": "India gate",
+     "lang": "Hindi",
+     "owner": "Vitra.ai",
+     "arn": "23122026/AMLI/TERM/DEC26/V7",
+     "src": "1zZHMPBEaL92SK6EoOcvcaqi2H07jq9RI",
+     "at": "2026-12-30T17:19:07.488Z",
+     "files": [
+      "1VzDKz9Qa6C2m0F8DpOtFktRr0BN6Yx-H",
+      "19KMnEzTUXlm3KCKRAc9DysLsqUBvRD6c",
+      "1acasBFbcVtESS8Yu7fNLPFfW8e6F5r4p",
+      "1aCwRQUZBOZZwHFJHa0GmrlKvUuc2l6jd"
+     ]
+    },
+    {
+     "name": "Fear_dome",
+     "lang": "English",
+     "owner": "Inhouse",
+     "arn": "21122026/AMLI/TERM/INHOUSE/C19",
+     "src": "1K7NZq68nFKkeBmbTKj_ooec6zALttizc",
+     "at": "2026-12-30T17:15:03.409Z",
+     "files": [
+      "1UnOhchjfqfK6rnlOOPAg7koqZszoRddZ",
+      "12V4OoMLNV00Ym5IRc7rFHWmDqDeGQqhZ",
+      "1Dd6PlwFrXdGw-ZywixG4kBS0c59Swwe2",
+      "1SZZRciWBf8M2ZT3Z8zlqFaRnpga9x2S5"
+     ]
+    },
+    {
+     "name": "Fear_loan",
+     "lang": "English",
+     "owner": "Inhouse",
+     "arn": "21122026/AMLI/TERM/INHOUSE/C17",
+     "src": "1GgvKweA0iCrpHGCV0tBis3vSG-v7ro3U",
+     "at": "2026-12-30T17:14:42.744Z",
+     "files": [
+      "14tzpfoWCiCZ4T3xHidxHCbN11lBu1QCE",
+      "1aeJzaGN6bB9dx2b-KW0nmRtBYBoPRGvV",
+      "1LUX3H725QusuVH8LCL2do02jblH43gKu",
+      "1PIe4EcuQvvR3o2uBwThv7jg5H9awGubm"
+     ]
+    },
+    {
+     "name": "Fear_umbrella_burgundy",
+     "lang": "English",
+     "owner": "Inhouse",
+     "arn": "21122026/AMLI/TERM/INHOUSE/C13",
+     "src": "1hXL0MA_Xz7_3sWbguQGuZhyORK7zvXRM",
+     "at": "2026-12-30T17:13:16.624Z",
+     "files": [
+      "1ybAlg_mDiERT2yjz6whCBjZVYRWL_kG2",
+      "1n5gxxWVQJohlv8cOhqEgf5vEcswcxwRz",
+      "11kbeLU5dkiKYjBGN9WJQcEhsR0EqCBKA",
+      "1xSTRjksJTpXD_QcZ7zW9eQGM1jcHhBGW"
+     ]
+    },
+    {
+     "name": "Fear_sapling",
+     "lang": "English",
+     "owner": "Inhouse",
+     "arn": "21122026/AMLI/TERM/INHOUSE/C09",
+     "src": "1Pw5-zG4LPO128Tw0Q-0YdFhKPtWFX36_",
+     "at": "2026-12-30T17:12:50.676Z",
+     "files": [
+      "12mVdDpupAtmUQLY8FDAN9enwEkyW7has",
+      "13z-LMFS7qZPStweUch1UW3ZgaiEiBY3c",
+      "196s0nWdnNMvz-UZ86R3DfIXi32yJV6kt",
+      "1ZW34tZfun26mUMbIYdepmQyv0h3lb4Y5"
+     ]
+    },
+    {
+     "name": "Fear_umbrella",
+     "lang": "English",
+     "owner": "Inhouse",
+     "arn": "21122026/AMLI/TERM/INHOUSE/C15",
+     "src": "1_5zIgxAWR43MdP8Og9vlY1Y73zy1YTYP",
+     "at": "2026-12-30T17:12:32.094Z",
+     "files": [
+      "1MZXL63jvUY42O45mj9KLfXj5aaL8MKmZ",
+      "1bN7Ym6synF52KugQGcDYJeDAJunDPs8L",
+      "1xkaMFcQoZrGMs3IFYGVuqjwafvvBv0WU",
+      "13A0PwRLBIlBzFq6To7QrP2Nl-OROQw_Y"
+     ]
+    },
+    {
+     "name": "Newyear_burgundy",
+     "lang": "English",
+     "owner": "Inhouse",
+     "arn": "21122026/AMLI/TERM/INHOUSE/C16",
+     "src": "1v6dcKW3aicLnzW_RYznvEdLuiOc4fPKD",
+     "at": "2026-12-30T17:12:10.038Z",
+     "files": [
+      "1kPzx2i3AjvXjlyB9yNFVEDBimwNg11nK",
+      "1UkMKLeGZlsd_QUA1VqjKM6u-pXsAv3MJ",
+      "1DpUXpdkdlEzmi3-s3XoWdw_XQmlhtlz7",
+      "1ZH2gRF1rdkPrCN1TtBkLRibIuFdipQeg"
+     ]
+    },
+    {
+     "name": "Fear_blue_balcony",
+     "lang": "English",
+     "owner": "Inhouse",
+     "arn": "21122026/AMLI/TERM/INHOUSE/C05",
+     "src": "1jHCGkG4jVZERv5wz4iGCbr5M_ZSjpeIx",
+     "at": "2026-12-30T17:11:40.549Z",
+     "files": [
+      "1uBEHMkMD9u18JHKktoHSf-YSdKAciZqY",
+      "1lClJ2p3yyNopJnohdNzhVqCoCXwv-e7C",
+      "17rBrt9CSv4GfG1zIkLRbxR_AxjiUeMM0",
+      "1XqH7y5Wg6qSYZNYMmZp6IwGZiQh5HQqY"
+     ]
+    },
+    {
+     "name": "Fear_degree_blue",
+     "lang": "English",
+     "owner": "Inhouse",
+     "arn": "21122026/AMLI/TERM/INHOUSE/C04",
+     "src": "1yEvYLDn65GhoO2z8KyIt5glyeoKyY1Q0",
+     "at": "2026-12-30T17:08:50.091Z",
+     "files": [
+      "14uMawoirvedPSGmfpXBJicIXYBVw4yvM",
+      "1NYeIbaLRx7PSey0KU2SgEO9cb3fPFuxL",
+      "18xioINMvqZsGKR9Z_FxZPozqJCU5iFar",
+      "1bar-crDzqTqulJjsUR8uZkVZsNXYsaBc"
+     ]
+    },
+    {
+     "name": "Fear_degree_burgundy",
+     "lang": "English",
+     "owner": "Inhouse",
+     "arn": "21122026/AMLI/TERM/INHOUSE/C03",
+     "src": "1UwhE3Pqfbwlp-U9DixXv17-TQFQh9Izx",
+     "at": "2026-12-30T17:08:57.493Z",
+     "files": [
+      "1_gdyONUT6s2sSmu0OZGFWnco0QJ25aGe",
+      "1W3eDUea1SRju0gDCBI0kU6n4IyV0jqMZ",
+      "1m7VYuYNRksoerx4NgRFcqR6SQ2IBcX8i",
+      "1Z3wQ13RQVGkDN-vv8565Txy6KUmKHQWm"
+     ]
+    },
+    {
+     "name": "Payday_ny_salary credited",
+     "lang": "English",
+     "owner": "FCB",
+     "arn": "21122026/AMLI/TERM/Pay Day /C1/McCann",
+     "src": "10vnOL8jgtuoLzoipP9ycqjK82MzXt5Qh",
+     "at": "2026-12-30T17:29:53.731Z",
+     "files": [
+      "1aH8iX842k_XQZ4sbkmK_5cyeJCVepVA5",
+      "1SRsI26CADUUpQwWs8UAqFRBUO0117BeA",
+      "1d_r81m7bXk2L5vdZXI5xXRPAnS3prWUY",
+      "1GvCbYx4vGfv-Mkpd5vJQev5RrsJo2Us4"
+     ]
+    }
+   ]
   },
   {
    "id": "2026-12-w4",
@@ -4392,6 +4673,26 @@
   "nolink|static||",
   "nolink|static|paydaynysalarycredited|",
   "16Oc9taEf24b6AdYtIYbmqx9Quqdt4LjT|video|littleloves|kannada",
-  "1kCaYknAFO0_N9FjKOjNVXCGso5o60Huv|video|fearaccidentanime|hindi"
+  "1kCaYknAFO0_N9FjKOjNVXCGso5o60Huv|video|fearaccidentanime|hindi",
+  "10vnOL8jgtuoLzoipP9ycqjK82MzXt5Qh|static|paydaynysalarycredited|english",
+  "1UwhE3Pqfbwlp-U9DixXv17-TQFQh9Izx|static|feardegreeburgundy|english",
+  "1yEvYLDn65GhoO2z8KyIt5glyeoKyY1Q0|static|feardegreeblue|english",
+  "1jHCGkG4jVZERv5wz4iGCbr5M_ZSjpeIx|static|fearbluebalcony|english",
+  "1v6dcKW3aicLnzW_RYznvEdLuiOc4fPKD|static|newyearburgundy|english",
+  "1_5zIgxAWR43MdP8Og9vlY1Y73zy1YTYP|static|fearumbrella|english",
+  "1Pw5-zG4LPO128Tw0Q-0YdFhKPtWFX36_|static|fearsapling|english",
+  "1hXL0MA_Xz7_3sWbguQGuZhyORK7zvXRM|static|fearumbrellaburgundy|english",
+  "1GgvKweA0iCrpHGCV0tBis3vSG-v7ro3U|static|fearloan|english",
+  "1K7NZq68nFKkeBmbTKj_ooec6zALttizc|static|feardome|english",
+  "1zZHMPBEaL92SK6EoOcvcaqi2H07jq9RI|static|indiagate|hindi",
+  "1S5ouVrZNr9Tdub2xtxit_aKg11y_D01J|static|mysorepalace|kannada",
+  "1coKUh5vj9yI-HXUnR2Zcg4nYPhKMPO4M|static|gatewayofindia|marathi",
+  "1omCehVIPiZ2QYR-_Ow_e648y76a799aq|static|mallipu|tamil",
+  "1AO5AgY0r3_kKkYyTuyy1wAL5nenegJ_E|static|nilgiriooty|tamil",
+  "1kVbcAX_atvLU9qdxxHIr9HZgtI8RvrBN|static|gandikota|telugu",
+  "1FpNeGHh7sqLgmN5yZFXoEviQRi84MRyJ|static|gunturchilli|telugu",
+  "1RPw0r1odPf0tlqfo1GiGBtp2QVSH4udl|static|paithani|marathi",
+  "1476PArUaM6BKACdRJNrRk_ERLTCUE-Vc|static|bandipur|kannada",
+  "1YnsEnomlxSbsCufDc_8pUXZHakOG6BgE|static|thatdesert|hindi"
  ]
 }

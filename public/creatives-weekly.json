@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T00:32:33.191Z",
+ "updatedAt": "2026-12-31T12:35:40.257Z",
  "note": "Add each new week at the TOP of weeks[]. Only tracker rows (Term - Brand tab). videos[]: one vertical 9:16 file per row. statics[]: all image files in the row's folder. lang 'English' = English, everything else = Vernacular. New rows are added automatically by apps-script/creatives/Code.gs (syncWeekly) at 6 am and 6 pm IST; 'synced' lists the tracker rows already added.",
  "weeks": [
   {
@@ -8,6 +8,16 @@
    "from": "2026-12-30",
    "range": "Tracker rows added 30–31 Dec",
    "videos": [
+    {
+     "name": "Whiteboard_RPvsLP",
+     "lang": "English",
+     "owner": "Others",
+     "arn": "09122026/AMLI/TERM/EQSTRIVE/V5",
+     "src": "1mRQF8r8yyXLEeiu6RdvNQNM8EmVnOxMp",
+     "id": "1q8gfDLuLh5ZJB53_wpG9ehDgdspHYy5y",
+     "file": "1-1.mp4",
+     "at": "2026-12-31T05:34:18.286Z"
+    },
     {
      "name": "Fear_accident_anime",
      "lang": "Hindi",
@@ -4693,6 +4703,7 @@
   "1FpNeGHh7sqLgmN5yZFXoEviQRi84MRyJ|static|gunturchilli|telugu",
   "1RPw0r1odPf0tlqfo1GiGBtp2QVSH4udl|static|paithani|marathi",
   "1476PArUaM6BKACdRJNrRk_ERLTCUE-Vc|static|bandipur|kannada",
-  "1YnsEnomlxSbsCufDc_8pUXZHakOG6BgE|static|thatdesert|hindi"
+  "1YnsEnomlxSbsCufDc_8pUXZHakOG6BgE|static|thatdesert|hindi",
+  "1mRQF8r8yyXLEeiu6RdvNQNM8EmVnOxMp|video|whiteboardrpvslp|english"
  ]
 }
